@@ -1,0 +1,1001 @@
+user_id,city,delivery_zone,user_segment,ordering_pattern,price_sensitivity,preferred_cuisines,preferred_restaurant_ids,avg_order_value,orders_per_month,last_order_days_ago
+1,Hyderabad,Kukatpally,regular,rare,low,"Bengali,Indo-Chinese",,330,4,18
+2,Delhi,Laxmi Nagar,regular,frequent,high,"Punjabi,Cafe",,445,4,24
+3,Kolkata,New Town,budget,occasional,high,"North Indian,Street Food",,184,6,8
+4,Kolkata,Behala,budget,occasional,low,"Mughlai,Fast Food",,245,10,12
+5,Kolkata,Garia,regular,occasional,low,"Bengali,Street Food",,368,2,3
+6,Mumbai,Powai,budget,occasional,medium,"Indo-Chinese,Bengali",,194,6,11
+7,Delhi,Dwarka,regular,frequent,high,"South Indian,Indo-Chinese",,496,3,14
+8,Kolkata,New Town,premium,occasional,medium,"Cafe,Fast Food",,507,10,12
+9,Kolkata,Behala,budget,frequent,medium,"Indo-Chinese,Chinese",,209,12,28
+10,Bangalore,Whitefield,premium,occasional,low,"Punjabi,Italian",,563,15,14
+11,Kolkata,Salt Lake,budget,occasional,low,"Italian,Bengali",,166,4,7
+12,Hyderabad,Kukatpally,budget,frequent,high,"North Indian,Cafe",,228,15,22
+13,Bangalore,Whitefield,budget,frequent,medium,"Indo-Chinese,Fast Food",,159,7,28
+14,Delhi,Dwarka,budget,rare,low,"Street Food,Mughlai",,281,14,12
+15,Kolkata,Garia,premium,rare,medium,"Fast Food,Chinese",,759,3,8
+16,Kolkata,Behala,budget,occasional,low,"Street Food,Bengali",,165,15,16
+17,Mumbai,Powai,budget,occasional,high,"South Indian,Fast Food",,222,1,7
+18,Delhi,Saket,budget,occasional,medium,"Italian,Indo-Chinese",,158,2,12
+19,Hyderabad,Madhapur,budget,frequent,low,"Bengali,South Indian",,287,6,29
+20,Hyderabad,Madhapur,regular,occasional,high,"Italian,Bengali",,406,1,27
+21,Delhi,Saket,regular,occasional,medium,"North Indian,Chinese",,313,9,11
+22,Bangalore,Koramangala,regular,occasional,high,"Punjabi,North Indian",,392,9,1
+23,Hyderabad,Gachibowli,premium,rare,low,"Bengali,South Indian",,676,2,23
+24,Hyderabad,Gachibowli,premium,occasional,medium,"Bengali,Mughlai",,622,10,11
+25,Hyderabad,Madhapur,budget,occasional,high,"Indo-Chinese,Bengali",,174,4,7
+26,Mumbai,Powai,budget,frequent,high,"North Indian,Punjabi",,296,15,17
+27,Hyderabad,Madhapur,regular,occasional,medium,"Indo-Chinese,Fast Food",,491,7,16
+28,Kolkata,Salt Lake,budget,frequent,low,"Bengali,Mughlai",,194,15,7
+29,Hyderabad,Kukatpally,budget,frequent,medium,"Italian,Indo-Chinese",,226,12,24
+30,Mumbai,Bandra,budget,frequent,high,"Street Food,Mughlai",,168,7,26
+31,Delhi,Rohini,budget,occasional,high,"Bakery,North Indian",,159,3,23
+32,Delhi,Saket,regular,occasional,low,"Fast Food,North Indian",,364,6,12
+33,Kolkata,New Town,regular,rare,high,"Fast Food,Cafe",,351,5,17
+34,Bangalore,Whitefield,budget,rare,medium,"South Indian,Bakery",,167,13,7
+35,Mumbai,Powai,budget,occasional,medium,"Street Food,Fast Food",,286,9,28
+36,Mumbai,Thane,budget,occasional,high,"Chinese,Italian",,177,10,8
+37,Kolkata,Behala,budget,occasional,low,"Indo-Chinese,Italian",,190,1,1
+38,Kolkata,Salt Lake,regular,frequent,low,"North Indian,South Indian",,344,4,11
+39,Bangalore,Whitefield,budget,occasional,medium,"Bakery,Mughlai",,286,15,8
+40,Mumbai,Bandra,premium,occasional,medium,"Italian,North Indian",,836,12,16
+41,Mumbai,Bandra,budget,occasional,medium,"Mughlai,Fast Food",,218,14,5
+42,Delhi,Dwarka,budget,frequent,high,"Fast Food,Mughlai",,284,3,9
+43,Bangalore,Koramangala,budget,frequent,medium,"Bakery,Fast Food",,172,12,9
+44,Bangalore,Yelahanka,budget,rare,low,"Italian,Indo-Chinese",,271,13,2
+45,Mumbai,Andheri,regular,occasional,low,"Street Food,Bakery",,421,10,10
+46,Hyderabad,Gachibowli,premium,occasional,low,"Indo-Chinese,Chinese",,760,15,18
+47,Mumbai,Andheri,regular,frequent,medium,"Punjabi,Street Food",,438,6,8
+48,Bangalore,Indiranagar,regular,occasional,medium,"Italian,Indo-Chinese",,317,10,11
+49,Mumbai,Thane,regular,rare,medium,"South Indian,Punjabi",,452,10,20
+50,Bangalore,Yelahanka,budget,occasional,high,"Bakery,Fast Food",,277,5,0
+51,Bangalore,Whitefield,budget,frequent,low,"Fast Food,South Indian",,221,12,30
+52,Bangalore,Indiranagar,premium,occasional,medium,"Punjabi,Street Food",,549,2,20
+53,Kolkata,New Town,budget,occasional,medium,"Chinese,Italian",,160,5,30
+54,Delhi,Dwarka,budget,rare,low,"Street Food,Italian",,211,2,4
+55,Delhi,Dwarka,regular,frequent,medium,"Italian,Bengali",,456,1,16
+56,Kolkata,New Town,budget,rare,high,"Punjabi,North Indian",,228,14,4
+57,Delhi,Saket,regular,frequent,high,"South Indian,Street Food",,347,15,1
+58,Delhi,Laxmi Nagar,budget,rare,low,"Indo-Chinese,Bakery",,196,4,7
+59,Kolkata,Garia,budget,occasional,medium,"Indo-Chinese,Italian",,192,11,2
+60,Hyderabad,Kukatpally,budget,occasional,medium,"Fast Food,Street Food",,160,14,4
+61,Delhi,Laxmi Nagar,regular,occasional,high,"Italian,Punjabi",,324,11,22
+62,Hyderabad,Madhapur,regular,frequent,low,"South Indian,Mughlai",,378,7,14
+63,Hyderabad,Madhapur,regular,occasional,low,"South Indian,Street Food",,432,10,8
+64,Hyderabad,Madhapur,budget,frequent,high,"Italian,North Indian",,223,3,16
+65,Bangalore,Whitefield,regular,frequent,medium,"Bengali,Cafe",,445,13,24
+66,Kolkata,Behala,budget,rare,medium,"Indo-Chinese,Bengali",,182,12,4
+67,Kolkata,Behala,premium,occasional,low,"Chinese,North Indian",,736,3,16
+68,Delhi,Rohini,regular,frequent,high,"Bakery,South Indian",,363,8,7
+69,Mumbai,Powai,budget,frequent,medium,"Bakery,Indo-Chinese",,251,7,25
+70,Hyderabad,Gachibowli,budget,frequent,high,"Cafe,Mughlai",,229,9,7
+71,Bangalore,Whitefield,budget,rare,low,"Bakery,Street Food",,173,11,16
+72,Bangalore,Koramangala,budget,frequent,high,"South Indian,Mughlai",,293,13,2
+73,Kolkata,Behala,regular,frequent,low,"North Indian,Fast Food",,351,10,30
+74,Kolkata,Garia,regular,frequent,medium,"South Indian,Fast Food",,416,12,10
+75,Bangalore,Indiranagar,budget,occasional,low,"Italian,Bakery",,234,15,20
+76,Bangalore,Whitefield,budget,occasional,medium,"Cafe,Indo-Chinese",,235,9,0
+77,Delhi,Saket,budget,frequent,high,"Chinese,Punjabi",,250,14,6
+78,Mumbai,Andheri,budget,occasional,high,"South Indian,Italian",,299,5,16
+79,Bangalore,Whitefield,budget,frequent,medium,"Bakery,Italian",,229,7,2
+80,Mumbai,Powai,regular,frequent,low,"Punjabi,Mughlai",,479,10,1
+81,Kolkata,New Town,budget,rare,medium,"Bakery,Street Food",,245,12,3
+82,Hyderabad,Madhapur,regular,occasional,low,"North Indian,Bengali",,300,14,28
+83,Bangalore,Koramangala,budget,frequent,low,"Italian,Cafe",,265,11,20
+84,Bangalore,Whitefield,regular,frequent,low,"Street Food,Cafe",,452,4,15
+85,Mumbai,Thane,regular,rare,low,"South Indian,Italian",,318,13,6
+86,Bangalore,Yelahanka,regular,frequent,medium,"South Indian,Indo-Chinese",,314,11,12
+87,Kolkata,Salt Lake,budget,occasional,high,"Indo-Chinese,Bakery",,226,4,17
+88,Mumbai,Andheri,regular,rare,high,"North Indian,South Indian",,433,1,14
+89,Delhi,Saket,budget,rare,high,"Bakery,Indo-Chinese",,208,2,20
+90,Hyderabad,Madhapur,budget,occasional,medium,"Bakery,Cafe",,242,12,13
+91,Hyderabad,Kukatpally,budget,occasional,low,"Cafe,South Indian",,170,13,9
+92,Hyderabad,Madhapur,premium,frequent,low,"Chinese,Italian",,849,5,10
+93,Mumbai,Thane,premium,occasional,medium,"Punjabi,Indo-Chinese",,897,9,0
+94,Mumbai,Bandra,budget,frequent,medium,"Bakery,Chinese",,210,11,30
+95,Kolkata,New Town,regular,occasional,medium,"Indo-Chinese,Bakery",,423,7,13
+96,Hyderabad,Madhapur,premium,rare,high,"Punjabi,Street Food",,703,4,8
+97,Delhi,Dwarka,budget,frequent,high,"North Indian,Bengali",,268,1,11
+98,Mumbai,Bandra,budget,occasional,high,"Indo-Chinese,Bakery",,238,2,22
+99,Kolkata,Salt Lake,regular,occasional,low,"Italian,Bengali",,430,15,26
+100,Hyderabad,Kukatpally,regular,frequent,low,"Indo-Chinese,Bengali",,467,7,6
+101,Kolkata,Salt Lake,regular,occasional,high,"Indo-Chinese,Bengali",,456,2,28
+102,Mumbai,Thane,budget,frequent,low,"North Indian,Street Food",,286,11,28
+103,Delhi,Saket,budget,occasional,high,"Street Food,Italian",,227,3,12
+104,Hyderabad,Madhapur,regular,occasional,medium,"Chinese,North Indian",,340,15,21
+105,Mumbai,Powai,regular,rare,low,"Chinese,South Indian",,407,12,5
+106,Bangalore,Indiranagar,budget,rare,high,"North Indian,Punjabi",,216,13,0
+107,Kolkata,Salt Lake,regular,occasional,low,"Punjabi,Cafe",,442,4,27
+108,Bangalore,Whitefield,regular,rare,high,"Bengali,Chinese",,477,11,12
+109,Hyderabad,Madhapur,budget,occasional,medium,"Italian,Mughlai",,281,10,29
+110,Bangalore,Whitefield,regular,frequent,high,"Street Food,Bakery",,408,10,1
+111,Bangalore,Whitefield,premium,rare,high,"Street Food,North Indian",,716,1,13
+112,Kolkata,Garia,regular,frequent,high,"Indo-Chinese,Street Food",,399,12,11
+113,Kolkata,Salt Lake,budget,rare,medium,"North Indian,Punjabi",,163,14,11
+114,Bangalore,Whitefield,regular,frequent,medium,"Fast Food,Bengali",,469,10,23
+115,Hyderabad,Kukatpally,budget,rare,medium,"Street Food,Chinese",,178,11,9
+116,Kolkata,Garia,budget,occasional,high,"North Indian,Bakery",,273,11,25
+117,Bangalore,Yelahanka,regular,frequent,high,"South Indian,Indo-Chinese",,384,12,21
+118,Kolkata,Garia,budget,occasional,low,"Cafe,Bakery",,292,4,21
+119,Mumbai,Powai,budget,occasional,high,"Bengali,Fast Food",,199,3,11
+120,Hyderabad,Kukatpally,budget,frequent,medium,"Fast Food,Italian",,277,1,1
+121,Delhi,Laxmi Nagar,premium,rare,low,"Street Food,Punjabi",,629,2,8
+122,Bangalore,Yelahanka,budget,rare,medium,"Bakery,Italian",,222,4,7
+123,Bangalore,Yelahanka,regular,frequent,medium,"Chinese,Cafe",,378,3,2
+124,Hyderabad,Madhapur,regular,occasional,high,"South Indian,Chinese",,325,6,15
+125,Kolkata,Behala,regular,frequent,high,"Mughlai,Italian",,376,2,11
+126,Mumbai,Thane,regular,rare,medium,"Italian,Bengali",,430,10,30
+127,Kolkata,Garia,premium,occasional,high,"Indo-Chinese,South Indian",,597,5,19
+128,Hyderabad,Kukatpally,premium,frequent,low,"Italian,Bakery",,686,5,21
+129,Kolkata,Garia,regular,occasional,medium,"Bakery,Street Food",,389,1,8
+130,Kolkata,New Town,regular,frequent,low,"North Indian,South Indian",,480,14,16
+131,Bangalore,Whitefield,budget,occasional,high,"Bengali,North Indian",,224,10,7
+132,Hyderabad,Kukatpally,budget,rare,medium,"Fast Food,Bakery",,210,9,12
+133,Hyderabad,Madhapur,regular,frequent,medium,"Indo-Chinese,Bengali",,302,6,22
+134,Bangalore,Indiranagar,regular,occasional,low,"Italian,North Indian",,394,7,3
+135,Bangalore,Yelahanka,budget,occasional,low,"Chinese,Punjabi",,288,11,20
+136,Hyderabad,Gachibowli,budget,rare,medium,"Bengali,Indo-Chinese",,172,3,4
+137,Delhi,Dwarka,budget,frequent,medium,"Bakery,Mughlai",,225,6,4
+138,Bangalore,Yelahanka,regular,frequent,high,"Mughlai,Cafe",,331,2,16
+139,Hyderabad,Gachibowli,budget,occasional,low,"Chinese,North Indian",,299,10,24
+140,Hyderabad,Madhapur,premium,rare,high,"Bakery,Indo-Chinese",,519,8,12
+141,Mumbai,Andheri,premium,rare,high,"North Indian,Chinese",,884,3,28
+142,Kolkata,New Town,budget,frequent,medium,"Indo-Chinese,Cafe",,297,1,26
+143,Mumbai,Powai,premium,frequent,high,"Bengali,North Indian",,508,13,4
+144,Bangalore,Indiranagar,budget,occasional,high,"Punjabi,Fast Food",,274,8,20
+145,Delhi,Saket,budget,frequent,high,"South Indian,Cafe",,186,14,2
+146,Bangalore,Whitefield,premium,occasional,high,"Street Food,Indo-Chinese",,606,5,27
+147,Kolkata,New Town,budget,occasional,medium,"Cafe,Indo-Chinese",,200,6,2
+148,Bangalore,Yelahanka,regular,frequent,high,"Street Food,South Indian",,411,7,11
+149,Bangalore,Koramangala,budget,frequent,medium,"Street Food,Mughlai",,198,1,3
+150,Hyderabad,Gachibowli,budget,rare,high,"South Indian,Bakery",,158,1,26
+151,Kolkata,Behala,budget,rare,medium,"North Indian,Cafe",,291,9,6
+152,Mumbai,Thane,regular,occasional,high,"Italian,Fast Food",,315,2,5
+153,Kolkata,New Town,premium,frequent,medium,"Fast Food,Street Food",,844,15,6
+154,Mumbai,Bandra,budget,frequent,high,"Indo-Chinese,Italian",,298,13,27
+155,Delhi,Laxmi Nagar,regular,frequent,low,"Mughlai,Chinese",,458,12,11
+156,Mumbai,Thane,regular,occasional,high,"South Indian,Chinese",,374,4,0
+157,Mumbai,Thane,regular,occasional,high,"Chinese,Mughlai",,464,11,15
+158,Hyderabad,Kukatpally,premium,occasional,medium,"Fast Food,Cafe",,574,5,13
+159,Bangalore,Whitefield,regular,frequent,medium,"Bengali,North Indian",,473,3,18
+160,Delhi,Laxmi Nagar,budget,frequent,medium,"North Indian,Italian",,184,9,27
+161,Mumbai,Powai,premium,occasional,medium,"Bakery,Cafe",,898,13,13
+162,Mumbai,Thane,premium,rare,low,"Street Food,Bakery",,632,3,25
+163,Kolkata,Garia,budget,frequent,medium,"North Indian,Fast Food",,183,2,16
+164,Delhi,Saket,budget,rare,medium,"Fast Food,Bakery",,189,11,5
+165,Mumbai,Bandra,budget,frequent,low,"Italian,Cafe",,217,12,14
+166,Mumbai,Andheri,regular,frequent,high,"Bengali,Cafe",,458,8,1
+167,Mumbai,Thane,budget,frequent,low,"Bengali,Italian",,218,10,16
+168,Kolkata,Behala,regular,frequent,high,"Street Food,Bakery",,497,11,27
+169,Bangalore,Koramangala,regular,occasional,medium,"Punjabi,Italian",,388,10,15
+170,Kolkata,Garia,regular,occasional,high,"Mughlai,Bakery",,452,6,13
+171,Hyderabad,Kukatpally,regular,occasional,high,"Fast Food,Bengali",,354,11,28
+172,Bangalore,Yelahanka,regular,rare,high,"Street Food,Indo-Chinese",,444,13,12
+173,Bangalore,Koramangala,budget,occasional,low,"Mughlai,Street Food",,170,11,13
+174,Bangalore,Indiranagar,regular,occasional,medium,"Italian,Fast Food",,382,8,13
+175,Mumbai,Bandra,premium,frequent,low,"Mughlai,Indo-Chinese",,576,9,0
+176,Kolkata,Garia,budget,occasional,low,"South Indian,Fast Food",,285,6,0
+177,Delhi,Saket,budget,occasional,medium,"South Indian,Bengali",,299,7,7
+178,Kolkata,Behala,budget,frequent,medium,"Italian,Cafe",,196,8,16
+179,Delhi,Rohini,budget,occasional,high,"Bakery,Street Food",,169,3,6
+180,Bangalore,Koramangala,budget,occasional,high,"Fast Food,Mughlai",,263,5,12
+181,Kolkata,Behala,regular,frequent,low,"Cafe,Mughlai",,339,5,6
+182,Kolkata,New Town,premium,occasional,low,"Punjabi,Fast Food",,895,8,17
+183,Mumbai,Thane,premium,frequent,medium,"South Indian,Fast Food",,779,14,21
+184,Mumbai,Thane,budget,frequent,low,"Bengali,Cafe",,248,9,21
+185,Kolkata,New Town,regular,occasional,medium,"Fast Food,Cafe",,409,6,3
+186,Hyderabad,Kukatpally,budget,rare,high,"North Indian,Chinese",,203,6,15
+187,Bangalore,Indiranagar,budget,frequent,low,"Fast Food,Mughlai",,244,8,17
+188,Delhi,Rohini,budget,rare,medium,"Chinese,South Indian",,226,2,13
+189,Hyderabad,Gachibowli,regular,occasional,high,"Bengali,Chinese",,386,12,15
+190,Kolkata,New Town,premium,frequent,low,"Mughlai,Indo-Chinese",,632,8,12
+191,Mumbai,Andheri,budget,occasional,medium,"Bakery,Italian",,291,3,3
+192,Bangalore,Indiranagar,budget,occasional,high,"Punjabi,Chinese",,204,13,22
+193,Bangalore,Yelahanka,regular,occasional,high,"Chinese,Punjabi",,455,4,12
+194,Bangalore,Indiranagar,regular,occasional,low,"Cafe,South Indian",,306,12,16
+195,Bangalore,Yelahanka,budget,frequent,medium,"Chinese,Punjabi",,178,7,29
+196,Mumbai,Powai,premium,frequent,high,"North Indian,South Indian",,853,15,20
+197,Mumbai,Andheri,budget,frequent,low,"Street Food,Punjabi",,221,8,18
+198,Hyderabad,Madhapur,regular,occasional,medium,"Mughlai,Street Food",,326,2,25
+199,Hyderabad,Kukatpally,budget,frequent,low,"Punjabi,Bengali",,248,1,24
+200,Bangalore,Koramangala,premium,frequent,high,"Chinese,Punjabi",,776,7,30
+201,Delhi,Saket,budget,occasional,low,"South Indian,Bengali",,221,13,22
+202,Kolkata,Behala,regular,rare,medium,"Fast Food,Bakery",,435,15,22
+203,Hyderabad,Gachibowli,premium,occasional,low,"Italian,Bengali",,641,12,5
+204,Delhi,Rohini,budget,occasional,low,"Italian,North Indian",,183,7,23
+205,Kolkata,Behala,regular,occasional,medium,"Street Food,Punjabi",,428,12,14
+206,Bangalore,Koramangala,budget,occasional,high,"Indo-Chinese,Chinese",,237,10,21
+207,Bangalore,Indiranagar,premium,rare,low,"North Indian,South Indian",,738,14,1
+208,Hyderabad,Kukatpally,premium,occasional,low,"Street Food,Cafe",,522,13,4
+209,Bangalore,Whitefield,regular,rare,low,"Bengali,North Indian",,459,7,26
+210,Kolkata,New Town,budget,occasional,low,"Cafe,Chinese",,275,4,2
+211,Delhi,Laxmi Nagar,budget,occasional,low,"South Indian,North Indian",,271,2,20
+212,Mumbai,Thane,regular,rare,low,"Chinese,Punjabi",,455,8,12
+213,Kolkata,New Town,regular,rare,high,"Bengali,Cafe",,310,5,28
+214,Delhi,Saket,budget,frequent,high,"Bengali,Street Food",,206,2,26
+215,Mumbai,Bandra,premium,frequent,low,"North Indian,Italian",,600,11,10
+216,Mumbai,Powai,budget,occasional,low,"Street Food,Fast Food",,203,13,4
+217,Delhi,Dwarka,regular,frequent,high,"Punjabi,Chinese",,318,3,29
+218,Bangalore,Koramangala,budget,occasional,low,"Cafe,Street Food",,156,11,27
+219,Bangalore,Indiranagar,budget,frequent,low,"Street Food,Bengali",,169,13,5
+220,Bangalore,Koramangala,premium,frequent,high,"Bakery,Italian",,586,4,0
+221,Delhi,Dwarka,regular,occasional,medium,"North Indian,Street Food",,319,5,24
+222,Mumbai,Thane,budget,frequent,high,"Italian,Punjabi",,267,1,2
+223,Kolkata,Behala,budget,occasional,high,"Bengali,Italian",,243,8,4
+224,Mumbai,Bandra,budget,frequent,high,"Bakery,Punjabi",,155,4,10
+225,Bangalore,Yelahanka,budget,frequent,low,"Indo-Chinese,Punjabi",,168,3,11
+226,Kolkata,Garia,budget,frequent,medium,"Italian,Fast Food",,290,7,13
+227,Delhi,Saket,regular,frequent,high,"Bengali,Indo-Chinese",,425,15,18
+228,Mumbai,Andheri,budget,occasional,high,"Mughlai,Cafe",,182,5,26
+229,Bangalore,Yelahanka,budget,rare,low,"Street Food,Bengali",,184,5,15
+230,Kolkata,Garia,budget,rare,high,"South Indian,Bengali",,170,8,11
+231,Kolkata,New Town,regular,frequent,low,"North Indian,Fast Food",,456,12,22
+232,Mumbai,Powai,premium,occasional,low,"Punjabi,Bakery",,553,10,22
+233,Bangalore,Indiranagar,budget,occasional,medium,"Punjabi,Mughlai",,293,7,22
+234,Kolkata,New Town,budget,occasional,low,"South Indian,Fast Food",,241,11,29
+235,Hyderabad,Kukatpally,budget,rare,low,"Punjabi,North Indian",,165,5,5
+236,Kolkata,New Town,budget,frequent,medium,"North Indian,Punjabi",,190,10,15
+237,Hyderabad,Kukatpally,regular,rare,high,"Cafe,Mughlai",,414,15,19
+238,Mumbai,Bandra,regular,rare,low,"Bengali,Indo-Chinese",,316,13,0
+239,Bangalore,Koramangala,regular,frequent,medium,"Chinese,Fast Food",,389,14,15
+240,Kolkata,Salt Lake,budget,rare,medium,"Chinese,Fast Food",,271,11,22
+241,Hyderabad,Gachibowli,budget,occasional,low,"Fast Food,Mughlai",,183,9,16
+242,Bangalore,Koramangala,premium,occasional,medium,"South Indian,Fast Food",,662,5,3
+243,Hyderabad,Madhapur,budget,occasional,low,"Punjabi,Bakery",,216,3,17
+244,Bangalore,Yelahanka,regular,occasional,medium,"Street Food,Indo-Chinese",,424,6,23
+245,Mumbai,Powai,budget,occasional,high,"Chinese,North Indian",,277,14,6
+246,Hyderabad,Kukatpally,budget,occasional,low,"Bakery,South Indian",,191,1,18
+247,Hyderabad,Madhapur,budget,frequent,medium,"South Indian,Bakery",,244,13,17
+248,Bangalore,Koramangala,budget,occasional,high,"Street Food,North Indian",,214,13,21
+249,Bangalore,Whitefield,regular,frequent,high,"Cafe,Fast Food",,446,6,20
+250,Kolkata,Garia,budget,occasional,medium,"Bakery,Punjabi",,176,7,1
+251,Mumbai,Bandra,regular,occasional,medium,"South Indian,Italian",,392,11,19
+252,Bangalore,Whitefield,budget,rare,high,"Indo-Chinese,Bengali",,209,4,22
+253,Kolkata,Behala,budget,rare,high,"Bengali,Street Food",,256,11,25
+254,Kolkata,Salt Lake,budget,frequent,high,"Punjabi,North Indian",,182,10,15
+255,Hyderabad,Gachibowli,regular,frequent,medium,"Street Food,Bengali",,387,7,4
+256,Kolkata,Behala,premium,frequent,high,"Bakery,Street Food",,671,15,29
+257,Hyderabad,Kukatpally,budget,frequent,medium,"Mughlai,South Indian",,155,11,30
+258,Bangalore,Indiranagar,regular,frequent,low,"Bengali,Mughlai",,467,13,5
+259,Delhi,Saket,regular,occasional,high,"North Indian,Bakery",,366,4,9
+260,Bangalore,Yelahanka,regular,occasional,high,"Indo-Chinese,Street Food",,488,4,20
+261,Bangalore,Whitefield,regular,frequent,low,"Indo-Chinese,Punjabi",,490,9,2
+262,Mumbai,Andheri,regular,occasional,low,"Bengali,Street Food",,320,13,19
+263,Mumbai,Powai,budget,frequent,low,"Punjabi,Street Food",,181,1,1
+264,Delhi,Dwarka,premium,frequent,low,"Cafe,Fast Food",,836,12,6
+265,Mumbai,Bandra,budget,rare,medium,"Bengali,Mughlai",,276,13,27
+266,Delhi,Dwarka,budget,frequent,low,"Indo-Chinese,North Indian",,212,3,9
+267,Bangalore,Whitefield,premium,occasional,low,"North Indian,Street Food",,781,9,30
+268,Kolkata,Salt Lake,budget,rare,high,"North Indian,Chinese",,225,12,3
+269,Delhi,Laxmi Nagar,budget,frequent,medium,"Bakery,Mughlai",,297,14,7
+270,Kolkata,Garia,budget,rare,low,"South Indian,North Indian",,163,15,22
+271,Bangalore,Yelahanka,budget,rare,high,"Chinese,South Indian",,161,6,19
+272,Delhi,Rohini,premium,occasional,low,"Indo-Chinese,Fast Food",,821,3,3
+273,Kolkata,Behala,budget,frequent,high,"Punjabi,Bengali",,234,11,29
+274,Mumbai,Powai,budget,occasional,low,"Cafe,Chinese",,286,11,22
+275,Kolkata,New Town,budget,occasional,high,"Punjabi,Fast Food",,206,5,26
+276,Kolkata,New Town,regular,frequent,high,"Chinese,Fast Food",,436,4,23
+277,Bangalore,Whitefield,regular,occasional,high,"Indo-Chinese,South Indian",,325,10,7
+278,Kolkata,Garia,premium,occasional,high,"Indo-Chinese,Bakery",,795,2,25
+279,Hyderabad,Madhapur,budget,frequent,low,"Mughlai,North Indian",,266,2,29
+280,Bangalore,Indiranagar,regular,rare,low,"North Indian,Bakery",,492,5,23
+281,Kolkata,Garia,premium,frequent,low,"Bakery,Italian",,584,10,12
+282,Hyderabad,Kukatpally,regular,frequent,low,"North Indian,Mughlai",,425,2,13
+283,Delhi,Rohini,budget,occasional,medium,"Italian,Bakery",,246,3,19
+284,Kolkata,Salt Lake,regular,frequent,low,"Punjabi,South Indian",,411,6,9
+285,Mumbai,Thane,budget,occasional,low,"Punjabi,Cafe",,192,2,16
+286,Mumbai,Andheri,regular,frequent,medium,"Chinese,South Indian",,465,2,10
+287,Bangalore,Yelahanka,budget,rare,medium,"Chinese,Fast Food",,203,13,18
+288,Hyderabad,Gachibowli,regular,frequent,medium,"Bengali,Italian",,353,4,28
+289,Mumbai,Thane,budget,rare,low,"Street Food,Chinese",,277,12,28
+290,Kolkata,Garia,budget,occasional,medium,"Street Food,Bengali",,286,5,15
+291,Delhi,Dwarka,budget,rare,low,"Bakery,Bengali",,232,6,14
+292,Bangalore,Whitefield,regular,frequent,high,"Fast Food,North Indian",,327,4,19
+293,Delhi,Laxmi Nagar,premium,rare,high,"Cafe,Bakery",,713,14,10
+294,Kolkata,Behala,budget,occasional,high,"Street Food,South Indian",,262,3,8
+295,Mumbai,Thane,budget,occasional,low,"South Indian,North Indian",,264,1,26
+296,Kolkata,Salt Lake,budget,frequent,low,"South Indian,Mughlai",,250,15,20
+297,Bangalore,Koramangala,budget,occasional,high,"Punjabi,Street Food",,255,8,0
+298,Kolkata,New Town,budget,frequent,high,"Mughlai,Bengali",,202,3,24
+299,Delhi,Dwarka,budget,occasional,medium,"Indo-Chinese,North Indian",,195,3,24
+300,Bangalore,Indiranagar,premium,frequent,medium,"South Indian,Chinese",,651,8,11
+301,Kolkata,Salt Lake,budget,frequent,medium,"Italian,Chinese",,203,1,25
+302,Kolkata,Garia,regular,occasional,high,"Bengali,Mughlai",,429,2,24
+303,Delhi,Rohini,budget,occasional,high,"Street Food,Bengali",,230,1,16
+304,Delhi,Saket,premium,occasional,low,"Punjabi,Mughlai",,809,10,24
+305,Bangalore,Whitefield,budget,rare,medium,"Cafe,North Indian",,195,9,5
+306,Bangalore,Whitefield,regular,rare,high,"Bakery,Punjabi",,367,10,13
+307,Hyderabad,Madhapur,regular,occasional,medium,"Bengali,Chinese",,391,2,18
+308,Mumbai,Bandra,budget,frequent,low,"Bakery,Street Food",,175,15,12
+309,Kolkata,New Town,budget,rare,high,"Cafe,Fast Food",,209,1,9
+310,Bangalore,Indiranagar,regular,occasional,high,"Cafe,Bakery",,330,13,13
+311,Hyderabad,Gachibowli,regular,rare,medium,"Italian,South Indian",,376,11,29
+312,Kolkata,Behala,premium,rare,high,"Mughlai,Chinese",,605,1,4
+313,Mumbai,Powai,premium,rare,low,"Punjabi,North Indian",,840,12,26
+314,Bangalore,Yelahanka,budget,occasional,low,"Fast Food,Cafe",,273,5,4
+315,Mumbai,Thane,premium,frequent,low,"Bakery,North Indian",,520,15,26
+316,Mumbai,Thane,budget,occasional,high,"Street Food,Indo-Chinese",,180,4,7
+317,Bangalore,Yelahanka,regular,occasional,high,"Punjabi,Cafe",,378,9,3
+318,Kolkata,Behala,budget,occasional,high,"Chinese,Street Food",,259,11,10
+319,Bangalore,Koramangala,premium,occasional,medium,"Indo-Chinese,Chinese",,652,13,15
+320,Bangalore,Koramangala,regular,frequent,low,"Street Food,Indo-Chinese",,488,5,14
+321,Mumbai,Andheri,regular,frequent,medium,"North Indian,Bengali",,352,4,24
+322,Hyderabad,Madhapur,regular,rare,medium,"North Indian,Mughlai",,474,6,13
+323,Kolkata,Behala,regular,occasional,medium,"Punjabi,Italian",,313,9,10
+324,Bangalore,Yelahanka,premium,occasional,high,"Street Food,South Indian",,629,11,5
+325,Delhi,Laxmi Nagar,budget,rare,high,"Mughlai,Indo-Chinese",,162,11,6
+326,Mumbai,Andheri,premium,frequent,high,"Italian,Chinese",,826,13,2
+327,Bangalore,Whitefield,regular,frequent,high,"Bengali,North Indian",,374,14,27
+328,Delhi,Rohini,regular,occasional,low,"Bengali,Cafe",,313,6,25
+329,Delhi,Dwarka,premium,frequent,high,"Italian,Street Food",,793,12,16
+330,Delhi,Saket,premium,occasional,low,"North Indian,Indo-Chinese",,705,15,7
+331,Mumbai,Powai,budget,frequent,medium,"Fast Food,South Indian",,174,12,9
+332,Bangalore,Whitefield,premium,occasional,low,"Indo-Chinese,Street Food",,775,10,20
+333,Delhi,Laxmi Nagar,premium,frequent,medium,"Fast Food,Bengali",,835,3,17
+334,Mumbai,Andheri,premium,occasional,medium,"North Indian,Fast Food",,879,2,25
+335,Delhi,Rohini,regular,rare,low,"Mughlai,Indo-Chinese",,377,7,15
+336,Bangalore,Koramangala,budget,frequent,high,"Street Food,Cafe",,243,6,10
+337,Delhi,Saket,budget,occasional,low,"Street Food,Punjabi",,295,14,26
+338,Kolkata,Salt Lake,budget,frequent,high,"Chinese,Bengali",,221,5,13
+339,Delhi,Saket,premium,frequent,high,"Fast Food,Bakery",,874,1,7
+340,Delhi,Dwarka,budget,rare,medium,"Italian,Indo-Chinese",,212,14,12
+341,Delhi,Laxmi Nagar,budget,rare,high,"Italian,Punjabi",,244,14,10
+342,Bangalore,Indiranagar,budget,occasional,high,"Cafe,Fast Food",,204,9,12
+343,Delhi,Dwarka,budget,occasional,low,"Italian,Bakery",,152,7,8
+344,Hyderabad,Madhapur,budget,occasional,medium,"Chinese,Bengali",,153,12,27
+345,Bangalore,Koramangala,premium,frequent,high,"Street Food,Fast Food",,546,15,9
+346,Mumbai,Thane,budget,rare,low,"Street Food,South Indian",,291,15,5
+347,Mumbai,Andheri,regular,frequent,low,"North Indian,Cafe",,387,15,7
+348,Delhi,Saket,budget,occasional,high,"South Indian,Italian",,236,1,17
+349,Hyderabad,Gachibowli,premium,occasional,high,"Mughlai,Bengali",,787,12,28
+350,Kolkata,New Town,regular,frequent,medium,"Fast Food,Mughlai",,348,13,11
+351,Mumbai,Andheri,budget,frequent,low,"South Indian,Chinese",,199,6,20
+352,Hyderabad,Kukatpally,budget,frequent,high,"Chinese,Street Food",,195,15,25
+353,Kolkata,Salt Lake,regular,occasional,medium,"Chinese,Cafe",,394,9,13
+354,Mumbai,Powai,premium,rare,high,"Cafe,North Indian",,703,10,17
+355,Delhi,Dwarka,budget,frequent,low,"Street Food,Fast Food",,278,7,15
+356,Hyderabad,Gachibowli,regular,occasional,low,"Italian,Bengali",,497,9,27
+357,Bangalore,Yelahanka,budget,frequent,low,"Bengali,South Indian",,219,13,8
+358,Mumbai,Bandra,premium,rare,low,"Mughlai,Cafe",,877,10,17
+359,Delhi,Laxmi Nagar,budget,frequent,high,"Indo-Chinese,Fast Food",,178,4,12
+360,Delhi,Saket,premium,frequent,medium,"South Indian,Cafe",,791,8,28
+361,Delhi,Saket,regular,frequent,medium,"Fast Food,Italian",,457,14,22
+362,Hyderabad,Gachibowli,premium,rare,high,"Cafe,Fast Food",,851,12,5
+363,Mumbai,Bandra,budget,frequent,high,"Mughlai,Street Food",,182,10,20
+364,Hyderabad,Madhapur,budget,frequent,medium,"North Indian,Fast Food",,255,6,28
+365,Kolkata,Salt Lake,budget,occasional,medium,"Mughlai,Chinese",,262,8,22
+366,Mumbai,Andheri,regular,occasional,low,"Fast Food,Italian",,430,5,27
+367,Delhi,Rohini,budget,occasional,medium,"South Indian,Bakery",,258,14,27
+368,Bangalore,Koramangala,budget,occasional,low,"South Indian,Cafe",,257,10,2
+369,Mumbai,Andheri,budget,rare,high,"Punjabi,Chinese",,202,12,4
+370,Kolkata,Behala,budget,frequent,medium,"Mughlai,Cafe",,226,10,0
+371,Bangalore,Indiranagar,budget,frequent,high,"Mughlai,Bengali",,153,10,7
+372,Kolkata,New Town,regular,occasional,high,"Bengali,Indo-Chinese",,448,11,5
+373,Mumbai,Thane,premium,frequent,high,"Indo-Chinese,Bengali",,633,9,27
+374,Kolkata,Behala,budget,occasional,high,"Bakery,Punjabi",,217,10,25
+375,Delhi,Rohini,premium,occasional,high,"Mughlai,Street Food",,688,15,2
+376,Kolkata,Behala,regular,rare,low,"Bengali,Indo-Chinese",,328,12,12
+377,Mumbai,Andheri,premium,frequent,low,"Street Food,South Indian",,615,9,25
+378,Bangalore,Whitefield,budget,frequent,high,"Chinese,Mughlai",,209,8,2
+379,Hyderabad,Madhapur,budget,rare,medium,"Chinese,Fast Food",,214,13,5
+380,Delhi,Rohini,budget,occasional,high,"Chinese,Cafe",,226,1,3
+381,Kolkata,Behala,regular,frequent,low,"Mughlai,Fast Food",,452,9,18
+382,Delhi,Dwarka,budget,frequent,medium,"Cafe,Punjabi",,259,9,5
+383,Kolkata,Salt Lake,budget,occasional,low,"Mughlai,Italian",,256,10,18
+384,Kolkata,New Town,budget,rare,medium,"Mughlai,South Indian",,166,3,27
+385,Mumbai,Bandra,regular,frequent,medium,"Punjabi,Cafe",,347,3,20
+386,Bangalore,Yelahanka,premium,occasional,low,"Chinese,Street Food",,589,4,30
+387,Hyderabad,Madhapur,premium,occasional,medium,"Mughlai,Punjabi",,758,8,13
+388,Bangalore,Koramangala,regular,occasional,low,"Cafe,Bengali",,459,8,15
+389,Delhi,Rohini,budget,occasional,low,"Bakery,Indo-Chinese",,254,12,7
+390,Kolkata,New Town,budget,occasional,medium,"Indo-Chinese,Bengali",,265,2,26
+391,Delhi,Laxmi Nagar,budget,frequent,low,"Punjabi,North Indian",,267,1,15
+392,Bangalore,Whitefield,budget,frequent,low,"Indo-Chinese,South Indian",,251,12,22
+393,Mumbai,Powai,budget,occasional,low,"Italian,Chinese",,167,4,22
+394,Mumbai,Bandra,premium,occasional,medium,"Bengali,Bakery",,665,15,6
+395,Mumbai,Andheri,regular,frequent,low,"Cafe,Punjabi",,320,14,12
+396,Mumbai,Bandra,premium,rare,high,"Street Food,South Indian",,553,9,19
+397,Bangalore,Indiranagar,budget,frequent,medium,"Street Food,Bengali",,195,1,4
+398,Mumbai,Thane,budget,frequent,low,"Chinese,Italian",,265,14,15
+399,Delhi,Dwarka,regular,rare,low,"Fast Food,Mughlai",,493,4,26
+400,Delhi,Saket,premium,frequent,low,"Mughlai,Chinese",,529,7,0
+401,Kolkata,Salt Lake,budget,frequent,high,"Indo-Chinese,Street Food",,213,10,4
+402,Kolkata,Salt Lake,budget,frequent,high,"Indo-Chinese,Italian",,264,11,26
+403,Hyderabad,Madhapur,regular,frequent,medium,"Bakery,North Indian",,410,14,0
+404,Bangalore,Koramangala,budget,rare,high,"Chinese,Indo-Chinese",,300,8,14
+405,Mumbai,Thane,budget,frequent,low,"Punjabi,Street Food",,272,1,28
+406,Hyderabad,Madhapur,regular,frequent,high,"Street Food,Punjabi",,339,6,28
+407,Bangalore,Whitefield,premium,frequent,low,"Cafe,North Indian",,700,1,22
+408,Mumbai,Thane,budget,occasional,low,"Indo-Chinese,Bengali",,265,5,4
+409,Bangalore,Yelahanka,budget,frequent,low,"Italian,Punjabi",,241,6,27
+410,Mumbai,Andheri,regular,frequent,low,"Indo-Chinese,Street Food",,456,7,16
+411,Bangalore,Koramangala,premium,frequent,low,"South Indian,Street Food",,703,5,4
+412,Hyderabad,Kukatpally,budget,occasional,high,"Mughlai,Cafe",,230,7,28
+413,Bangalore,Koramangala,premium,occasional,high,"Fast Food,Indo-Chinese",,854,12,12
+414,Hyderabad,Madhapur,budget,occasional,medium,"Punjabi,Cafe",,225,2,11
+415,Kolkata,Behala,regular,occasional,low,"South Indian,North Indian",,484,10,20
+416,Kolkata,Garia,premium,occasional,low,"North Indian,Italian",,762,4,3
+417,Bangalore,Whitefield,regular,frequent,low,"Italian,Mughlai",,424,5,13
+418,Kolkata,Garia,premium,occasional,medium,"Mughlai,South Indian",,500,5,2
+419,Delhi,Dwarka,budget,frequent,medium,"Fast Food,Chinese",,181,14,0
+420,Delhi,Saket,budget,occasional,low,"Fast Food,Chinese",,273,1,6
+421,Bangalore,Whitefield,premium,rare,high,"Punjabi,Cafe",,528,5,13
+422,Hyderabad,Madhapur,budget,frequent,low,"Street Food,Mughlai",,177,10,16
+423,Bangalore,Yelahanka,budget,frequent,medium,"Fast Food,Italian",,250,14,4
+424,Hyderabad,Kukatpally,budget,frequent,low,"Indo-Chinese,Bengali",,217,1,18
+425,Bangalore,Indiranagar,regular,rare,high,"Cafe,North Indian",,351,2,24
+426,Bangalore,Indiranagar,budget,occasional,high,"Cafe,Italian",,241,13,21
+427,Kolkata,Behala,regular,rare,high,"South Indian,Punjabi",,436,15,9
+428,Kolkata,Garia,regular,rare,high,"Chinese,Street Food",,486,13,30
+429,Bangalore,Koramangala,regular,frequent,medium,"Fast Food,South Indian",,415,11,5
+430,Delhi,Rohini,budget,occasional,high,"Bengali,Indo-Chinese",,171,11,21
+431,Bangalore,Koramangala,regular,frequent,medium,"Street Food,Indo-Chinese",,469,14,9
+432,Hyderabad,Gachibowli,budget,occasional,low,"Street Food,North Indian",,273,13,8
+433,Kolkata,Salt Lake,budget,occasional,high,"Indo-Chinese,North Indian",,176,4,1
+434,Delhi,Laxmi Nagar,premium,frequent,low,"South Indian,Punjabi",,579,10,27
+435,Hyderabad,Gachibowli,budget,occasional,medium,"South Indian,Chinese",,275,5,26
+436,Delhi,Laxmi Nagar,budget,frequent,low,"Cafe,Chinese",,163,5,2
+437,Hyderabad,Gachibowli,budget,frequent,low,"Bakery,Italian",,295,3,8
+438,Kolkata,Garia,budget,occasional,low,"Chinese,Bengali",,156,5,21
+439,Bangalore,Koramangala,budget,rare,high,"Indo-Chinese,Bengali",,229,10,29
+440,Kolkata,Behala,regular,occasional,medium,"Chinese,Punjabi",,322,1,9
+441,Delhi,Rohini,regular,occasional,low,"North Indian,Fast Food",,354,4,16
+442,Delhi,Dwarka,premium,frequent,low,"Indo-Chinese,Chinese",,631,13,16
+443,Bangalore,Yelahanka,premium,frequent,high,"Italian,Punjabi",,595,12,2
+444,Kolkata,New Town,budget,occasional,medium,"Cafe,Mughlai",,251,3,18
+445,Hyderabad,Kukatpally,budget,frequent,low,"South Indian,Punjabi",,272,12,16
+446,Bangalore,Koramangala,premium,frequent,medium,"Chinese,Street Food",,747,14,15
+447,Hyderabad,Madhapur,budget,frequent,medium,"North Indian,Fast Food",,224,5,12
+448,Delhi,Saket,regular,occasional,high,"Cafe,Street Food",,445,6,21
+449,Hyderabad,Kukatpally,premium,rare,medium,"Chinese,Cafe",,520,12,18
+450,Delhi,Dwarka,regular,rare,medium,"Indo-Chinese,North Indian",,331,14,9
+451,Hyderabad,Kukatpally,regular,occasional,low,"Mughlai,Bengali",,345,14,3
+452,Kolkata,Behala,premium,occasional,low,"Mughlai,South Indian",,827,5,0
+453,Mumbai,Andheri,budget,frequent,low,"Punjabi,Indo-Chinese",,298,13,26
+454,Hyderabad,Gachibowli,regular,occasional,low,"Street Food,Punjabi",,387,10,22
+455,Bangalore,Yelahanka,budget,rare,low,"Cafe,Indo-Chinese",,282,13,4
+456,Bangalore,Whitefield,budget,frequent,medium,"North Indian,Punjabi",,250,5,0
+457,Bangalore,Yelahanka,budget,occasional,high,"North Indian,Cafe",,193,3,8
+458,Kolkata,Salt Lake,budget,rare,high,"Bengali,Punjabi",,212,3,4
+459,Bangalore,Whitefield,premium,frequent,medium,"Italian,North Indian",,534,7,17
+460,Hyderabad,Kukatpally,premium,rare,low,"Bakery,Italian",,847,3,14
+461,Delhi,Saket,budget,occasional,high,"Punjabi,Fast Food",,200,5,8
+462,Kolkata,Behala,premium,frequent,medium,"Indo-Chinese,North Indian",,619,8,8
+463,Delhi,Laxmi Nagar,premium,rare,low,"Bengali,Bakery",,718,7,9
+464,Mumbai,Powai,premium,rare,medium,"Chinese,Italian",,815,2,4
+465,Mumbai,Andheri,budget,frequent,low,"Cafe,Bengali",,200,2,15
+466,Mumbai,Bandra,regular,rare,high,"Fast Food,Chinese",,439,6,2
+467,Hyderabad,Gachibowli,budget,occasional,low,"North Indian,Bengali",,260,13,12
+468,Hyderabad,Madhapur,regular,rare,low,"Cafe,Fast Food",,449,4,26
+469,Mumbai,Andheri,premium,occasional,low,"Punjabi,Indo-Chinese",,594,13,8
+470,Hyderabad,Madhapur,budget,frequent,low,"South Indian,Fast Food",,223,13,8
+471,Kolkata,Garia,regular,occasional,medium,"Indo-Chinese,Cafe",,455,13,21
+472,Mumbai,Thane,regular,occasional,high,"Street Food,Fast Food",,471,6,13
+473,Kolkata,Garia,regular,rare,low,"Bengali,South Indian",,454,7,4
+474,Bangalore,Yelahanka,budget,frequent,high,"Street Food,Bakery",,251,13,5
+475,Delhi,Laxmi Nagar,budget,rare,medium,"North Indian,Indo-Chinese",,261,4,6
+476,Kolkata,Behala,regular,occasional,medium,"Mughlai,Chinese",,481,15,5
+477,Bangalore,Yelahanka,regular,occasional,medium,"Mughlai,North Indian",,465,2,23
+478,Kolkata,New Town,budget,frequent,medium,"Bakery,Bengali",,185,1,20
+479,Hyderabad,Kukatpally,budget,frequent,high,"Mughlai,North Indian",,239,14,6
+480,Bangalore,Yelahanka,budget,frequent,high,"Bakery,Punjabi",,231,6,17
+481,Hyderabad,Kukatpally,budget,rare,high,"Italian,Mughlai",,200,5,11
+482,Kolkata,Behala,budget,rare,medium,"Punjabi,Cafe",,210,4,9
+483,Hyderabad,Kukatpally,regular,rare,high,"Fast Food,Italian",,329,2,22
+484,Mumbai,Thane,premium,occasional,high,"Bakery,North Indian",,887,11,3
+485,Mumbai,Powai,regular,occasional,low,"Italian,Mughlai",,301,12,8
+486,Kolkata,Salt Lake,budget,frequent,high,"Indo-Chinese,Italian",,178,11,10
+487,Bangalore,Indiranagar,budget,frequent,low,"North Indian,Indo-Chinese",,163,3,0
+488,Mumbai,Powai,premium,occasional,medium,"Chinese,Bengali",,539,9,15
+489,Hyderabad,Madhapur,premium,occasional,high,"South Indian,Street Food",,833,2,27
+490,Kolkata,Garia,premium,frequent,low,"Cafe,Street Food",,626,3,18
+491,Bangalore,Indiranagar,budget,rare,medium,"Cafe,South Indian",,232,3,20
+492,Kolkata,Salt Lake,regular,rare,high,"Street Food,Bengali",,455,7,30
+493,Mumbai,Powai,premium,rare,low,"Punjabi,Bakery",,650,10,24
+494,Mumbai,Bandra,regular,rare,medium,"South Indian,Bakery",,439,15,12
+495,Bangalore,Whitefield,regular,frequent,low,"Italian,Bakery",,419,11,14
+496,Hyderabad,Gachibowli,regular,occasional,medium,"Street Food,Bengali",,465,3,16
+497,Bangalore,Yelahanka,budget,occasional,medium,"Fast Food,Bengali",,272,14,5
+498,Mumbai,Andheri,budget,occasional,medium,"Street Food,South Indian",,153,14,5
+499,Bangalore,Yelahanka,budget,occasional,low,"Cafe,South Indian",,298,2,2
+500,Bangalore,Koramangala,premium,occasional,high,"South Indian,Bakery",,727,12,1
+501,Mumbai,Powai,budget,frequent,medium,"Cafe,Indo-Chinese",,292,4,24
+502,Bangalore,Koramangala,budget,rare,medium,"Bengali,Mughlai",,161,4,27
+503,Delhi,Rohini,premium,occasional,high,"South Indian,North Indian",,727,8,1
+504,Delhi,Laxmi Nagar,budget,occasional,medium,"Mughlai,Bengali",,272,15,19
+505,Kolkata,Salt Lake,premium,occasional,high,"Mughlai,Street Food",,595,6,30
+506,Kolkata,Behala,budget,occasional,medium,"Indo-Chinese,Italian",,201,11,13
+507,Bangalore,Whitefield,budget,occasional,medium,"Punjabi,North Indian",,196,12,20
+508,Bangalore,Indiranagar,budget,occasional,medium,"Street Food,Cafe",,278,5,11
+509,Mumbai,Powai,budget,rare,medium,"Indo-Chinese,Chinese",,256,9,7
+510,Hyderabad,Kukatpally,regular,rare,high,"Punjabi,Fast Food",,476,14,9
+511,Hyderabad,Kukatpally,budget,frequent,medium,"Mughlai,Street Food",,203,6,15
+512,Mumbai,Powai,regular,occasional,high,"Italian,South Indian",,363,2,8
+513,Kolkata,Garia,budget,frequent,medium,"Indo-Chinese,Mughlai",,282,7,0
+514,Bangalore,Koramangala,premium,frequent,medium,"Mughlai,Indo-Chinese",,896,9,24
+515,Mumbai,Bandra,budget,frequent,high,"Indo-Chinese,South Indian",,287,5,13
+516,Mumbai,Thane,budget,occasional,high,"Cafe,Bengali",,295,15,27
+517,Bangalore,Yelahanka,budget,frequent,high,"Fast Food,Punjabi",,183,14,29
+518,Bangalore,Yelahanka,budget,occasional,high,"Punjabi,Mughlai",,242,4,24
+519,Delhi,Saket,budget,frequent,medium,"Fast Food,Cafe",,192,9,12
+520,Bangalore,Yelahanka,budget,frequent,low,"Mughlai,Bengali",,287,9,3
+521,Kolkata,Salt Lake,regular,frequent,medium,"Indo-Chinese,Punjabi",,329,14,28
+522,Delhi,Dwarka,regular,occasional,medium,"Chinese,South Indian",,485,14,27
+523,Mumbai,Thane,budget,rare,medium,"Street Food,Bakery",,294,6,6
+524,Delhi,Rohini,budget,occasional,low,"Bengali,Punjabi",,198,11,7
+525,Delhi,Saket,budget,frequent,low,"South Indian,Fast Food",,183,8,7
+526,Bangalore,Whitefield,budget,occasional,high,"South Indian,Italian",,215,2,20
+527,Mumbai,Andheri,budget,occasional,low,"Street Food,Mughlai",,227,7,27
+528,Mumbai,Bandra,regular,occasional,medium,"Punjabi,South Indian",,493,11,18
+529,Delhi,Saket,budget,occasional,medium,"South Indian,Bengali",,175,8,22
+530,Hyderabad,Madhapur,premium,occasional,high,"Fast Food,Street Food",,527,14,5
+531,Kolkata,New Town,premium,rare,low,"Fast Food,Chinese",,775,10,7
+532,Mumbai,Thane,regular,rare,high,"Indo-Chinese,Mughlai",,416,4,12
+533,Kolkata,Behala,regular,occasional,low,"Indo-Chinese,Italian",,471,13,5
+534,Hyderabad,Madhapur,budget,frequent,high,"Cafe,South Indian",,227,8,30
+535,Delhi,Dwarka,regular,occasional,medium,"Cafe,Indo-Chinese",,384,4,4
+536,Kolkata,Garia,regular,frequent,medium,"Chinese,North Indian",,389,13,27
+537,Delhi,Saket,budget,occasional,medium,"Punjabi,Fast Food",,237,1,24
+538,Mumbai,Bandra,budget,frequent,high,"Punjabi,South Indian",,233,13,28
+539,Hyderabad,Gachibowli,regular,frequent,high,"Bakery,Italian",,305,4,8
+540,Delhi,Saket,budget,frequent,medium,"North Indian,Chinese",,150,4,8
+541,Delhi,Dwarka,regular,frequent,low,"Fast Food,Street Food",,446,6,15
+542,Hyderabad,Gachibowli,budget,rare,medium,"Bakery,Fast Food",,265,4,5
+543,Hyderabad,Kukatpally,regular,rare,medium,"Punjabi,Italian",,475,2,13
+544,Kolkata,Behala,budget,occasional,low,"Punjabi,Bakery",,216,1,28
+545,Delhi,Saket,regular,occasional,high,"Italian,Cafe",,476,15,16
+546,Bangalore,Indiranagar,regular,frequent,medium,"Cafe,Bakery",,494,10,9
+547,Delhi,Dwarka,budget,occasional,medium,"Bakery,Bengali",,235,3,26
+548,Mumbai,Bandra,regular,occasional,medium,"Cafe,Italian",,385,4,24
+549,Delhi,Dwarka,budget,occasional,high,"Italian,North Indian",,248,9,15
+550,Delhi,Rohini,budget,rare,low,"Chinese,Cafe",,264,7,3
+551,Mumbai,Powai,budget,occasional,medium,"South Indian,Street Food",,278,8,20
+552,Bangalore,Yelahanka,budget,frequent,medium,"Indo-Chinese,Cafe",,250,5,16
+553,Kolkata,Behala,regular,frequent,medium,"Street Food,South Indian",,336,2,7
+554,Delhi,Saket,budget,rare,medium,"Cafe,Indo-Chinese",,299,9,2
+555,Hyderabad,Gachibowli,regular,rare,high,"South Indian,Chinese",,358,9,17
+556,Hyderabad,Kukatpally,premium,occasional,low,"Italian,Street Food",,803,4,1
+557,Mumbai,Bandra,budget,rare,low,"Bakery,Italian",,248,2,11
+558,Kolkata,Garia,budget,frequent,low,"Bengali,Italian",,181,13,14
+559,Kolkata,New Town,premium,rare,low,"Street Food,Italian",,741,2,29
+560,Bangalore,Koramangala,regular,occasional,high,"North Indian,Cafe",,427,8,2
+561,Bangalore,Whitefield,premium,rare,high,"Chinese,North Indian",,677,3,6
+562,Hyderabad,Kukatpally,premium,rare,medium,"Indo-Chinese,Cafe",,714,11,3
+563,Delhi,Laxmi Nagar,regular,occasional,low,"Bengali,Bakery",,340,6,15
+564,Bangalore,Indiranagar,budget,rare,low,"Italian,Chinese",,231,12,28
+565,Bangalore,Whitefield,regular,frequent,low,"Fast Food,Street Food",,498,11,29
+566,Bangalore,Whitefield,premium,occasional,low,"Punjabi,Mughlai",,615,5,10
+567,Mumbai,Powai,budget,frequent,medium,"Bakery,Indo-Chinese",,232,7,20
+568,Delhi,Laxmi Nagar,budget,rare,medium,"Chinese,North Indian",,168,8,8
+569,Delhi,Rohini,budget,occasional,medium,"Fast Food,Bakery",,263,5,13
+570,Mumbai,Thane,regular,frequent,medium,"Cafe,Bengali",,318,6,24
+571,Delhi,Laxmi Nagar,regular,rare,low,"North Indian,South Indian",,362,4,3
+572,Delhi,Dwarka,premium,occasional,high,"Punjabi,North Indian",,648,4,16
+573,Kolkata,Salt Lake,budget,occasional,medium,"North Indian,Italian",,166,12,2
+574,Kolkata,Behala,budget,frequent,low,"Bengali,Cafe",,208,5,26
+575,Kolkata,Garia,budget,rare,high,"North Indian,Cafe",,284,5,5
+576,Kolkata,Behala,regular,occasional,low,"Street Food,Italian",,345,12,18
+577,Kolkata,Behala,budget,rare,low,"North Indian,Italian",,227,9,25
+578,Bangalore,Yelahanka,budget,occasional,high,"Bakery,Chinese",,150,4,21
+579,Mumbai,Andheri,premium,occasional,medium,"Cafe,Mughlai",,717,1,9
+580,Mumbai,Thane,premium,frequent,medium,"Cafe,South Indian",,814,12,10
+581,Hyderabad,Madhapur,premium,frequent,medium,"Indo-Chinese,North Indian",,788,10,21
+582,Delhi,Rohini,premium,rare,low,"Italian,South Indian",,885,7,7
+583,Delhi,Laxmi Nagar,budget,occasional,medium,"Punjabi,Fast Food",,246,6,17
+584,Delhi,Dwarka,budget,rare,low,"Bengali,Mughlai",,193,3,10
+585,Delhi,Rohini,budget,occasional,high,"North Indian,Indo-Chinese",,265,6,19
+586,Mumbai,Andheri,regular,frequent,low,"Street Food,Indo-Chinese",,328,9,23
+587,Hyderabad,Kukatpally,budget,rare,medium,"Fast Food,Bakery",,219,7,26
+588,Hyderabad,Madhapur,budget,occasional,medium,"Punjabi,North Indian",,167,10,6
+589,Hyderabad,Madhapur,regular,occasional,low,"Indo-Chinese,Punjabi",,437,10,21
+590,Bangalore,Koramangala,budget,frequent,medium,"Indo-Chinese,Mughlai",,265,4,4
+591,Bangalore,Yelahanka,budget,rare,high,"Italian,Bengali",,171,14,10
+592,Bangalore,Koramangala,regular,occasional,medium,"Mughlai,Chinese",,489,7,8
+593,Hyderabad,Madhapur,premium,occasional,medium,"Italian,Punjabi",,557,3,19
+594,Bangalore,Yelahanka,regular,occasional,medium,"Mughlai,Punjabi",,304,8,2
+595,Mumbai,Powai,premium,occasional,high,"South Indian,Indo-Chinese",,519,13,7
+596,Mumbai,Thane,regular,rare,low,"Bengali,Punjabi",,465,5,23
+597,Kolkata,Garia,premium,rare,high,"Bakery,Mughlai",,748,7,30
+598,Mumbai,Thane,budget,frequent,medium,"North Indian,Cafe",,288,8,8
+599,Bangalore,Koramangala,premium,occasional,medium,"Mughlai,Indo-Chinese",,531,13,18
+600,Kolkata,New Town,budget,rare,low,"Chinese,Italian",,245,14,29
+601,Kolkata,Garia,budget,frequent,medium,"Bengali,North Indian",,224,3,17
+602,Kolkata,Behala,budget,occasional,high,"South Indian,North Indian",,223,1,2
+603,Delhi,Dwarka,regular,occasional,high,"Mughlai,Bengali",,337,14,4
+604,Mumbai,Andheri,budget,frequent,high,"Bakery,Indo-Chinese",,239,9,6
+605,Bangalore,Whitefield,regular,frequent,high,"Indo-Chinese,North Indian",,305,10,0
+606,Kolkata,Behala,premium,frequent,low,"North Indian,Fast Food",,545,8,7
+607,Hyderabad,Gachibowli,budget,frequent,high,"South Indian,Indo-Chinese",,182,13,30
+608,Mumbai,Andheri,regular,frequent,medium,"Bengali,Mughlai",,441,4,14
+609,Kolkata,New Town,premium,occasional,high,"Cafe,Street Food",,821,14,22
+610,Kolkata,Salt Lake,regular,occasional,high,"South Indian,Bakery",,363,13,17
+611,Hyderabad,Gachibowli,regular,rare,medium,"Chinese,North Indian",,430,3,15
+612,Kolkata,New Town,regular,occasional,medium,"Bakery,Fast Food",,372,15,1
+613,Hyderabad,Madhapur,premium,occasional,medium,"North Indian,Bakery",,753,15,13
+614,Delhi,Saket,budget,frequent,high,"Chinese,Fast Food",,150,10,26
+615,Bangalore,Whitefield,regular,rare,high,"Punjabi,Chinese",,321,11,24
+616,Kolkata,New Town,budget,frequent,high,"Indo-Chinese,Chinese",,187,3,15
+617,Hyderabad,Madhapur,budget,frequent,high,"Street Food,Chinese",,177,12,12
+618,Bangalore,Yelahanka,budget,occasional,high,"Indo-Chinese,Street Food",,259,15,0
+619,Mumbai,Andheri,budget,frequent,low,"Fast Food,Italian",,268,10,27
+620,Hyderabad,Kukatpally,regular,rare,low,"Street Food,Mughlai",,363,8,17
+621,Hyderabad,Kukatpally,premium,occasional,medium,"Street Food,Chinese",,662,8,8
+622,Mumbai,Bandra,budget,occasional,medium,"Fast Food,South Indian",,214,12,16
+623,Mumbai,Andheri,premium,occasional,high,"Street Food,South Indian",,694,5,12
+624,Bangalore,Yelahanka,regular,occasional,high,"Mughlai,Bengali",,341,14,4
+625,Delhi,Laxmi Nagar,regular,occasional,medium,"South Indian,Street Food",,411,1,17
+626,Mumbai,Bandra,regular,rare,high,"South Indian,Mughlai",,468,10,17
+627,Bangalore,Indiranagar,budget,frequent,medium,"Cafe,Street Food",,191,11,18
+628,Delhi,Rohini,budget,occasional,medium,"Fast Food,Chinese",,231,10,18
+629,Delhi,Laxmi Nagar,premium,occasional,high,"Punjabi,Mughlai",,512,9,7
+630,Delhi,Laxmi Nagar,budget,frequent,low,"Indo-Chinese,Italian",,161,5,30
+631,Kolkata,Behala,budget,occasional,medium,"Mughlai,Fast Food",,243,5,16
+632,Kolkata,Salt Lake,budget,frequent,low,"Punjabi,Fast Food",,157,6,5
+633,Hyderabad,Kukatpally,budget,rare,medium,"South Indian,Fast Food",,298,12,4
+634,Bangalore,Whitefield,premium,rare,medium,"Fast Food,Street Food",,719,8,8
+635,Delhi,Laxmi Nagar,premium,rare,high,"Punjabi,Cafe",,824,6,22
+636,Bangalore,Yelahanka,budget,frequent,medium,"Mughlai,North Indian",,221,8,19
+637,Delhi,Rohini,premium,frequent,medium,"Italian,Bakery",,886,3,21
+638,Hyderabad,Gachibowli,budget,occasional,medium,"Street Food,Indo-Chinese",,203,2,23
+639,Mumbai,Andheri,premium,rare,high,"Street Food,Punjabi",,854,7,29
+640,Bangalore,Indiranagar,budget,frequent,low,"South Indian,Mughlai",,242,1,14
+641,Delhi,Rohini,budget,occasional,medium,"Street Food,Punjabi",,293,5,27
+642,Delhi,Rohini,regular,rare,high,"Street Food,South Indian",,313,1,0
+643,Hyderabad,Gachibowli,budget,occasional,high,"Indo-Chinese,Cafe",,202,13,26
+644,Mumbai,Andheri,budget,rare,medium,"Cafe,South Indian",,234,8,2
+645,Kolkata,Garia,budget,occasional,low,"North Indian,South Indian",,294,13,20
+646,Delhi,Laxmi Nagar,budget,frequent,medium,"Fast Food,South Indian",,269,9,27
+647,Kolkata,Behala,budget,occasional,medium,"Bakery,South Indian",,256,12,28
+648,Delhi,Laxmi Nagar,budget,frequent,low,"Bakery,Indo-Chinese",,300,15,18
+649,Hyderabad,Gachibowli,budget,occasional,high,"Fast Food,Bengali",,251,10,2
+650,Mumbai,Bandra,budget,frequent,medium,"Bakery,Street Food",,191,12,18
+651,Hyderabad,Madhapur,budget,occasional,low,"Cafe,Italian",,242,5,13
+652,Mumbai,Powai,regular,occasional,low,"Italian,North Indian",,488,8,22
+653,Hyderabad,Kukatpally,budget,occasional,medium,"Bengali,North Indian",,227,12,4
+654,Delhi,Laxmi Nagar,budget,occasional,low,"Bengali,Indo-Chinese",,267,9,11
+655,Delhi,Dwarka,budget,frequent,medium,"Street Food,Italian",,158,3,1
+656,Hyderabad,Gachibowli,budget,occasional,low,"Punjabi,North Indian",,181,6,24
+657,Kolkata,New Town,budget,occasional,high,"Bakery,Fast Food",,159,9,0
+658,Hyderabad,Kukatpally,budget,rare,low,"South Indian,Bakery",,206,5,17
+659,Hyderabad,Kukatpally,budget,occasional,low,"North Indian,South Indian",,287,10,15
+660,Mumbai,Thane,budget,occasional,high,"Cafe,Bengali",,156,15,9
+661,Kolkata,New Town,budget,frequent,low,"Mughlai,Bakery",,231,10,1
+662,Kolkata,Behala,regular,frequent,low,"Indo-Chinese,Chinese",,310,7,0
+663,Kolkata,Salt Lake,budget,frequent,low,"Bakery,North Indian",,234,6,19
+664,Mumbai,Powai,budget,frequent,high,"Bakery,Punjabi",,275,12,29
+665,Hyderabad,Madhapur,budget,rare,low,"North Indian,Bengali",,294,6,0
+666,Kolkata,Garia,budget,occasional,low,"Fast Food,North Indian",,198,14,26
+667,Hyderabad,Madhapur,regular,frequent,high,"Mughlai,Indo-Chinese",,429,13,13
+668,Hyderabad,Madhapur,budget,occasional,medium,"North Indian,Punjabi",,253,13,9
+669,Bangalore,Whitefield,regular,rare,high,"Cafe,Italian",,400,9,24
+670,Mumbai,Bandra,premium,rare,low,"South Indian,Fast Food",,594,8,8
+671,Hyderabad,Gachibowli,regular,frequent,low,"Italian,Bakery",,397,4,5
+672,Hyderabad,Madhapur,budget,frequent,medium,"Indo-Chinese,Chinese",,175,8,1
+673,Mumbai,Andheri,budget,frequent,high,"Cafe,Chinese",,157,9,30
+674,Delhi,Laxmi Nagar,regular,rare,low,"Punjabi,Bengali",,300,5,24
+675,Delhi,Laxmi Nagar,regular,occasional,medium,"North Indian,Indo-Chinese",,308,11,20
+676,Bangalore,Indiranagar,budget,occasional,low,"North Indian,Chinese",,222,15,19
+677,Mumbai,Bandra,regular,rare,low,"Cafe,Indo-Chinese",,444,4,12
+678,Mumbai,Thane,premium,rare,high,"Punjabi,Indo-Chinese",,642,2,15
+679,Mumbai,Bandra,budget,frequent,medium,"Italian,Street Food",,266,2,19
+680,Mumbai,Powai,budget,frequent,medium,"Street Food,Fast Food",,193,5,8
+681,Delhi,Saket,budget,occasional,medium,"South Indian,North Indian",,202,11,25
+682,Kolkata,Garia,regular,frequent,low,"Mughlai,Cafe",,473,7,17
+683,Bangalore,Koramangala,regular,occasional,medium,"Cafe,South Indian",,349,8,18
+684,Mumbai,Bandra,budget,occasional,medium,"Bakery,Chinese",,260,6,8
+685,Bangalore,Whitefield,budget,occasional,medium,"Mughlai,Street Food",,164,11,22
+686,Bangalore,Indiranagar,regular,rare,low,"Bakery,South Indian",,319,6,14
+687,Hyderabad,Gachibowli,budget,rare,high,"Italian,Bengali",,241,7,7
+688,Mumbai,Thane,premium,occasional,medium,"Fast Food,South Indian",,653,7,6
+689,Hyderabad,Kukatpally,regular,rare,low,"Chinese,Indo-Chinese",,408,2,22
+690,Kolkata,Behala,budget,occasional,high,"South Indian,Bengali",,284,11,26
+691,Hyderabad,Gachibowli,premium,rare,low,"Street Food,Mughlai",,765,12,29
+692,Mumbai,Powai,budget,occasional,medium,"Fast Food,Punjabi",,229,14,9
+693,Bangalore,Indiranagar,budget,occasional,low,"Chinese,Punjabi",,254,11,10
+694,Kolkata,Behala,regular,occasional,high,"Mughlai,Street Food",,320,2,22
+695,Mumbai,Bandra,premium,rare,medium,"Bengali,Cafe",,523,7,1
+696,Bangalore,Whitefield,premium,rare,high,"Bakery,Bengali",,817,7,30
+697,Kolkata,Behala,budget,occasional,low,"Chinese,Bengali",,181,10,22
+698,Hyderabad,Gachibowli,budget,rare,high,"Punjabi,Indo-Chinese",,188,7,23
+699,Delhi,Laxmi Nagar,budget,frequent,medium,"Chinese,Fast Food",,155,3,18
+700,Hyderabad,Kukatpally,premium,frequent,medium,"South Indian,Bengali",,870,7,4
+701,Mumbai,Thane,budget,frequent,medium,"Street Food,Italian",,150,5,14
+702,Bangalore,Whitefield,premium,occasional,medium,"Indo-Chinese,Street Food",,776,12,19
+703,Bangalore,Indiranagar,budget,rare,high,"Italian,Indo-Chinese",,231,9,14
+704,Delhi,Saket,budget,rare,high,"Bengali,Chinese",,204,9,13
+705,Kolkata,Behala,regular,occasional,high,"North Indian,South Indian",,377,5,20
+706,Kolkata,Salt Lake,regular,occasional,low,"Bakery,Bengali",,493,6,7
+707,Delhi,Dwarka,budget,occasional,medium,"Fast Food,Chinese",,241,5,14
+708,Hyderabad,Gachibowli,budget,rare,low,"South Indian,Indo-Chinese",,205,11,8
+709,Hyderabad,Kukatpally,budget,frequent,low,"Street Food,Bengali",,285,7,11
+710,Hyderabad,Madhapur,regular,frequent,medium,"Indo-Chinese,Punjabi",,413,15,6
+711,Mumbai,Andheri,premium,occasional,high,"Mughlai,South Indian",,621,9,27
+712,Mumbai,Powai,premium,frequent,high,"North Indian,Bengali",,578,10,8
+713,Bangalore,Indiranagar,budget,frequent,low,"Italian,Cafe",,152,2,18
+714,Mumbai,Andheri,budget,frequent,medium,"Fast Food,Cafe",,158,1,21
+715,Hyderabad,Gachibowli,budget,frequent,low,"Bengali,Italian",,172,15,10
+716,Kolkata,Garia,budget,frequent,low,"South Indian,Punjabi",,278,14,6
+717,Hyderabad,Kukatpally,premium,rare,medium,"Punjabi,North Indian",,577,2,11
+718,Mumbai,Andheri,budget,occasional,low,"Cafe,Street Food",,213,15,15
+719,Bangalore,Indiranagar,premium,frequent,low,"Punjabi,Indo-Chinese",,838,13,0
+720,Delhi,Dwarka,budget,occasional,low,"Italian,Indo-Chinese",,157,15,25
+721,Hyderabad,Gachibowli,premium,frequent,medium,"Mughlai,Bakery",,687,15,23
+722,Bangalore,Whitefield,budget,rare,medium,"South Indian,Indo-Chinese",,241,3,14
+723,Kolkata,Salt Lake,regular,frequent,high,"Fast Food,Indo-Chinese",,378,9,28
+724,Delhi,Laxmi Nagar,premium,frequent,low,"Street Food,Italian",,559,7,28
+725,Bangalore,Indiranagar,budget,occasional,low,"North Indian,Mughlai",,175,4,22
+726,Delhi,Laxmi Nagar,regular,frequent,medium,"Bengali,Street Food",,367,11,23
+727,Mumbai,Thane,budget,frequent,medium,"Street Food,Punjabi",,298,9,27
+728,Kolkata,Behala,premium,rare,high,"Mughlai,Fast Food",,863,5,15
+729,Kolkata,New Town,budget,occasional,low,"North Indian,Bengali",,185,14,2
+730,Bangalore,Whitefield,regular,rare,medium,"Fast Food,Italian",,448,2,0
+731,Kolkata,Salt Lake,budget,occasional,medium,"Chinese,Mughlai",,294,7,4
+732,Hyderabad,Kukatpally,budget,frequent,medium,"Bakery,South Indian",,253,15,17
+733,Mumbai,Thane,premium,occasional,high,"Chinese,Italian",,600,10,5
+734,Delhi,Dwarka,regular,occasional,high,"Indo-Chinese,Chinese",,411,13,27
+735,Mumbai,Powai,premium,rare,medium,"Punjabi,Street Food",,841,1,9
+736,Hyderabad,Kukatpally,regular,frequent,medium,"Bakery,Punjabi",,386,14,0
+737,Hyderabad,Madhapur,budget,occasional,low,"Bakery,Indo-Chinese",,255,7,10
+738,Kolkata,New Town,regular,occasional,medium,"Indo-Chinese,Cafe",,302,13,25
+739,Mumbai,Thane,budget,frequent,medium,"Cafe,Bakery",,221,5,28
+740,Mumbai,Andheri,regular,frequent,low,"Italian,Street Food",,368,5,1
+741,Hyderabad,Gachibowli,regular,rare,low,"Fast Food,Bengali",,500,4,10
+742,Bangalore,Yelahanka,budget,frequent,low,"South Indian,Cafe",,271,14,10
+743,Hyderabad,Gachibowli,regular,frequent,high,"South Indian,North Indian",,327,6,11
+744,Kolkata,New Town,budget,frequent,low,"Chinese,Punjabi",,163,2,4
+745,Kolkata,New Town,premium,occasional,low,"Indo-Chinese,Fast Food",,579,2,12
+746,Kolkata,Salt Lake,premium,rare,high,"Bakery,Street Food",,850,12,30
+747,Hyderabad,Gachibowli,budget,occasional,high,"Chinese,Punjabi",,206,9,6
+748,Kolkata,Salt Lake,premium,frequent,low,"Street Food,Mughlai",,833,11,21
+749,Kolkata,Salt Lake,budget,occasional,low,"Punjabi,Bengali",,282,1,8
+750,Delhi,Laxmi Nagar,budget,occasional,high,"Bakery,Mughlai",,265,4,7
+751,Bangalore,Yelahanka,budget,rare,medium,"Italian,Bengali",,186,8,19
+752,Delhi,Laxmi Nagar,regular,frequent,medium,"South Indian,Chinese",,381,13,0
+753,Mumbai,Powai,regular,occasional,high,"South Indian,Street Food",,417,1,25
+754,Bangalore,Indiranagar,premium,frequent,medium,"South Indian,Chinese",,513,2,29
+755,Delhi,Rohini,budget,rare,medium,"Punjabi,Indo-Chinese",,209,9,7
+756,Hyderabad,Gachibowli,regular,frequent,medium,"Street Food,South Indian",,410,13,17
+757,Bangalore,Koramangala,regular,occasional,high,"Indo-Chinese,Fast Food",,341,4,25
+758,Hyderabad,Kukatpally,budget,frequent,medium,"Mughlai,Cafe",,263,13,27
+759,Delhi,Laxmi Nagar,budget,occasional,medium,"Mughlai,Indo-Chinese",,284,8,2
+760,Delhi,Saket,regular,occasional,medium,"Chinese,Bakery",,448,2,15
+761,Hyderabad,Kukatpally,regular,rare,low,"South Indian,Street Food",,456,15,15
+762,Delhi,Dwarka,premium,frequent,medium,"Bakery,Indo-Chinese",,724,4,26
+763,Bangalore,Indiranagar,budget,rare,high,"Fast Food,Cafe",,271,7,22
+764,Hyderabad,Kukatpally,regular,frequent,medium,"Italian,Street Food",,397,1,21
+765,Kolkata,Salt Lake,budget,frequent,high,"Punjabi,South Indian",,168,1,26
+766,Hyderabad,Gachibowli,regular,occasional,medium,"Cafe,South Indian",,383,1,13
+767,Hyderabad,Madhapur,budget,rare,high,"Bengali,Fast Food",,293,9,10
+768,Hyderabad,Madhapur,premium,frequent,high,"Punjabi,Bengali",,514,4,9
+769,Kolkata,Salt Lake,budget,frequent,low,"South Indian,Punjabi",,180,1,28
+770,Kolkata,Behala,budget,frequent,high,"Cafe,Chinese",,207,12,24
+771,Delhi,Saket,budget,frequent,low,"Chinese,South Indian",,224,2,3
+772,Delhi,Dwarka,budget,occasional,high,"Bakery,Mughlai",,192,8,8
+773,Hyderabad,Madhapur,regular,frequent,high,"Bengali,North Indian",,487,13,2
+774,Bangalore,Indiranagar,budget,occasional,medium,"Punjabi,South Indian",,165,6,0
+775,Bangalore,Yelahanka,regular,frequent,low,"Cafe,Chinese",,475,5,30
+776,Kolkata,Garia,budget,occasional,high,"Indo-Chinese,Bengali",,154,11,17
+777,Mumbai,Andheri,premium,occasional,medium,"Street Food,Punjabi",,676,1,25
+778,Delhi,Saket,budget,rare,high,"Fast Food,Italian",,247,11,9
+779,Hyderabad,Madhapur,budget,rare,medium,"Fast Food,Bengali",,252,14,7
+780,Hyderabad,Madhapur,regular,frequent,low,"Punjabi,Indo-Chinese",,346,8,17
+781,Kolkata,Salt Lake,budget,rare,medium,"Bengali,Cafe",,279,6,3
+782,Mumbai,Powai,regular,occasional,low,"Bakery,Street Food",,300,6,12
+783,Mumbai,Powai,budget,occasional,high,"Street Food,Bakery",,223,7,8
+784,Bangalore,Whitefield,budget,occasional,high,"Fast Food,North Indian",,170,3,21
+785,Hyderabad,Madhapur,regular,frequent,high,"Mughlai,Bakery",,448,8,19
+786,Bangalore,Yelahanka,regular,occasional,medium,"Italian,Bengali",,429,8,28
+787,Kolkata,New Town,regular,frequent,low,"Bengali,Fast Food",,338,8,19
+788,Kolkata,New Town,regular,occasional,medium,"Mughlai,Bakery",,368,13,14
+789,Delhi,Laxmi Nagar,regular,frequent,medium,"Bakery,Indo-Chinese",,309,14,25
+790,Mumbai,Andheri,regular,frequent,low,"Mughlai,South Indian",,345,14,19
+791,Bangalore,Whitefield,budget,frequent,high,"Mughlai,North Indian",,196,2,29
+792,Hyderabad,Kukatpally,regular,frequent,high,"Indo-Chinese,North Indian",,452,10,2
+793,Delhi,Laxmi Nagar,regular,rare,low,"South Indian,Indo-Chinese",,300,9,2
+794,Hyderabad,Madhapur,regular,frequent,low,"Bakery,North Indian",,401,15,12
+795,Hyderabad,Madhapur,budget,rare,low,"Bengali,Street Food",,251,5,0
+796,Hyderabad,Kukatpally,budget,occasional,medium,"Chinese,Cafe",,287,8,7
+797,Hyderabad,Kukatpally,premium,occasional,medium,"Italian,Punjabi",,831,11,20
+798,Bangalore,Yelahanka,regular,frequent,high,"Street Food,Indo-Chinese",,316,3,24
+799,Bangalore,Yelahanka,regular,frequent,high,"Chinese,Bengali",,467,8,26
+800,Hyderabad,Kukatpally,budget,occasional,medium,"Cafe,Bakery",,222,4,5
+801,Delhi,Laxmi Nagar,premium,occasional,medium,"Street Food,Indo-Chinese",,544,14,27
+802,Delhi,Rohini,premium,frequent,high,"South Indian,Chinese",,645,6,26
+803,Mumbai,Thane,budget,frequent,medium,"Fast Food,Mughlai",,248,11,25
+804,Kolkata,New Town,regular,frequent,high,"Chinese,Bakery",,337,10,30
+805,Delhi,Laxmi Nagar,budget,occasional,medium,"Punjabi,South Indian",,293,3,8
+806,Mumbai,Powai,budget,occasional,low,"Cafe,Punjabi",,300,14,2
+807,Hyderabad,Kukatpally,regular,frequent,high,"Italian,Chinese",,320,6,17
+808,Bangalore,Indiranagar,budget,rare,low,"Mughlai,Chinese",,293,5,20
+809,Delhi,Laxmi Nagar,budget,rare,high,"Cafe,South Indian",,185,2,2
+810,Hyderabad,Madhapur,budget,occasional,medium,"South Indian,Bengali",,157,9,26
+811,Delhi,Dwarka,regular,frequent,medium,"Bakery,Mughlai",,387,11,14
+812,Delhi,Dwarka,budget,frequent,medium,"Chinese,Mughlai",,179,7,22
+813,Hyderabad,Gachibowli,regular,frequent,medium,"South Indian,Chinese",,423,3,19
+814,Hyderabad,Gachibowli,budget,frequent,low,"North Indian,Fast Food",,158,12,26
+815,Hyderabad,Kukatpally,budget,frequent,medium,"Fast Food,North Indian",,296,8,22
+816,Bangalore,Koramangala,budget,rare,medium,"Cafe,Fast Food",,245,5,7
+817,Bangalore,Koramangala,regular,occasional,low,"Fast Food,Chinese",,305,13,23
+818,Hyderabad,Madhapur,budget,rare,medium,"Bakery,South Indian",,208,9,12
+819,Bangalore,Indiranagar,budget,rare,low,"Cafe,Mughlai",,234,10,28
+820,Bangalore,Koramangala,budget,rare,medium,"North Indian,Punjabi",,272,5,4
+821,Bangalore,Whitefield,regular,frequent,high,"Bakery,Fast Food",,424,11,23
+822,Bangalore,Indiranagar,premium,frequent,low,"Italian,Chinese",,537,7,25
+823,Delhi,Saket,budget,occasional,medium,"Cafe,Street Food",,290,11,0
+824,Hyderabad,Madhapur,regular,frequent,high,"Bengali,Bakery",,396,11,20
+825,Mumbai,Bandra,regular,frequent,low,"Italian,Chinese",,407,10,8
+826,Bangalore,Indiranagar,regular,occasional,medium,"Punjabi,North Indian",,314,12,23
+827,Kolkata,Behala,budget,frequent,medium,"Indo-Chinese,Mughlai",,245,1,3
+828,Delhi,Saket,regular,rare,low,"North Indian,Bengali",,380,10,30
+829,Mumbai,Powai,budget,rare,medium,"Bakery,Italian",,211,6,14
+830,Delhi,Saket,budget,rare,low,"Indo-Chinese,North Indian",,245,12,17
+831,Mumbai,Andheri,premium,occasional,low,"Indo-Chinese,Chinese",,838,2,29
+832,Kolkata,New Town,regular,occasional,medium,"Mughlai,Italian",,494,6,10
+833,Mumbai,Thane,regular,rare,high,"Punjabi,Cafe",,450,2,19
+834,Kolkata,Garia,premium,rare,high,"Mughlai,Indo-Chinese",,795,9,4
+835,Delhi,Saket,budget,frequent,low,"Chinese,Indo-Chinese",,153,7,24
+836,Hyderabad,Gachibowli,premium,frequent,high,"North Indian,Italian",,697,11,22
+837,Mumbai,Thane,premium,occasional,medium,"Bengali,Fast Food",,599,9,0
+838,Kolkata,Salt Lake,budget,frequent,low,"Italian,Bakery",,187,9,21
+839,Kolkata,Garia,premium,occasional,high,"Bakery,Mughlai",,577,4,15
+840,Delhi,Rohini,premium,occasional,medium,"Chinese,Mughlai",,723,12,20
+841,Delhi,Rohini,budget,occasional,medium,"South Indian,Bengali",,239,6,11
+842,Mumbai,Powai,budget,occasional,high,"Italian,Indo-Chinese",,158,3,16
+843,Delhi,Rohini,budget,frequent,medium,"Punjabi,Bakery",,283,2,22
+844,Hyderabad,Gachibowli,premium,frequent,high,"Bakery,Street Food",,727,1,28
+845,Hyderabad,Gachibowli,regular,frequent,medium,"Chinese,Bakery",,445,3,0
+846,Delhi,Saket,budget,occasional,medium,"Italian,North Indian",,264,15,1
+847,Bangalore,Indiranagar,regular,occasional,low,"Indo-Chinese,Mughlai",,374,13,3
+848,Delhi,Laxmi Nagar,regular,occasional,low,"Bengali,Fast Food",,474,2,15
+849,Hyderabad,Kukatpally,budget,frequent,medium,"Fast Food,Cafe",,187,1,13
+850,Bangalore,Koramangala,regular,occasional,low,"Bengali,Fast Food",,485,8,17
+851,Bangalore,Whitefield,budget,occasional,high,"Mughlai,Bakery",,213,3,10
+852,Hyderabad,Kukatpally,budget,rare,medium,"South Indian,Fast Food",,277,8,8
+853,Hyderabad,Kukatpally,budget,rare,low,"South Indian,Indo-Chinese",,240,15,22
+854,Delhi,Saket,budget,occasional,low,"South Indian,Bakery",,257,5,16
+855,Mumbai,Andheri,regular,frequent,medium,"Indo-Chinese,Bengali",,336,11,24
+856,Bangalore,Whitefield,budget,occasional,medium,"Indo-Chinese,Chinese",,295,6,22
+857,Hyderabad,Gachibowli,budget,occasional,low,"Chinese,Street Food",,171,2,14
+858,Mumbai,Bandra,regular,occasional,medium,"South Indian,Street Food",,360,13,30
+859,Mumbai,Andheri,budget,occasional,high,"North Indian,Chinese",,229,1,24
+860,Hyderabad,Madhapur,budget,frequent,high,"Indo-Chinese,South Indian",,193,14,16
+861,Mumbai,Bandra,regular,occasional,low,"South Indian,Bengali",,318,8,27
+862,Hyderabad,Gachibowli,budget,occasional,medium,"Cafe,South Indian",,158,4,13
+863,Hyderabad,Gachibowli,premium,rare,low,"North Indian,Indo-Chinese",,679,14,14
+864,Kolkata,Salt Lake,premium,rare,medium,"Indo-Chinese,Fast Food",,511,12,21
+865,Hyderabad,Kukatpally,budget,frequent,low,"Indo-Chinese,Italian",,292,11,26
+866,Mumbai,Bandra,budget,rare,high,"Cafe,Indo-Chinese",,187,2,9
+867,Bangalore,Yelahanka,regular,occasional,high,"South Indian,Bakery",,430,11,8
+868,Hyderabad,Kukatpally,budget,frequent,high,"Chinese,Cafe",,197,12,15
+869,Kolkata,Behala,regular,occasional,medium,"Chinese,Street Food",,400,3,6
+870,Mumbai,Thane,budget,rare,high,"Street Food,Bengali",,169,2,4
+871,Mumbai,Powai,budget,frequent,high,"Italian,Chinese",,186,13,9
+872,Bangalore,Koramangala,budget,frequent,medium,"North Indian,Chinese",,222,15,26
+873,Delhi,Saket,regular,rare,medium,"Bakery,South Indian",,447,13,28
+874,Bangalore,Whitefield,premium,frequent,medium,"Bakery,Bengali",,514,13,26
+875,Mumbai,Bandra,premium,rare,medium,"Mughlai,Chinese",,851,11,28
+876,Kolkata,New Town,budget,occasional,low,"Street Food,Fast Food",,281,5,21
+877,Hyderabad,Madhapur,regular,rare,low,"Bengali,Mughlai",,450,2,5
+878,Mumbai,Andheri,budget,rare,low,"North Indian,Punjabi",,246,10,3
+879,Kolkata,New Town,budget,rare,medium,"Italian,Bengali",,160,10,21
+880,Hyderabad,Gachibowli,regular,frequent,medium,"Indo-Chinese,Bakery",,333,11,27
+881,Kolkata,Garia,regular,occasional,high,"Italian,North Indian",,362,13,8
+882,Kolkata,Behala,budget,frequent,low,"Bengali,Italian",,225,13,1
+883,Bangalore,Whitefield,budget,occasional,high,"Fast Food,Indo-Chinese",,279,3,12
+884,Mumbai,Powai,budget,frequent,high,"Street Food,South Indian",,246,1,3
+885,Hyderabad,Kukatpally,budget,occasional,high,"Cafe,Indo-Chinese",,166,11,18
+886,Kolkata,New Town,budget,frequent,high,"North Indian,Punjabi",,288,7,21
+887,Delhi,Dwarka,budget,rare,high,"Street Food,Chinese",,199,2,26
+888,Hyderabad,Kukatpally,budget,frequent,high,"Chinese,Indo-Chinese",,250,5,12
+889,Hyderabad,Madhapur,budget,frequent,low,"Street Food,Chinese",,229,1,1
+890,Kolkata,Garia,premium,occasional,medium,"Street Food,Indo-Chinese",,548,15,3
+891,Hyderabad,Gachibowli,budget,rare,medium,"Mughlai,Indo-Chinese",,166,15,8
+892,Bangalore,Koramangala,budget,frequent,medium,"Bengali,Cafe",,247,5,29
+893,Delhi,Rohini,budget,frequent,medium,"Cafe,Mughlai",,224,15,0
+894,Mumbai,Andheri,regular,frequent,medium,"South Indian,Cafe",,497,7,19
+895,Bangalore,Koramangala,budget,frequent,medium,"Chinese,Bengali",,185,5,15
+896,Hyderabad,Gachibowli,premium,occasional,low,"North Indian,Fast Food",,833,12,3
+897,Mumbai,Andheri,budget,frequent,medium,"Bakery,Fast Food",,237,1,2
+898,Kolkata,Behala,budget,occasional,low,"Bakery,Cafe",,226,9,29
+899,Bangalore,Yelahanka,budget,frequent,high,"Street Food,Bakery",,198,4,0
+900,Hyderabad,Gachibowli,budget,occasional,high,"Cafe,Punjabi",,151,13,13
+901,Bangalore,Indiranagar,budget,occasional,low,"Fast Food,Indo-Chinese",,169,6,18
+902,Kolkata,Behala,budget,frequent,medium,"Bengali,Indo-Chinese",,275,15,12
+903,Hyderabad,Kukatpally,premium,occasional,low,"North Indian,Mughlai",,896,14,5
+904,Mumbai,Thane,budget,frequent,medium,"Bakery,Bengali",,153,7,29
+905,Mumbai,Bandra,budget,rare,low,"Cafe,Mughlai",,233,12,13
+906,Delhi,Saket,regular,occasional,high,"Street Food,South Indian",,499,14,1
+907,Hyderabad,Kukatpally,premium,occasional,medium,"Mughlai,North Indian",,636,2,9
+908,Kolkata,New Town,budget,rare,medium,"South Indian,Mughlai",,173,1,13
+909,Hyderabad,Gachibowli,regular,occasional,low,"Chinese,Fast Food",,497,5,2
+910,Hyderabad,Gachibowli,budget,occasional,medium,"Chinese,Italian",,284,6,28
+911,Hyderabad,Gachibowli,budget,frequent,medium,"Indo-Chinese,Fast Food",,275,12,26
+912,Hyderabad,Madhapur,premium,frequent,medium,"Mughlai,Punjabi",,724,5,22
+913,Hyderabad,Madhapur,premium,occasional,medium,"Cafe,Punjabi",,518,13,5
+914,Bangalore,Koramangala,budget,frequent,high,"Indo-Chinese,North Indian",,184,6,20
+915,Bangalore,Indiranagar,regular,frequent,medium,"South Indian,Italian",,450,15,28
+916,Mumbai,Andheri,regular,occasional,medium,"Cafe,North Indian",,329,10,7
+917,Bangalore,Yelahanka,regular,frequent,low,"North Indian,South Indian",,359,2,2
+918,Mumbai,Thane,regular,frequent,high,"Indo-Chinese,North Indian",,441,13,14
+919,Kolkata,Garia,premium,occasional,medium,"Mughlai,South Indian",,754,9,8
+920,Kolkata,Salt Lake,regular,frequent,high,"South Indian,Cafe",,451,10,1
+921,Kolkata,Salt Lake,regular,occasional,medium,"Street Food,North Indian",,477,7,16
+922,Kolkata,Salt Lake,premium,occasional,low,"Italian,Fast Food",,799,14,18
+923,Kolkata,New Town,regular,rare,low,"Italian,Mughlai",,331,1,21
+924,Mumbai,Bandra,regular,occasional,low,"Street Food,Bakery",,308,12,4
+925,Bangalore,Whitefield,budget,frequent,low,"North Indian,Cafe",,191,14,12
+926,Mumbai,Bandra,budget,occasional,high,"North Indian,South Indian",,210,4,21
+927,Bangalore,Yelahanka,premium,rare,low,"Indo-Chinese,Italian",,839,12,11
+928,Delhi,Laxmi Nagar,regular,occasional,medium,"Cafe,South Indian",,481,14,3
+929,Mumbai,Thane,budget,occasional,high,"Italian,South Indian",,235,1,20
+930,Delhi,Dwarka,regular,rare,medium,"Mughlai,Punjabi",,366,3,8
+931,Delhi,Dwarka,budget,occasional,high,"Cafe,South Indian",,159,12,29
+932,Kolkata,New Town,premium,occasional,low,"Italian,Indo-Chinese",,502,10,8
+933,Kolkata,Salt Lake,budget,rare,high,"Street Food,Punjabi",,284,7,20
+934,Bangalore,Koramangala,premium,occasional,high,"Fast Food,Cafe",,576,5,12
+935,Mumbai,Thane,budget,frequent,medium,"Cafe,Italian",,172,8,15
+936,Delhi,Saket,premium,occasional,low,"Bakery,Punjabi",,565,3,20
+937,Mumbai,Powai,regular,occasional,high,"Bengali,Fast Food",,326,15,23
+938,Kolkata,Garia,premium,rare,low,"Bakery,Cafe",,660,1,30
+939,Delhi,Saket,budget,occasional,medium,"Chinese,Fast Food",,221,5,7
+940,Kolkata,Behala,regular,rare,low,"Fast Food,Punjabi",,461,3,15
+941,Hyderabad,Gachibowli,budget,frequent,high,"Punjabi,Chinese",,191,3,1
+942,Kolkata,Salt Lake,budget,frequent,high,"South Indian,Mughlai",,172,1,10
+943,Kolkata,Garia,budget,occasional,medium,"South Indian,Italian",,273,14,10
+944,Hyderabad,Gachibowli,budget,occasional,high,"Italian,Bakery",,290,3,29
+945,Kolkata,Salt Lake,budget,occasional,medium,"North Indian,Chinese",,183,4,22
+946,Delhi,Dwarka,budget,rare,high,"Bakery,South Indian",,168,7,3
+947,Delhi,Laxmi Nagar,regular,occasional,high,"Indo-Chinese,North Indian",,452,6,27
+948,Delhi,Saket,regular,frequent,low,"Bengali,North Indian",,350,15,0
+949,Kolkata,Behala,premium,rare,medium,"Italian,Indo-Chinese",,520,5,24
+950,Delhi,Laxmi Nagar,regular,occasional,high,"Cafe,Chinese",,443,9,13
+951,Mumbai,Powai,premium,occasional,low,"Chinese,Punjabi",,809,8,10
+952,Delhi,Saket,budget,frequent,low,"Indo-Chinese,Italian",,169,6,30
+953,Kolkata,Garia,budget,rare,low,"Bengali,Street Food",,247,10,27
+954,Bangalore,Yelahanka,premium,rare,low,"Street Food,Bakery",,843,10,21
+955,Bangalore,Koramangala,regular,rare,medium,"Punjabi,Italian",,341,14,16
+956,Mumbai,Powai,regular,occasional,high,"Fast Food,Indo-Chinese",,386,4,28
+957,Bangalore,Koramangala,budget,rare,medium,"Chinese,Indo-Chinese",,231,2,16
+958,Hyderabad,Kukatpally,regular,occasional,low,"Chinese,Street Food",,412,12,20
+959,Hyderabad,Madhapur,regular,frequent,low,"Cafe,Street Food",,442,2,3
+960,Bangalore,Indiranagar,premium,frequent,medium,"Street Food,South Indian",,583,14,23
+961,Delhi,Laxmi Nagar,budget,frequent,high,"Italian,Indo-Chinese",,241,11,17
+962,Mumbai,Andheri,budget,frequent,medium,"Indo-Chinese,North Indian",,292,14,16
+963,Mumbai,Thane,budget,occasional,low,"North Indian,Bakery",,221,12,8
+964,Bangalore,Indiranagar,budget,frequent,medium,"Mughlai,Bengali",,223,7,19
+965,Hyderabad,Kukatpally,regular,occasional,medium,"Cafe,Fast Food",,418,3,3
+966,Bangalore,Indiranagar,budget,rare,high,"Bengali,Street Food",,285,6,0
+967,Delhi,Dwarka,budget,frequent,high,"Cafe,Bakery",,282,14,20
+968,Mumbai,Bandra,regular,occasional,low,"Fast Food,Indo-Chinese",,378,11,12
+969,Hyderabad,Madhapur,premium,rare,medium,"Bengali,Fast Food",,846,2,26
+970,Bangalore,Yelahanka,budget,occasional,high,"Street Food,Fast Food",,247,1,5
+971,Hyderabad,Gachibowli,regular,occasional,high,"Indo-Chinese,Bengali",,437,7,26
+972,Delhi,Saket,budget,frequent,high,"South Indian,Mughlai",,190,9,27
+973,Bangalore,Indiranagar,budget,occasional,low,"Punjabi,Fast Food",,230,14,3
+974,Delhi,Laxmi Nagar,regular,rare,low,"Bengali,Street Food",,303,6,2
+975,Mumbai,Powai,regular,rare,high,"South Indian,North Indian",,482,14,5
+976,Mumbai,Thane,budget,frequent,low,"Cafe,Fast Food",,184,10,4
+977,Mumbai,Powai,regular,frequent,medium,"Fast Food,Bakery",,305,7,0
+978,Mumbai,Powai,budget,rare,medium,"Bakery,Bengali",,186,6,15
+979,Bangalore,Whitefield,regular,occasional,high,"South Indian,Mughlai",,340,9,10
+980,Hyderabad,Kukatpally,premium,occasional,high,"Punjabi,Bengali",,524,2,26
+981,Delhi,Laxmi Nagar,budget,rare,high,"South Indian,North Indian",,204,1,16
+982,Hyderabad,Kukatpally,budget,rare,medium,"Street Food,Punjabi",,177,2,17
+983,Delhi,Dwarka,premium,frequent,high,"South Indian,Mughlai",,897,8,28
+984,Hyderabad,Madhapur,budget,frequent,low,"Italian,Punjabi",,251,10,26
+985,Hyderabad,Madhapur,regular,occasional,low,"South Indian,Punjabi",,384,10,25
+986,Kolkata,Garia,premium,rare,high,"Fast Food,Indo-Chinese",,535,11,3
+987,Hyderabad,Gachibowli,budget,occasional,low,"Cafe,Punjabi",,252,7,22
+988,Delhi,Laxmi Nagar,premium,rare,high,"North Indian,Fast Food",,568,12,9
+989,Bangalore,Koramangala,premium,occasional,medium,"North Indian,Street Food",,670,3,5
+990,Kolkata,Salt Lake,budget,occasional,medium,"Mughlai,Cafe",,192,7,13
+991,Delhi,Dwarka,regular,occasional,low,"North Indian,Mughlai",,347,1,12
+992,Bangalore,Yelahanka,budget,rare,medium,"Chinese,Fast Food",,204,12,2
+993,Mumbai,Powai,budget,rare,low,"Fast Food,South Indian",,155,12,28
+994,Delhi,Saket,budget,rare,low,"Italian,Street Food",,210,14,3
+995,Delhi,Dwarka,budget,occasional,high,"Mughlai,Street Food",,193,7,23
+996,Bangalore,Indiranagar,premium,rare,low,"Indo-Chinese,Italian",,630,10,29
+997,Hyderabad,Gachibowli,regular,frequent,low,"Fast Food,Bengali",,391,13,8
+998,Mumbai,Andheri,budget,frequent,medium,"Fast Food,Punjabi",,215,1,30
+999,Mumbai,Andheri,budget,frequent,high,"Bengali,Bakery",,214,3,3
+1000,Kolkata,Salt Lake,budget,rare,low,"Punjabi,Cafe",,209,12,26

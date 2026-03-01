@@ -1,0 +1,1711 @@
+item_id,restaurant_id,item_name,item_category,cuisine_type,veg_nonveg_flag,price,item_popularity_score,addon_candidate_flag
+1,1,Veg Burger,main,Street Food,non-veg,324,9424,0
+2,1,Butter Chicken,main,Street Food,veg,336,6159,0
+3,1,Fried Rice,main,Street Food,veg,272,10009,0
+4,1,Chicken Roll,main,Street Food,non-veg,325,4853,0
+5,1,Fried Rice,main,Street Food,veg,344,9934,0
+6,2,Veg Burger,main,Punjabi,veg,199,8060,0
+7,2,Veg Thali,main,Punjabi,non-veg,185,10245,0
+8,2,Fried Rice,main,Punjabi,non-veg,287,6826,0
+9,2,Veg Burger,main,Punjabi,veg,316,5579,0
+10,2,Rasgulla,dessert,Dessert,veg,143,1996,1
+11,2,Pepsi,drink,Beverage,veg,77,10394,1
+12,2,Lemonade,drink,Beverage,veg,110,8937,1
+13,3,Butter Chicken,main,Cafe,non-veg,219,9088,0
+14,3,Veg Thali,main,Cafe,veg,234,10670,0
+15,3,Chicken Biryani,main,Cafe,veg,264,6387,0
+16,3,Paneer Butter Masala,main,Cafe,non-veg,183,11763,0
+17,3,Paneer Butter Masala,main,Cafe,non-veg,311,11407,0
+18,3,Paneer Tikka,side,Cafe,veg,74,4770,1
+19,3,Paneer Tikka,side,Cafe,veg,65,7979,1
+20,3,Paneer Tikka,side,Cafe,veg,98,5364,1
+21,3,French Fries,side,Cafe,veg,78,6646,1
+22,3,Brownie,dessert,Dessert,veg,132,6237,1
+23,3,Ice Cream,dessert,Dessert,veg,123,6699,1
+24,3,Lemonade,drink,Beverage,veg,91,8211,1
+25,4,Chicken Roll,main,Indo-Chinese,veg,254,7358,0
+26,4,Chicken Biryani,main,Indo-Chinese,veg,291,4339,0
+27,4,Chicken Roll,main,Indo-Chinese,non-veg,189,10577,0
+28,4,Veg Thali,main,Indo-Chinese,veg,289,3517,0
+29,4,French Fries,side,Indo-Chinese,veg,54,5597,1
+30,4,French Fries,side,Indo-Chinese,veg,55,4749,1
+31,4,Veg Pakora,side,Indo-Chinese,veg,75,4150,1
+32,4,Salan,side,Indo-Chinese,veg,95,7016,1
+33,4,Ice Cream,dessert,Dessert,veg,128,5215,1
+34,4,Ice Cream,dessert,Dessert,veg,130,3624,1
+35,4,Gulab Jamun,dessert,Dessert,veg,61,5898,1
+36,4,Cold Coffee,drink,Beverage,veg,94,5492,1
+37,4,Cold Coffee,drink,Beverage,veg,67,11889,1
+38,5,Masala Dosa,main,Street Food,non-veg,288,3419,0
+39,5,Chicken Biryani,main,Street Food,non-veg,197,8724,0
+40,5,Butter Chicken,main,Street Food,non-veg,347,11460,0
+41,5,Veg Burger,main,Street Food,veg,330,10606,0
+42,5,Masala Dosa,main,Street Food,veg,282,10377,0
+43,5,Veg Burger,main,Street Food,veg,219,9665,0
+44,5,Ice Cream,dessert,Dessert,veg,97,4226,1
+45,5,Ice Cream,dessert,Dessert,veg,84,6123,1
+46,5,Gulab Jamun,dessert,Dessert,veg,138,1934,1
+47,5,Coke,drink,Beverage,veg,100,9234,1
+48,5,Lassi,drink,Beverage,veg,56,9122,1
+49,6,Chicken Biryani,main,South Indian,veg,309,11071,0
+50,6,Paneer Butter Masala,main,South Indian,non-veg,226,9027,0
+51,6,Veg Thali,main,South Indian,veg,231,8585,0
+52,6,Masala Dosa,main,South Indian,veg,344,6490,0
+53,7,Chicken Biryani,main,Cafe,non-veg,233,3451,0
+54,7,Butter Chicken,main,Cafe,veg,226,4278,0
+55,7,Veg Thali,main,Cafe,non-veg,253,6657,0
+56,7,Chicken Biryani,main,Cafe,veg,234,9664,0
+57,7,Veg Thali,main,Cafe,veg,305,8461,0
+58,7,French Fries,side,Cafe,veg,78,4434,1
+59,7,Salan,side,Cafe,veg,103,5608,1
+60,7,Paneer Tikka,side,Cafe,veg,102,8242,1
+61,7,Gulab Jamun,dessert,Dessert,veg,125,1546,1
+62,7,Brownie,dessert,Dessert,veg,106,6928,1
+63,7,Ice Cream,dessert,Dessert,veg,74,2366,1
+64,7,Coke,drink,Beverage,veg,80,9739,1
+65,8,Chicken Biryani,main,Mughlai,non-veg,215,9450,0
+66,8,Chicken Biryani,main,Mughlai,non-veg,297,10868,0
+67,8,Chicken Biryani,main,Mughlai,non-veg,297,3741,0
+68,8,Chicken Roll,main,Mughlai,veg,193,11724,0
+69,8,Butter Chicken,main,Mughlai,non-veg,312,11950,0
+70,8,Fried Rice,main,Mughlai,veg,292,6506,0
+71,9,Masala Dosa,main,Punjabi,veg,313,9535,0
+72,9,Chicken Biryani,main,Punjabi,veg,192,9881,0
+73,9,Fried Rice,main,Punjabi,non-veg,242,5983,0
+74,9,Chicken Biryani,main,Punjabi,veg,206,5730,0
+75,9,Brownie,dessert,Dessert,veg,63,6284,1
+76,9,Rasgulla,dessert,Dessert,veg,91,2346,1
+77,9,Pepsi,drink,Beverage,veg,98,6004,1
+78,10,Butter Chicken,main,Street Food,non-veg,319,7982,0
+79,10,Veg Burger,main,Street Food,non-veg,278,5241,0
+80,10,Veg Thali,main,Street Food,veg,189,9220,0
+81,10,Fried Rice,main,Street Food,veg,243,9719,0
+82,10,Paneer Butter Masala,main,Street Food,veg,209,8359,0
+83,10,Raita,side,Street Food,veg,105,3161,1
+84,10,Veg Pakora,side,Street Food,veg,45,4529,1
+85,10,Salan,side,Street Food,veg,59,3387,1
+86,10,French Fries,side,Street Food,veg,50,7663,1
+87,10,Brownie,dessert,Dessert,veg,105,7901,1
+88,10,Brownie,dessert,Dessert,veg,62,4596,1
+89,10,Cold Coffee,drink,Beverage,veg,119,12102,1
+90,10,Pepsi,drink,Beverage,veg,48,13780,1
+91,11,Chicken Biryani,main,Bengali,non-veg,227,8517,0
+92,11,Veg Burger,main,Bengali,non-veg,286,3420,0
+93,11,Paneer Butter Masala,main,Bengali,veg,314,9083,0
+94,11,Masala Dosa,main,Bengali,non-veg,192,6323,0
+95,11,Butter Chicken,main,Bengali,non-veg,197,10143,0
+96,11,Ice Cream,dessert,Dessert,veg,126,3984,1
+97,11,Rasgulla,dessert,Dessert,veg,105,4873,1
+98,11,Rasgulla,dessert,Dessert,veg,135,6072,1
+99,12,Chicken Biryani,main,South Indian,non-veg,245,9596,0
+100,12,Masala Dosa,main,South Indian,non-veg,290,9569,0
+101,12,Butter Chicken,main,South Indian,non-veg,195,8328,0
+102,12,Veg Thali,main,South Indian,non-veg,294,4513,0
+103,12,Fried Rice,main,South Indian,non-veg,263,6299,0
+104,12,Paneer Tikka,side,South Indian,veg,51,4675,1
+105,12,Paneer Tikka,side,South Indian,veg,112,6954,1
+106,12,Brownie,dessert,Dessert,veg,86,2936,1
+107,12,Gulab Jamun,dessert,Dessert,veg,86,6677,1
+108,12,Rasgulla,dessert,Dessert,veg,148,4346,1
+109,12,Cold Coffee,drink,Beverage,veg,111,11840,1
+110,12,Lemonade,drink,Beverage,veg,62,12466,1
+111,12,Cold Coffee,drink,Beverage,veg,63,13844,1
+112,13,Chicken Roll,main,Bakery,veg,294,4445,0
+113,13,Veg Thali,main,Bakery,veg,283,4099,0
+114,13,Veg Burger,main,Bakery,veg,344,8159,0
+115,13,Masala Dosa,main,Bakery,veg,280,4789,0
+116,13,Butter Chicken,main,Bakery,non-veg,297,10979,0
+117,13,Paneer Tikka,side,Bakery,veg,60,2698,1
+118,13,Paneer Tikka,side,Bakery,veg,106,5721,1
+119,13,Gulab Jamun,dessert,Dessert,veg,143,6819,1
+120,13,Ice Cream,dessert,Dessert,veg,60,6648,1
+121,13,Pepsi,drink,Beverage,veg,81,7809,1
+122,14,Paneer Butter Masala,main,Chinese,non-veg,187,8336,0
+123,14,Veg Burger,main,Chinese,veg,334,4236,0
+124,14,Masala Dosa,main,Chinese,non-veg,222,5078,0
+125,14,Veg Burger,main,Chinese,veg,308,11050,0
+126,14,Veg Burger,main,Chinese,non-veg,331,11084,0
+127,15,Chicken Roll,main,Italian,non-veg,312,8188,0
+128,15,Masala Dosa,main,Italian,veg,234,6367,0
+129,15,Butter Chicken,main,Italian,veg,225,7151,0
+130,15,Paneer Butter Masala,main,Italian,non-veg,244,7279,0
+131,15,Paneer Butter Masala,main,Italian,non-veg,233,9154,0
+132,15,Veg Thali,main,Italian,non-veg,244,5900,0
+133,16,Masala Dosa,main,North Indian,non-veg,219,6992,0
+134,16,Butter Chicken,main,North Indian,non-veg,263,7318,0
+135,16,Masala Dosa,main,North Indian,non-veg,193,10847,0
+136,16,Veg Thali,main,North Indian,non-veg,287,5597,0
+137,16,Butter Chicken,main,North Indian,veg,328,8152,0
+138,16,Veg Thali,main,North Indian,non-veg,246,4165,0
+139,16,Veg Pakora,side,North Indian,veg,96,3947,1
+140,16,Salan,side,North Indian,veg,101,4703,1
+141,16,French Fries,side,North Indian,veg,53,2741,1
+142,17,Chicken Roll,main,Mughlai,non-veg,333,8788,0
+143,17,Chicken Biryani,main,Mughlai,non-veg,315,5552,0
+144,17,Paneer Butter Masala,main,Mughlai,veg,203,11031,0
+145,17,Chicken Biryani,main,Mughlai,veg,331,10257,0
+146,17,Veg Burger,main,Mughlai,veg,238,11133,0
+147,17,Chicken Roll,main,Mughlai,non-veg,274,7621,0
+148,18,Masala Dosa,main,North Indian,veg,199,7154,0
+149,18,Veg Burger,main,North Indian,non-veg,316,3956,0
+150,18,Veg Burger,main,North Indian,non-veg,217,4394,0
+151,18,Veg Burger,main,North Indian,veg,294,8544,0
+152,18,Chicken Roll,main,North Indian,non-veg,324,5592,0
+153,18,Salan,side,North Indian,veg,111,7995,1
+154,18,Paneer Tikka,side,North Indian,veg,85,4083,1
+155,18,Paneer Tikka,side,North Indian,veg,111,7963,1
+156,18,Gulab Jamun,dessert,Dessert,veg,124,6622,1
+157,18,Ice Cream,dessert,Dessert,veg,134,3105,1
+158,18,Rasgulla,dessert,Dessert,veg,124,2255,1
+159,18,Lemonade,drink,Beverage,veg,101,4058,1
+160,18,Pepsi,drink,Beverage,veg,115,5350,1
+161,18,Coke,drink,Beverage,veg,74,10701,1
+162,19,Butter Chicken,main,North Indian,veg,334,4389,0
+163,19,Veg Thali,main,North Indian,non-veg,268,9000,0
+164,19,Veg Burger,main,North Indian,non-veg,206,3969,0
+165,19,Chicken Roll,main,North Indian,veg,329,10409,0
+166,19,Veg Thali,main,North Indian,non-veg,282,7504,0
+167,19,Veg Pakora,side,North Indian,veg,40,2199,1
+168,19,Salan,side,North Indian,veg,58,7779,1
+169,19,French Fries,side,North Indian,veg,108,6000,1
+170,19,Gulab Jamun,dessert,Dessert,veg,83,7048,1
+171,19,Ice Cream,dessert,Dessert,veg,120,6728,1
+172,19,Pepsi,drink,Beverage,veg,73,8012,1
+173,19,Cold Coffee,drink,Beverage,veg,76,13753,1
+174,19,Pepsi,drink,Beverage,veg,107,9024,1
+175,20,Veg Burger,main,Indo-Chinese,non-veg,226,5574,0
+176,20,Chicken Roll,main,Indo-Chinese,veg,317,8691,0
+177,20,Fried Rice,main,Indo-Chinese,non-veg,260,5398,0
+178,20,Masala Dosa,main,Indo-Chinese,veg,334,6381,0
+179,20,Veg Burger,main,Indo-Chinese,non-veg,209,9289,0
+180,20,Masala Dosa,main,Indo-Chinese,veg,316,4341,0
+181,20,Rasgulla,dessert,Dessert,veg,128,4259,1
+182,20,Rasgulla,dessert,Dessert,veg,118,3746,1
+183,20,Rasgulla,dessert,Dessert,veg,62,6848,1
+184,20,Lassi,drink,Beverage,veg,120,3812,1
+185,21,Veg Thali,main,Cafe,non-veg,315,6419,0
+186,21,Paneer Butter Masala,main,Cafe,veg,197,10799,0
+187,21,Fried Rice,main,Cafe,non-veg,349,9878,0
+188,21,Paneer Butter Masala,main,Cafe,non-veg,310,6632,0
+189,21,Chicken Biryani,main,Cafe,veg,337,9020,0
+190,22,Butter Chicken,main,Bengali,non-veg,344,7046,0
+191,22,Butter Chicken,main,Bengali,veg,341,7570,0
+192,22,Veg Thali,main,Bengali,non-veg,326,9771,0
+193,22,Masala Dosa,main,Bengali,non-veg,248,9677,0
+194,23,Fried Rice,main,Italian,non-veg,184,9632,0
+195,23,Masala Dosa,main,Italian,non-veg,325,7801,0
+196,23,Veg Burger,main,Italian,non-veg,280,5628,0
+197,23,Masala Dosa,main,Italian,veg,265,10325,0
+198,23,Chicken Roll,main,Italian,veg,245,9200,0
+199,23,Veg Thali,main,Italian,veg,308,9983,0
+200,23,Veg Pakora,side,Italian,veg,106,6588,1
+201,23,Salan,side,Italian,veg,70,7197,1
+202,23,Paneer Tikka,side,Italian,veg,113,4465,1
+203,23,Paneer Tikka,side,Italian,veg,47,7682,1
+204,24,Fried Rice,main,Fast Food,veg,308,5090,0
+205,24,Chicken Biryani,main,Fast Food,non-veg,215,11791,0
+206,24,Fried Rice,main,Fast Food,veg,282,3496,0
+207,24,Masala Dosa,main,Fast Food,veg,245,11747,0
+208,24,Salan,side,Fast Food,veg,91,7802,1
+209,24,French Fries,side,Fast Food,veg,40,5577,1
+210,24,French Fries,side,Fast Food,veg,97,7100,1
+211,24,Ice Cream,dessert,Dessert,veg,63,2270,1
+212,24,Ice Cream,dessert,Dessert,veg,73,7235,1
+213,24,Gulab Jamun,dessert,Dessert,veg,119,3708,1
+214,24,Cold Coffee,drink,Beverage,veg,67,6241,1
+215,24,Cold Coffee,drink,Beverage,veg,55,10738,1
+216,24,Lemonade,drink,Beverage,veg,106,12653,1
+217,25,Fried Rice,main,Bakery,veg,249,6673,0
+218,25,Fried Rice,main,Bakery,non-veg,285,6231,0
+219,25,Paneer Butter Masala,main,Bakery,veg,335,7048,0
+220,25,Paneer Butter Masala,main,Bakery,veg,266,9241,0
+221,25,Veg Pakora,side,Bakery,veg,109,7016,1
+222,25,Salan,side,Bakery,veg,60,8329,1
+223,25,French Fries,side,Bakery,veg,73,3503,1
+224,25,Rasgulla,dessert,Dessert,veg,143,7053,1
+225,25,Ice Cream,dessert,Dessert,veg,111,6934,1
+226,25,Gulab Jamun,dessert,Dessert,veg,91,4760,1
+227,25,Lemonade,drink,Beverage,veg,82,12515,1
+228,25,Cold Coffee,drink,Beverage,veg,74,10551,1
+229,25,Coke,drink,Beverage,veg,46,13590,1
+230,26,Veg Thali,main,Bengali,veg,280,9278,0
+231,26,Masala Dosa,main,Bengali,veg,276,10411,0
+232,26,Paneer Butter Masala,main,Bengali,non-veg,314,4162,0
+233,26,Fried Rice,main,Bengali,veg,329,10032,0
+234,26,Paneer Tikka,side,Bengali,veg,107,3228,1
+235,26,Veg Pakora,side,Bengali,veg,93,7978,1
+236,26,Veg Pakora,side,Bengali,veg,100,8304,1
+237,27,Chicken Roll,main,Bengali,veg,285,10491,0
+238,27,Veg Burger,main,Bengali,non-veg,336,5680,0
+239,27,Chicken Biryani,main,Bengali,veg,282,4031,0
+240,27,Fried Rice,main,Bengali,non-veg,341,4990,0
+241,27,Butter Chicken,main,Bengali,non-veg,257,3394,0
+242,27,Veg Thali,main,Bengali,non-veg,193,5072,0
+243,27,French Fries,side,Bengali,veg,83,7768,1
+244,27,French Fries,side,Bengali,veg,86,8132,1
+245,27,French Fries,side,Bengali,veg,116,2514,1
+246,27,Brownie,dessert,Dessert,veg,65,6459,1
+247,27,Coke,drink,Beverage,veg,120,3047,1
+248,27,Lassi,drink,Beverage,veg,65,11521,1
+249,28,Veg Burger,main,North Indian,veg,259,4285,0
+250,28,Veg Thali,main,North Indian,veg,191,5662,0
+251,28,Masala Dosa,main,North Indian,veg,324,9526,0
+252,28,Paneer Butter Masala,main,North Indian,non-veg,300,10673,0
+253,28,Chicken Biryani,main,North Indian,veg,261,6361,0
+254,28,Chicken Roll,main,North Indian,non-veg,261,10965,0
+255,28,Gulab Jamun,dessert,Dessert,veg,136,6233,1
+256,28,Coke,drink,Beverage,veg,116,10473,1
+257,29,Fried Rice,main,Bengali,non-veg,187,9548,0
+258,29,Veg Burger,main,Bengali,non-veg,281,10653,0
+259,29,Paneer Butter Masala,main,Bengali,non-veg,319,8854,0
+260,29,Veg Thali,main,Bengali,veg,256,7907,0
+261,29,Chicken Biryani,main,Bengali,veg,283,8412,0
+262,29,Veg Burger,main,Bengali,veg,193,7973,0
+263,30,Butter Chicken,main,Chinese,non-veg,334,5581,0
+264,30,Fried Rice,main,Chinese,non-veg,250,4696,0
+265,30,Veg Burger,main,Chinese,non-veg,207,4913,0
+266,30,Chicken Roll,main,Chinese,non-veg,278,11229,0
+267,30,Fried Rice,main,Chinese,non-veg,234,10403,0
+268,30,Fried Rice,main,Chinese,non-veg,215,6265,0
+269,30,Gulab Jamun,dessert,Dessert,veg,79,3965,1
+270,30,Coke,drink,Beverage,veg,79,8881,1
+271,30,Lassi,drink,Beverage,veg,67,11803,1
+272,30,Pepsi,drink,Beverage,veg,65,10157,1
+273,31,Butter Chicken,main,Indo-Chinese,veg,243,10062,0
+274,31,Chicken Biryani,main,Indo-Chinese,non-veg,214,9530,0
+275,31,Butter Chicken,main,Indo-Chinese,non-veg,309,3042,0
+276,31,Chicken Biryani,main,Indo-Chinese,veg,218,5664,0
+277,31,Chicken Roll,main,Indo-Chinese,non-veg,201,5409,0
+278,31,Chicken Biryani,main,Indo-Chinese,non-veg,249,6573,0
+279,31,Ice Cream,dessert,Dessert,veg,131,6123,1
+280,31,Brownie,dessert,Dessert,veg,83,3000,1
+281,32,Butter Chicken,main,Mughlai,non-veg,213,11554,0
+282,32,Fried Rice,main,Mughlai,veg,285,3855,0
+283,32,Paneer Butter Masala,main,Mughlai,non-veg,328,4436,0
+284,32,Veg Thali,main,Mughlai,veg,233,9163,0
+285,32,Veg Thali,main,Mughlai,non-veg,216,11993,0
+286,32,Chicken Roll,main,Mughlai,veg,192,8148,0
+287,32,Salan,side,Mughlai,veg,95,6954,1
+288,32,French Fries,side,Mughlai,veg,91,7461,1
+289,32,Paneer Tikka,side,Mughlai,veg,120,8934,1
+290,32,Ice Cream,dessert,Dessert,veg,141,4705,1
+291,32,Cold Coffee,drink,Beverage,veg,54,7971,1
+292,32,Pepsi,drink,Beverage,veg,52,6363,1
+293,32,Pepsi,drink,Beverage,veg,55,4364,1
+294,33,Butter Chicken,main,Bakery,non-veg,194,5067,0
+295,33,Butter Chicken,main,Bakery,veg,223,6757,0
+296,33,Masala Dosa,main,Bakery,non-veg,272,7531,0
+297,33,Veg Thali,main,Bakery,veg,252,3566,0
+298,33,Chicken Roll,main,Bakery,veg,288,11860,0
+299,33,Gulab Jamun,dessert,Dessert,veg,103,4647,1
+300,33,Brownie,dessert,Dessert,veg,96,3277,1
+301,34,Fried Rice,main,Italian,veg,344,10618,0
+302,34,Veg Thali,main,Italian,veg,221,3844,0
+303,34,Paneer Butter Masala,main,Italian,veg,224,8354,0
+304,34,Masala Dosa,main,Italian,veg,346,8941,0
+305,34,Raita,side,Italian,veg,87,3399,1
+306,34,French Fries,side,Italian,veg,47,5962,1
+307,34,French Fries,side,Italian,veg,75,4242,1
+308,34,Veg Pakora,side,Italian,veg,95,6394,1
+309,35,Paneer Butter Masala,main,Indo-Chinese,non-veg,293,3063,0
+310,35,Masala Dosa,main,Indo-Chinese,non-veg,234,3515,0
+311,35,Chicken Roll,main,Indo-Chinese,veg,235,5133,0
+312,35,Chicken Biryani,main,Indo-Chinese,non-veg,321,11627,0
+313,35,Rasgulla,dessert,Dessert,veg,132,4314,1
+314,35,Ice Cream,dessert,Dessert,veg,144,6965,1
+315,35,Ice Cream,dessert,Dessert,veg,60,3609,1
+316,35,Coke,drink,Beverage,veg,102,10433,1
+317,35,Lassi,drink,Beverage,veg,56,11080,1
+318,35,Lassi,drink,Beverage,veg,45,11957,1
+319,36,Chicken Roll,main,Chinese,veg,291,8726,0
+320,36,Chicken Roll,main,Chinese,non-veg,346,11854,0
+321,36,Butter Chicken,main,Chinese,veg,200,3566,0
+322,36,Paneer Butter Masala,main,Chinese,veg,232,4458,0
+323,36,Rasgulla,dessert,Dessert,veg,83,1840,1
+324,37,Chicken Biryani,main,Cafe,non-veg,315,3058,0
+325,37,Chicken Biryani,main,Cafe,non-veg,200,4224,0
+326,37,Chicken Biryani,main,Cafe,veg,329,8759,0
+327,37,Veg Thali,main,Cafe,non-veg,244,8702,0
+328,37,Masala Dosa,main,Cafe,veg,341,4629,0
+329,37,Raita,side,Cafe,veg,78,8976,1
+330,37,Salan,side,Cafe,veg,47,6996,1
+331,38,Veg Burger,main,South Indian,non-veg,340,4187,0
+332,38,Paneer Butter Masala,main,South Indian,veg,184,9536,0
+333,38,Veg Thali,main,South Indian,veg,220,11715,0
+334,38,Fried Rice,main,South Indian,non-veg,346,6479,0
+335,38,Veg Thali,main,South Indian,non-veg,301,5973,0
+336,38,Paneer Butter Masala,main,South Indian,veg,299,5265,0
+337,38,Brownie,dessert,Dessert,veg,70,2981,1
+338,38,Gulab Jamun,dessert,Dessert,veg,119,6692,1
+339,38,Gulab Jamun,dessert,Dessert,veg,83,7795,1
+340,39,Veg Thali,main,Bengali,non-veg,188,9149,0
+341,39,Chicken Biryani,main,Bengali,veg,304,6240,0
+342,39,Veg Thali,main,Bengali,veg,199,8927,0
+343,39,Veg Burger,main,Bengali,non-veg,186,10305,0
+344,39,Veg Thali,main,Bengali,veg,270,7361,0
+345,39,Brownie,dessert,Dessert,veg,103,1956,1
+346,39,Brownie,dessert,Dessert,veg,75,5135,1
+347,39,Coke,drink,Beverage,veg,97,13020,1
+348,40,Chicken Roll,main,Street Food,non-veg,332,7617,0
+349,40,Chicken Biryani,main,Street Food,non-veg,216,3757,0
+350,40,Veg Thali,main,Street Food,non-veg,254,10655,0
+351,40,Chicken Biryani,main,Street Food,veg,249,4282,0
+352,40,Chicken Biryani,main,Street Food,veg,267,3767,0
+353,40,Paneer Tikka,side,Street Food,veg,88,7292,1
+354,40,French Fries,side,Street Food,veg,85,8783,1
+355,40,Salan,side,Street Food,veg,73,3840,1
+356,41,Veg Thali,main,Bakery,veg,286,10191,0
+357,41,Paneer Butter Masala,main,Bakery,non-veg,280,10250,0
+358,41,Chicken Roll,main,Bakery,non-veg,323,10921,0
+359,41,Butter Chicken,main,Bakery,non-veg,180,11202,0
+360,41,Ice Cream,dessert,Dessert,veg,81,2166,1
+361,41,Rasgulla,dessert,Dessert,veg,73,2817,1
+362,41,Brownie,dessert,Dessert,veg,133,6961,1
+363,42,Masala Dosa,main,Street Food,non-veg,203,10129,0
+364,42,Masala Dosa,main,Street Food,veg,240,8829,0
+365,42,Chicken Roll,main,Street Food,non-veg,276,8927,0
+366,42,Chicken Roll,main,Street Food,non-veg,307,11103,0
+367,42,Chicken Roll,main,Street Food,non-veg,339,7058,0
+368,42,Veg Thali,main,Street Food,veg,204,8236,0
+369,42,Raita,side,Street Food,veg,94,3660,1
+370,42,Salan,side,Street Food,veg,74,5126,1
+371,42,Ice Cream,dessert,Dessert,veg,109,3562,1
+372,42,Cold Coffee,drink,Beverage,veg,89,8485,1
+373,43,Fried Rice,main,Cafe,non-veg,186,11329,0
+374,43,Chicken Biryani,main,Cafe,non-veg,198,5718,0
+375,43,Veg Burger,main,Cafe,veg,223,3991,0
+376,43,Veg Burger,main,Cafe,veg,281,3335,0
+377,43,Veg Thali,main,Cafe,non-veg,324,5323,0
+378,43,Masala Dosa,main,Cafe,veg,298,11873,0
+379,43,Paneer Tikka,side,Cafe,veg,101,2339,1
+380,43,Paneer Tikka,side,Cafe,veg,118,8634,1
+381,43,Salan,side,Cafe,veg,54,2507,1
+382,44,Masala Dosa,main,Bakery,veg,201,10788,0
+383,44,Veg Thali,main,Bakery,veg,264,4128,0
+384,44,Veg Burger,main,Bakery,veg,317,7136,0
+385,44,Fried Rice,main,Bakery,non-veg,269,5053,0
+386,44,Butter Chicken,main,Bakery,non-veg,194,3110,0
+387,44,Chicken Roll,main,Bakery,non-veg,191,4345,0
+388,44,French Fries,side,Bakery,veg,111,2925,1
+389,44,Raita,side,Bakery,veg,78,8326,1
+390,44,Paneer Tikka,side,Bakery,veg,83,4052,1
+391,44,Brownie,dessert,Dessert,veg,96,5054,1
+392,44,Brownie,dessert,Dessert,veg,149,6467,1
+393,44,Rasgulla,dessert,Dessert,veg,140,6216,1
+394,44,Lassi,drink,Beverage,veg,54,7667,1
+395,45,Chicken Roll,main,Mughlai,non-veg,298,4065,0
+396,45,Masala Dosa,main,Mughlai,non-veg,329,8846,0
+397,45,Chicken Biryani,main,Mughlai,non-veg,324,10513,0
+398,45,Chicken Roll,main,Mughlai,veg,321,3369,0
+399,45,Veg Burger,main,Mughlai,veg,291,9447,0
+400,45,Salan,side,Mughlai,veg,94,7667,1
+401,45,Raita,side,Mughlai,veg,77,2909,1
+402,45,Paneer Tikka,side,Mughlai,veg,119,5621,1
+403,45,Salan,side,Mughlai,veg,94,2284,1
+404,45,Brownie,dessert,Dessert,veg,147,5705,1
+405,45,Brownie,dessert,Dessert,veg,111,5753,1
+406,45,Brownie,dessert,Dessert,veg,97,7886,1
+407,45,Cold Coffee,drink,Beverage,veg,95,5033,1
+408,45,Lemonade,drink,Beverage,veg,54,5316,1
+409,45,Coke,drink,Beverage,veg,107,7062,1
+410,46,Butter Chicken,main,Italian,veg,329,9814,0
+411,46,Fried Rice,main,Italian,non-veg,232,9862,0
+412,46,Fried Rice,main,Italian,non-veg,328,5505,0
+413,46,Veg Burger,main,Italian,veg,233,11198,0
+414,46,Veg Burger,main,Italian,veg,196,7682,0
+415,46,Gulab Jamun,dessert,Dessert,veg,68,3355,1
+416,47,Veg Burger,main,Italian,non-veg,350,11994,0
+417,47,Chicken Biryani,main,Italian,non-veg,247,11935,0
+418,47,Veg Burger,main,Italian,non-veg,186,9704,0
+419,47,Veg Burger,main,Italian,non-veg,199,3898,0
+420,48,Veg Thali,main,North Indian,veg,225,5773,0
+421,48,Butter Chicken,main,North Indian,non-veg,203,11304,0
+422,48,Butter Chicken,main,North Indian,veg,322,8325,0
+423,48,Fried Rice,main,North Indian,non-veg,274,9192,0
+424,48,Ice Cream,dessert,Dessert,veg,95,7474,1
+425,48,Cold Coffee,drink,Beverage,veg,67,3968,1
+426,49,Butter Chicken,main,Cafe,veg,248,4536,0
+427,49,Chicken Roll,main,Cafe,veg,208,3199,0
+428,49,Chicken Biryani,main,Cafe,non-veg,346,6524,0
+429,49,Chicken Biryani,main,Cafe,non-veg,286,4548,0
+430,49,Veg Burger,main,Cafe,veg,190,9948,0
+431,50,Veg Thali,main,Cafe,veg,344,7876,0
+432,50,Paneer Butter Masala,main,Cafe,veg,213,7231,0
+433,50,Veg Thali,main,Cafe,non-veg,238,5958,0
+434,50,Fried Rice,main,Cafe,veg,285,11565,0
+435,50,Veg Burger,main,Cafe,veg,301,7667,0
+436,50,Paneer Butter Masala,main,Cafe,veg,343,10080,0
+437,50,French Fries,side,Cafe,veg,83,5982,1
+438,50,Paneer Tikka,side,Cafe,veg,87,3077,1
+439,50,Veg Pakora,side,Cafe,veg,117,5822,1
+440,50,Salan,side,Cafe,veg,90,3990,1
+441,50,Ice Cream,dessert,Dessert,veg,110,7953,1
+442,50,Gulab Jamun,dessert,Dessert,veg,135,4705,1
+443,50,Lemonade,drink,Beverage,veg,90,8674,1
+444,50,Pepsi,drink,Beverage,veg,40,3366,1
+445,51,Veg Burger,main,Street Food,non-veg,212,9360,0
+446,51,Paneer Butter Masala,main,Street Food,non-veg,198,5609,0
+447,51,Masala Dosa,main,Street Food,veg,229,5294,0
+448,51,Paneer Butter Masala,main,Street Food,veg,254,6767,0
+449,51,Butter Chicken,main,Street Food,veg,347,8760,0
+450,51,Chicken Biryani,main,Street Food,non-veg,195,5037,0
+451,51,French Fries,side,Street Food,veg,93,6724,1
+452,51,Veg Pakora,side,Street Food,veg,84,4796,1
+453,51,Paneer Tikka,side,Street Food,veg,77,8657,1
+454,52,Paneer Butter Masala,main,Chinese,veg,304,5530,0
+455,52,Chicken Biryani,main,Chinese,veg,226,6661,0
+456,52,Chicken Roll,main,Chinese,non-veg,308,8224,0
+457,52,Fried Rice,main,Chinese,non-veg,195,9441,0
+458,52,Paneer Butter Masala,main,Chinese,veg,332,3115,0
+459,52,Veg Thali,main,Chinese,non-veg,206,7127,0
+460,52,Rasgulla,dessert,Dessert,veg,114,1710,1
+461,52,Lemonade,drink,Beverage,veg,114,4080,1
+462,53,Butter Chicken,main,Italian,non-veg,273,9950,0
+463,53,Chicken Roll,main,Italian,non-veg,274,9139,0
+464,53,Butter Chicken,main,Italian,non-veg,211,11722,0
+465,53,Chicken Roll,main,Italian,veg,317,7683,0
+466,53,Veg Burger,main,Italian,veg,182,6574,0
+467,53,Rasgulla,dessert,Dessert,veg,84,3446,1
+468,53,Rasgulla,dessert,Dessert,veg,98,4306,1
+469,53,Coke,drink,Beverage,veg,70,8561,1
+470,54,Fried Rice,main,Bakery,non-veg,265,10637,0
+471,54,Fried Rice,main,Bakery,veg,192,4074,0
+472,54,Chicken Biryani,main,Bakery,non-veg,303,3445,0
+473,54,Paneer Butter Masala,main,Bakery,non-veg,316,7384,0
+474,54,Veg Thali,main,Bakery,non-veg,230,6589,0
+475,54,Butter Chicken,main,Bakery,veg,296,7365,0
+476,54,Rasgulla,dessert,Dessert,veg,93,1947,1
+477,54,Ice Cream,dessert,Dessert,veg,141,1706,1
+478,54,Gulab Jamun,dessert,Dessert,veg,128,3740,1
+479,54,Lemonade,drink,Beverage,veg,113,9443,1
+480,54,Lemonade,drink,Beverage,veg,79,9556,1
+481,55,Veg Burger,main,Chinese,non-veg,303,10919,0
+482,55,Chicken Biryani,main,Chinese,veg,183,9411,0
+483,55,Masala Dosa,main,Chinese,non-veg,337,3913,0
+484,55,Fried Rice,main,Chinese,veg,301,10091,0
+485,55,Ice Cream,dessert,Dessert,veg,92,7368,1
+486,56,Butter Chicken,main,Bakery,non-veg,311,11905,0
+487,56,Veg Burger,main,Bakery,veg,332,4008,0
+488,56,Butter Chicken,main,Bakery,non-veg,204,4014,0
+489,56,Butter Chicken,main,Bakery,non-veg,302,9858,0
+490,56,Paneer Butter Masala,main,Bakery,veg,200,6597,0
+491,56,Veg Thali,main,Bakery,non-veg,250,9468,0
+492,56,Paneer Tikka,side,Bakery,veg,66,2801,1
+493,56,Salan,side,Bakery,veg,103,3341,1
+494,56,Salan,side,Bakery,veg,79,3945,1
+495,57,Chicken Roll,main,Bengali,veg,343,11788,0
+496,57,Paneer Butter Masala,main,Bengali,non-veg,226,3602,0
+497,57,Paneer Butter Masala,main,Bengali,non-veg,255,9243,0
+498,57,Veg Burger,main,Bengali,non-veg,188,8909,0
+499,57,Butter Chicken,main,Bengali,veg,243,8996,0
+500,57,Masala Dosa,main,Bengali,non-veg,320,11671,0
+501,57,Veg Pakora,side,Bengali,veg,77,5978,1
+502,57,French Fries,side,Bengali,veg,97,4473,1
+503,57,Raita,side,Bengali,veg,103,3116,1
+504,58,Masala Dosa,main,Chinese,veg,219,10669,0
+505,58,Veg Burger,main,Chinese,non-veg,194,4368,0
+506,58,Masala Dosa,main,Chinese,non-veg,316,9097,0
+507,58,Paneer Butter Masala,main,Chinese,veg,331,10299,0
+508,58,Chicken Biryani,main,Chinese,non-veg,310,8279,0
+509,58,Fried Rice,main,Chinese,non-veg,300,10994,0
+510,58,Rasgulla,dessert,Dessert,veg,135,2101,1
+511,58,Brownie,dessert,Dessert,veg,80,1500,1
+512,58,Pepsi,drink,Beverage,veg,73,3742,1
+513,58,Coke,drink,Beverage,veg,82,3850,1
+514,59,Chicken Biryani,main,Italian,veg,207,10106,0
+515,59,Paneer Butter Masala,main,Italian,non-veg,244,7473,0
+516,59,Butter Chicken,main,Italian,non-veg,255,8265,0
+517,59,Veg Burger,main,Italian,non-veg,316,3033,0
+518,60,Paneer Butter Masala,main,Bakery,veg,294,11323,0
+519,60,Chicken Roll,main,Bakery,non-veg,332,8120,0
+520,60,Fried Rice,main,Bakery,non-veg,231,3133,0
+521,60,Veg Thali,main,Bakery,veg,207,9341,0
+522,60,Chicken Biryani,main,Bakery,non-veg,330,6298,0
+523,60,Chicken Biryani,main,Bakery,non-veg,209,3842,0
+524,60,Raita,side,Bakery,veg,76,7996,1
+525,60,Raita,side,Bakery,veg,43,6071,1
+526,60,Salan,side,Bakery,veg,66,7310,1
+527,60,Rasgulla,dessert,Dessert,veg,96,6161,1
+528,60,Lemonade,drink,Beverage,veg,68,9101,1
+529,60,Lemonade,drink,Beverage,veg,72,8455,1
+530,60,Lassi,drink,Beverage,veg,55,3610,1
+531,61,Paneer Butter Masala,main,Punjabi,non-veg,287,9929,0
+532,61,Fried Rice,main,Punjabi,non-veg,195,7941,0
+533,61,Masala Dosa,main,Punjabi,veg,191,10451,0
+534,61,Butter Chicken,main,Punjabi,veg,252,5566,0
+535,61,Gulab Jamun,dessert,Dessert,veg,136,3447,1
+536,61,Ice Cream,dessert,Dessert,veg,76,5066,1
+537,61,Brownie,dessert,Dessert,veg,130,5780,1
+538,62,Paneer Butter Masala,main,Mughlai,non-veg,194,6919,0
+539,62,Butter Chicken,main,Mughlai,non-veg,184,9173,0
+540,62,Veg Burger,main,Mughlai,veg,263,4549,0
+541,62,Masala Dosa,main,Mughlai,non-veg,301,6821,0
+542,62,Fried Rice,main,Mughlai,non-veg,230,7899,0
+543,62,Chicken Biryani,main,Mughlai,veg,219,3077,0
+544,62,Rasgulla,dessert,Dessert,veg,75,2966,1
+545,62,Brownie,dessert,Dessert,veg,140,5627,1
+546,62,Lemonade,drink,Beverage,veg,109,3072,1
+547,62,Coke,drink,Beverage,veg,94,3906,1
+548,62,Cold Coffee,drink,Beverage,veg,57,8534,1
+549,63,Chicken Roll,main,Indo-Chinese,veg,252,7418,0
+550,63,Chicken Biryani,main,Indo-Chinese,veg,340,10557,0
+551,63,Chicken Roll,main,Indo-Chinese,non-veg,201,4749,0
+552,63,Chicken Roll,main,Indo-Chinese,non-veg,262,10259,0
+553,63,Ice Cream,dessert,Dessert,veg,66,2843,1
+554,63,Ice Cream,dessert,Dessert,veg,110,3405,1
+555,63,Gulab Jamun,dessert,Dessert,veg,136,6341,1
+556,63,Coke,drink,Beverage,veg,62,5603,1
+557,64,Paneer Butter Masala,main,Fast Food,veg,267,10822,0
+558,64,Masala Dosa,main,Fast Food,non-veg,215,9244,0
+559,64,Butter Chicken,main,Fast Food,veg,296,10114,0
+560,64,Chicken Roll,main,Fast Food,veg,190,5918,0
+561,64,Veg Thali,main,Fast Food,non-veg,230,11135,0
+562,64,Raita,side,Fast Food,veg,76,8031,1
+563,64,Salan,side,Fast Food,veg,86,3450,1
+564,64,Veg Pakora,side,Fast Food,veg,119,6932,1
+565,64,Ice Cream,dessert,Dessert,veg,63,4926,1
+566,64,Lemonade,drink,Beverage,veg,118,4681,1
+567,64,Pepsi,drink,Beverage,veg,55,13531,1
+568,65,Chicken Biryani,main,North Indian,veg,240,4762,0
+569,65,Masala Dosa,main,North Indian,non-veg,196,3565,0
+570,65,Chicken Roll,main,North Indian,non-veg,318,8321,0
+571,65,Chicken Roll,main,North Indian,non-veg,317,9377,0
+572,65,Veg Burger,main,North Indian,veg,316,4769,0
+573,65,Masala Dosa,main,North Indian,veg,332,10185,0
+574,65,Rasgulla,dessert,Dessert,veg,97,4118,1
+575,65,Rasgulla,dessert,Dessert,veg,142,6594,1
+576,65,Ice Cream,dessert,Dessert,veg,103,7425,1
+577,65,Coke,drink,Beverage,veg,56,9371,1
+578,66,Chicken Biryani,main,Chinese,non-veg,226,4800,0
+579,66,Veg Thali,main,Chinese,veg,236,4479,0
+580,66,Paneer Butter Masala,main,Chinese,veg,225,6050,0
+581,66,Chicken Roll,main,Chinese,veg,236,9523,0
+582,66,Fried Rice,main,Chinese,veg,248,6698,0
+583,66,Chicken Roll,main,Chinese,non-veg,292,10249,0
+584,67,Chicken Roll,main,Street Food,veg,332,10509,0
+585,67,Fried Rice,main,Street Food,non-veg,210,6331,0
+586,67,Paneer Butter Masala,main,Street Food,veg,263,10520,0
+587,67,Masala Dosa,main,Street Food,veg,273,4226,0
+588,67,Masala Dosa,main,Street Food,veg,303,9269,0
+589,67,Rasgulla,dessert,Dessert,veg,67,3690,1
+590,67,Gulab Jamun,dessert,Dessert,veg,86,3391,1
+591,67,Rasgulla,dessert,Dessert,veg,71,7770,1
+592,68,Veg Burger,main,Street Food,veg,271,3992,0
+593,68,Chicken Roll,main,Street Food,non-veg,182,11980,0
+594,68,Veg Burger,main,Street Food,veg,195,8056,0
+595,68,Fried Rice,main,Street Food,non-veg,270,4958,0
+596,68,Brownie,dessert,Dessert,veg,144,3525,1
+597,69,Butter Chicken,main,Fast Food,non-veg,241,4172,0
+598,69,Paneer Butter Masala,main,Fast Food,veg,301,4377,0
+599,69,Chicken Biryani,main,Fast Food,non-veg,186,11749,0
+600,69,Veg Thali,main,Fast Food,veg,322,5286,0
+601,69,Veg Burger,main,Fast Food,veg,341,9441,0
+602,69,Gulab Jamun,dessert,Dessert,veg,150,2784,1
+603,69,Ice Cream,dessert,Dessert,veg,101,7853,1
+604,69,Gulab Jamun,dessert,Dessert,veg,97,2405,1
+605,70,Masala Dosa,main,North Indian,non-veg,235,7337,0
+606,70,Paneer Butter Masala,main,North Indian,non-veg,342,4443,0
+607,70,Chicken Roll,main,North Indian,non-veg,215,7203,0
+608,70,Paneer Butter Masala,main,North Indian,non-veg,224,8371,0
+609,70,Masala Dosa,main,North Indian,veg,185,7888,0
+610,70,Rasgulla,dessert,Dessert,veg,86,1949,1
+611,70,Gulab Jamun,dessert,Dessert,veg,149,1994,1
+612,70,Lassi,drink,Beverage,veg,67,7528,1
+613,71,Chicken Biryani,main,North Indian,veg,311,6735,0
+614,71,Chicken Biryani,main,North Indian,non-veg,180,11243,0
+615,71,Veg Burger,main,North Indian,veg,324,5771,0
+616,71,Masala Dosa,main,North Indian,veg,202,10143,0
+617,71,Masala Dosa,main,North Indian,veg,207,9765,0
+618,71,Paneer Butter Masala,main,North Indian,veg,331,4196,0
+619,71,Paneer Tikka,side,North Indian,veg,78,3730,1
+620,71,Paneer Tikka,side,North Indian,veg,48,4654,1
+621,72,Veg Thali,main,South Indian,veg,194,11489,0
+622,72,Chicken Biryani,main,South Indian,veg,316,7739,0
+623,72,Chicken Biryani,main,South Indian,veg,335,11884,0
+624,72,Fried Rice,main,South Indian,non-veg,182,7507,0
+625,72,Fried Rice,main,South Indian,veg,277,7629,0
+626,72,Raita,side,South Indian,veg,92,2640,1
+627,72,French Fries,side,South Indian,veg,104,6638,1
+628,72,Brownie,dessert,Dessert,veg,132,3904,1
+629,72,Rasgulla,dessert,Dessert,veg,121,1881,1
+630,72,Ice Cream,dessert,Dessert,veg,145,3956,1
+631,72,Lemonade,drink,Beverage,veg,80,5853,1
+632,72,Pepsi,drink,Beverage,veg,65,10181,1
+633,72,Cold Coffee,drink,Beverage,veg,79,3132,1
+634,73,Butter Chicken,main,Cafe,non-veg,348,6016,0
+635,73,Butter Chicken,main,Cafe,non-veg,315,3928,0
+636,73,Chicken Roll,main,Cafe,veg,232,9503,0
+637,73,Paneer Butter Masala,main,Cafe,veg,244,9873,0
+638,73,Fried Rice,main,Cafe,non-veg,232,10852,0
+639,73,Rasgulla,dessert,Dessert,veg,111,2846,1
+640,73,Rasgulla,dessert,Dessert,veg,75,3447,1
+641,74,Chicken Roll,main,Punjabi,veg,272,5515,0
+642,74,Veg Thali,main,Punjabi,non-veg,234,8858,0
+643,74,Chicken Biryani,main,Punjabi,veg,224,8197,0
+644,74,Paneer Butter Masala,main,Punjabi,veg,238,4661,0
+645,74,Ice Cream,dessert,Dessert,veg,142,3642,1
+646,74,Ice Cream,dessert,Dessert,veg,61,2047,1
+647,75,Chicken Biryani,main,Indo-Chinese,non-veg,253,5704,0
+648,75,Veg Thali,main,Indo-Chinese,veg,236,6424,0
+649,75,Veg Burger,main,Indo-Chinese,veg,336,6693,0
+650,75,Veg Burger,main,Indo-Chinese,non-veg,252,10243,0
+651,75,Fried Rice,main,Indo-Chinese,non-veg,294,5798,0
+652,75,Paneer Butter Masala,main,Indo-Chinese,non-veg,330,3768,0
+653,75,French Fries,side,Indo-Chinese,veg,61,4743,1
+654,75,Veg Pakora,side,Indo-Chinese,veg,96,5287,1
+655,75,French Fries,side,Indo-Chinese,veg,65,8211,1
+656,75,Raita,side,Indo-Chinese,veg,51,4257,1
+657,75,Ice Cream,dessert,Dessert,veg,149,2634,1
+658,75,Lemonade,drink,Beverage,veg,105,10822,1
+659,76,Fried Rice,main,Mughlai,non-veg,325,10193,0
+660,76,Chicken Roll,main,Mughlai,non-veg,197,9488,0
+661,76,Veg Burger,main,Mughlai,non-veg,250,9178,0
+662,76,Veg Thali,main,Mughlai,non-veg,337,8895,0
+663,76,French Fries,side,Mughlai,veg,101,2038,1
+664,76,Salan,side,Mughlai,veg,42,5429,1
+665,76,Paneer Tikka,side,Mughlai,veg,95,7303,1
+666,76,Ice Cream,dessert,Dessert,veg,93,5913,1
+667,76,Pepsi,drink,Beverage,veg,74,13460,1
+668,76,Pepsi,drink,Beverage,veg,59,5785,1
+669,76,Coke,drink,Beverage,veg,61,9909,1
+670,77,Butter Chicken,main,Indo-Chinese,veg,225,4734,0
+671,77,Chicken Roll,main,Indo-Chinese,veg,323,4311,0
+672,77,Veg Thali,main,Indo-Chinese,non-veg,209,6797,0
+673,77,Veg Burger,main,Indo-Chinese,veg,350,3541,0
+674,77,Chicken Biryani,main,Indo-Chinese,veg,189,3372,0
+675,77,Chicken Roll,main,Indo-Chinese,non-veg,188,4970,0
+676,77,Gulab Jamun,dessert,Dessert,veg,74,4758,1
+677,77,Brownie,dessert,Dessert,veg,101,6042,1
+678,78,Veg Thali,main,Fast Food,non-veg,216,3296,0
+679,78,Fried Rice,main,Fast Food,non-veg,184,8450,0
+680,78,Chicken Roll,main,Fast Food,non-veg,230,5235,0
+681,78,Masala Dosa,main,Fast Food,non-veg,349,7860,0
+682,78,Veg Burger,main,Fast Food,veg,284,6415,0
+683,78,Rasgulla,dessert,Dessert,veg,136,3119,1
+684,79,Veg Burger,main,North Indian,veg,343,4314,0
+685,79,Masala Dosa,main,North Indian,non-veg,266,8329,0
+686,79,Veg Burger,main,North Indian,veg,339,3122,0
+687,79,Chicken Biryani,main,North Indian,non-veg,217,8783,0
+688,79,Veg Burger,main,North Indian,non-veg,183,11661,0
+689,79,Brownie,dessert,Dessert,veg,133,6282,1
+690,79,Coke,drink,Beverage,veg,90,3692,1
+691,79,Lassi,drink,Beverage,veg,85,13531,1
+692,79,Cold Coffee,drink,Beverage,veg,81,10796,1
+693,80,Paneer Butter Masala,main,Punjabi,non-veg,242,4462,0
+694,80,Chicken Biryani,main,Punjabi,veg,341,9643,0
+695,80,Veg Burger,main,Punjabi,veg,205,4172,0
+696,80,Chicken Biryani,main,Punjabi,veg,315,10737,0
+697,80,Paneer Butter Masala,main,Punjabi,non-veg,330,5021,0
+698,80,Raita,side,Punjabi,veg,45,8544,1
+699,80,Salan,side,Punjabi,veg,92,3773,1
+700,80,Paneer Tikka,side,Punjabi,veg,62,6192,1
+701,80,Raita,side,Punjabi,veg,116,8526,1
+702,80,Rasgulla,dessert,Dessert,veg,128,7428,1
+703,80,Lemonade,drink,Beverage,veg,43,7372,1
+704,80,Coke,drink,Beverage,veg,90,6127,1
+705,80,Coke,drink,Beverage,veg,81,11531,1
+706,81,Chicken Biryani,main,Bengali,veg,339,10507,0
+707,81,Chicken Biryani,main,Bengali,non-veg,230,8700,0
+708,81,Butter Chicken,main,Bengali,veg,232,8869,0
+709,81,Butter Chicken,main,Bengali,non-veg,341,8780,0
+710,81,Ice Cream,dessert,Dessert,veg,135,3907,1
+711,81,Ice Cream,dessert,Dessert,veg,118,6740,1
+712,81,Brownie,dessert,Dessert,veg,141,5885,1
+713,82,Veg Burger,main,Fast Food,veg,265,5342,0
+714,82,Veg Thali,main,Fast Food,non-veg,330,7102,0
+715,82,Veg Burger,main,Fast Food,veg,283,9426,0
+716,82,Fried Rice,main,Fast Food,veg,190,11046,0
+717,82,Chicken Roll,main,Fast Food,non-veg,259,9548,0
+718,82,French Fries,side,Fast Food,veg,100,6795,1
+719,82,French Fries,side,Fast Food,veg,59,6593,1
+720,82,Salan,side,Fast Food,veg,90,6992,1
+721,82,Brownie,dessert,Dessert,veg,69,2998,1
+722,82,Gulab Jamun,dessert,Dessert,veg,77,7194,1
+723,82,Lemonade,drink,Beverage,veg,92,10822,1
+724,82,Cold Coffee,drink,Beverage,veg,87,5694,1
+725,83,Chicken Roll,main,Bakery,veg,219,11245,0
+726,83,Fried Rice,main,Bakery,non-veg,304,4347,0
+727,83,Veg Thali,main,Bakery,non-veg,194,5769,0
+728,83,Veg Thali,main,Bakery,non-veg,239,3576,0
+729,83,Butter Chicken,main,Bakery,non-veg,345,9212,0
+730,83,Butter Chicken,main,Bakery,veg,293,11526,0
+731,83,Brownie,dessert,Dessert,veg,63,6100,1
+732,84,Butter Chicken,main,South Indian,veg,260,11464,0
+733,84,Masala Dosa,main,South Indian,veg,274,10824,0
+734,84,Paneer Butter Masala,main,South Indian,veg,316,10432,0
+735,84,Fried Rice,main,South Indian,non-veg,324,5708,0
+736,84,Paneer Tikka,side,South Indian,veg,97,3442,1
+737,84,Raita,side,South Indian,veg,43,8147,1
+738,84,Veg Pakora,side,South Indian,veg,59,7403,1
+739,84,Paneer Tikka,side,South Indian,veg,99,7108,1
+740,84,Gulab Jamun,dessert,Dessert,veg,78,5915,1
+741,84,Lassi,drink,Beverage,veg,95,5330,1
+742,84,Cold Coffee,drink,Beverage,veg,50,10390,1
+743,84,Lassi,drink,Beverage,veg,85,10492,1
+744,85,Chicken Biryani,main,North Indian,non-veg,295,10402,0
+745,85,Masala Dosa,main,North Indian,non-veg,221,3082,0
+746,85,Paneer Butter Masala,main,North Indian,non-veg,192,10119,0
+747,85,Veg Burger,main,North Indian,non-veg,249,11934,0
+748,85,Rasgulla,dessert,Dessert,veg,148,3038,1
+749,85,Lemonade,drink,Beverage,veg,114,6978,1
+750,86,Chicken Biryani,main,Fast Food,non-veg,305,11528,0
+751,86,Paneer Butter Masala,main,Fast Food,non-veg,324,7318,0
+752,86,Chicken Biryani,main,Fast Food,veg,194,6384,0
+753,86,Chicken Biryani,main,Fast Food,non-veg,273,9603,0
+754,86,Masala Dosa,main,Fast Food,veg,345,3153,0
+755,86,Fried Rice,main,Fast Food,non-veg,298,11174,0
+756,86,Salan,side,Fast Food,veg,114,8910,1
+757,86,Salan,side,Fast Food,veg,47,2694,1
+758,86,French Fries,side,Fast Food,veg,115,2581,1
+759,86,Salan,side,Fast Food,veg,85,2595,1
+760,86,Rasgulla,dessert,Dessert,veg,141,6304,1
+761,86,Coke,drink,Beverage,veg,55,7234,1
+762,86,Lassi,drink,Beverage,veg,113,13498,1
+763,87,Fried Rice,main,Punjabi,non-veg,234,4847,0
+764,87,Chicken Biryani,main,Punjabi,veg,220,4880,0
+765,87,Chicken Biryani,main,Punjabi,non-veg,223,9319,0
+766,87,Fried Rice,main,Punjabi,veg,308,10618,0
+767,87,Raita,side,Punjabi,veg,116,6785,1
+768,87,Veg Pakora,side,Punjabi,veg,62,2182,1
+769,87,Veg Pakora,side,Punjabi,veg,53,7302,1
+770,87,Raita,side,Punjabi,veg,109,6468,1
+771,88,Veg Thali,main,Bengali,veg,180,11366,0
+772,88,Fried Rice,main,Bengali,non-veg,237,6163,0
+773,88,Chicken Roll,main,Bengali,non-veg,198,11304,0
+774,88,Masala Dosa,main,Bengali,non-veg,244,11928,0
+775,88,Fried Rice,main,Bengali,veg,330,11826,0
+776,88,Veg Thali,main,Bengali,veg,211,8289,0
+777,88,Rasgulla,dessert,Dessert,veg,122,7993,1
+778,88,Gulab Jamun,dessert,Dessert,veg,78,5980,1
+779,88,Lemonade,drink,Beverage,veg,91,7185,1
+780,89,Butter Chicken,main,Street Food,veg,311,11021,0
+781,89,Butter Chicken,main,Street Food,veg,323,11796,0
+782,89,Veg Burger,main,Street Food,non-veg,335,3425,0
+783,89,Butter Chicken,main,Street Food,non-veg,268,4223,0
+784,89,Masala Dosa,main,Street Food,veg,255,7966,0
+785,89,Veg Thali,main,Street Food,veg,198,7242,0
+786,89,Brownie,dessert,Dessert,veg,131,4563,1
+787,89,Gulab Jamun,dessert,Dessert,veg,147,2312,1
+788,89,Gulab Jamun,dessert,Dessert,veg,142,6092,1
+789,89,Pepsi,drink,Beverage,veg,78,5335,1
+790,89,Pepsi,drink,Beverage,veg,44,7919,1
+791,90,Butter Chicken,main,Bengali,non-veg,327,10916,0
+792,90,Paneer Butter Masala,main,Bengali,non-veg,218,9599,0
+793,90,Butter Chicken,main,Bengali,non-veg,197,3399,0
+794,90,Paneer Butter Masala,main,Bengali,non-veg,282,3928,0
+795,90,Chicken Biryani,main,Bengali,veg,317,6484,0
+796,90,Chicken Roll,main,Bengali,veg,190,5297,0
+797,90,Raita,side,Bengali,veg,59,4112,1
+798,90,French Fries,side,Bengali,veg,42,4156,1
+799,91,Butter Chicken,main,Street Food,veg,220,7538,0
+800,91,Chicken Biryani,main,Street Food,non-veg,230,10827,0
+801,91,Butter Chicken,main,Street Food,non-veg,257,9227,0
+802,91,Veg Thali,main,Street Food,veg,314,8482,0
+803,91,Raita,side,Street Food,veg,96,3568,1
+804,91,Veg Pakora,side,Street Food,veg,62,3963,1
+805,91,Salan,side,Street Food,veg,118,8025,1
+806,91,Brownie,dessert,Dessert,veg,80,6927,1
+807,91,Pepsi,drink,Beverage,veg,54,5749,1
+808,92,Veg Burger,main,Bakery,non-veg,199,4781,0
+809,92,Masala Dosa,main,Bakery,veg,212,6450,0
+810,92,Chicken Roll,main,Bakery,non-veg,260,5229,0
+811,92,Veg Thali,main,Bakery,veg,224,5842,0
+812,92,Butter Chicken,main,Bakery,veg,346,10468,0
+813,92,Brownie,dessert,Dessert,veg,104,4458,1
+814,92,Ice Cream,dessert,Dessert,veg,72,6375,1
+815,92,Coke,drink,Beverage,veg,98,12243,1
+816,92,Lemonade,drink,Beverage,veg,65,5732,1
+817,92,Lassi,drink,Beverage,veg,43,4010,1
+818,93,Veg Burger,main,Italian,non-veg,218,6033,0
+819,93,Chicken Roll,main,Italian,veg,320,8043,0
+820,93,Butter Chicken,main,Italian,non-veg,259,3752,0
+821,93,Chicken Roll,main,Italian,non-veg,276,10003,0
+822,93,Chicken Roll,main,Italian,non-veg,220,7127,0
+823,93,Fried Rice,main,Italian,non-veg,208,6091,0
+824,94,Chicken Biryani,main,Cafe,veg,219,11742,0
+825,94,Butter Chicken,main,Cafe,non-veg,263,4427,0
+826,94,Veg Burger,main,Cafe,non-veg,190,9983,0
+827,94,Veg Burger,main,Cafe,veg,315,4201,0
+828,94,Veg Burger,main,Cafe,non-veg,259,9167,0
+829,95,Paneer Butter Masala,main,North Indian,non-veg,224,4375,0
+830,95,Chicken Roll,main,North Indian,non-veg,305,6887,0
+831,95,Chicken Roll,main,North Indian,veg,253,9781,0
+832,95,Veg Burger,main,North Indian,veg,246,8302,0
+833,95,Veg Burger,main,North Indian,veg,267,7679,0
+834,96,Veg Thali,main,Italian,non-veg,238,11927,0
+835,96,Chicken Biryani,main,Italian,non-veg,193,9678,0
+836,96,Veg Burger,main,Italian,non-veg,344,5637,0
+837,96,Veg Thali,main,Italian,non-veg,313,4700,0
+838,96,Gulab Jamun,dessert,Dessert,veg,100,7339,1
+839,96,Gulab Jamun,dessert,Dessert,veg,115,6854,1
+840,96,Brownie,dessert,Dessert,veg,145,2498,1
+841,96,Pepsi,drink,Beverage,veg,87,3868,1
+842,96,Coke,drink,Beverage,veg,80,8688,1
+843,96,Lemonade,drink,Beverage,veg,60,4414,1
+844,97,Paneer Butter Masala,main,Punjabi,veg,302,11143,0
+845,97,Butter Chicken,main,Punjabi,veg,313,9867,0
+846,97,Chicken Biryani,main,Punjabi,non-veg,246,6532,0
+847,97,Veg Thali,main,Punjabi,veg,302,7771,0
+848,97,Chicken Biryani,main,Punjabi,non-veg,228,9759,0
+849,97,Butter Chicken,main,Punjabi,veg,256,8033,0
+850,97,Veg Pakora,side,Punjabi,veg,85,3974,1
+851,97,Paneer Tikka,side,Punjabi,veg,97,2308,1
+852,98,Chicken Biryani,main,Street Food,veg,200,7672,0
+853,98,Masala Dosa,main,Street Food,non-veg,313,7585,0
+854,98,Chicken Roll,main,Street Food,veg,220,5151,0
+855,98,Paneer Butter Masala,main,Street Food,non-veg,188,11022,0
+856,98,Butter Chicken,main,Street Food,non-veg,272,10636,0
+857,98,Ice Cream,dessert,Dessert,veg,112,2747,1
+858,98,Coke,drink,Beverage,veg,107,10654,1
+859,98,Coke,drink,Beverage,veg,42,10128,1
+860,98,Pepsi,drink,Beverage,veg,49,4826,1
+861,99,Fried Rice,main,Bengali,veg,306,11811,0
+862,99,Chicken Biryani,main,Bengali,veg,318,6931,0
+863,99,Chicken Biryani,main,Bengali,veg,212,3748,0
+864,99,Fried Rice,main,Bengali,non-veg,183,7537,0
+865,99,Chicken Roll,main,Bengali,veg,285,4213,0
+866,99,Butter Chicken,main,Bengali,non-veg,191,3081,0
+867,99,Rasgulla,dessert,Dessert,veg,136,7166,1
+868,100,Fried Rice,main,Chinese,non-veg,313,5244,0
+869,100,Paneer Butter Masala,main,Chinese,non-veg,208,6862,0
+870,100,Fried Rice,main,Chinese,veg,261,3134,0
+871,100,Butter Chicken,main,Chinese,non-veg,198,9834,0
+872,100,Veg Pakora,side,Chinese,veg,105,2305,1
+873,100,Paneer Tikka,side,Chinese,veg,77,5338,1
+874,101,Veg Burger,main,Italian,veg,242,3088,0
+875,101,Veg Thali,main,Italian,non-veg,243,5866,0
+876,101,Fried Rice,main,Italian,non-veg,248,9623,0
+877,101,Paneer Butter Masala,main,Italian,non-veg,214,5275,0
+878,101,French Fries,side,Italian,veg,46,7741,1
+879,101,Salan,side,Italian,veg,76,6105,1
+880,101,French Fries,side,Italian,veg,98,5491,1
+881,101,Brownie,dessert,Dessert,veg,74,3229,1
+882,101,Gulab Jamun,dessert,Dessert,veg,86,7988,1
+883,101,Coke,drink,Beverage,veg,59,12613,1
+884,101,Lassi,drink,Beverage,veg,41,11485,1
+885,102,Fried Rice,main,Fast Food,veg,280,11258,0
+886,102,Chicken Biryani,main,Fast Food,veg,202,8854,0
+887,102,Veg Thali,main,Fast Food,non-veg,210,5400,0
+888,102,Paneer Butter Masala,main,Fast Food,non-veg,282,7969,0
+889,102,Chicken Biryani,main,Fast Food,non-veg,223,10741,0
+890,103,Paneer Butter Masala,main,North Indian,veg,190,10781,0
+891,103,Chicken Roll,main,North Indian,veg,297,8863,0
+892,103,Chicken Biryani,main,North Indian,non-veg,270,10837,0
+893,103,Veg Thali,main,North Indian,non-veg,332,11142,0
+894,103,Chicken Biryani,main,North Indian,non-veg,185,9321,0
+895,103,Masala Dosa,main,North Indian,veg,184,10376,0
+896,103,Brownie,dessert,Dessert,veg,139,4302,1
+897,103,Lemonade,drink,Beverage,veg,76,12117,1
+898,103,Coke,drink,Beverage,veg,104,13651,1
+899,103,Lemonade,drink,Beverage,veg,53,3937,1
+900,104,Chicken Biryani,main,Bengali,non-veg,315,9322,0
+901,104,Chicken Roll,main,Bengali,non-veg,324,8015,0
+902,104,Veg Burger,main,Bengali,non-veg,286,5512,0
+903,104,Fried Rice,main,Bengali,non-veg,232,3120,0
+904,104,Chicken Biryani,main,Bengali,non-veg,230,8467,0
+905,104,Paneer Butter Masala,main,Bengali,veg,316,10876,0
+906,105,Masala Dosa,main,Bakery,non-veg,244,7406,0
+907,105,Veg Thali,main,Bakery,non-veg,212,8326,0
+908,105,Fried Rice,main,Bakery,veg,255,5648,0
+909,105,Chicken Biryani,main,Bakery,veg,240,6991,0
+910,105,Paneer Tikka,side,Bakery,veg,45,5397,1
+911,105,Raita,side,Bakery,veg,68,7969,1
+912,105,Salan,side,Bakery,veg,119,6398,1
+913,106,Masala Dosa,main,North Indian,veg,277,7124,0
+914,106,Chicken Roll,main,North Indian,non-veg,226,4044,0
+915,106,Paneer Butter Masala,main,North Indian,veg,210,8227,0
+916,106,Veg Thali,main,North Indian,veg,300,9149,0
+917,106,Fried Rice,main,North Indian,non-veg,314,10108,0
+918,106,Chicken Roll,main,North Indian,veg,276,4271,0
+919,106,Salan,side,North Indian,veg,86,2698,1
+920,106,Paneer Tikka,side,North Indian,veg,67,6675,1
+921,107,Butter Chicken,main,Indo-Chinese,non-veg,302,3450,0
+922,107,Chicken Roll,main,Indo-Chinese,veg,197,8856,0
+923,107,Butter Chicken,main,Indo-Chinese,veg,265,11127,0
+924,107,Fried Rice,main,Indo-Chinese,veg,287,7260,0
+925,107,Paneer Tikka,side,Indo-Chinese,veg,82,7817,1
+926,107,Paneer Tikka,side,Indo-Chinese,veg,42,8117,1
+927,107,Raita,side,Indo-Chinese,veg,102,3316,1
+928,107,Veg Pakora,side,Indo-Chinese,veg,45,3935,1
+929,107,Rasgulla,dessert,Dessert,veg,83,3341,1
+930,107,Coke,drink,Beverage,veg,78,13082,1
+931,108,Veg Thali,main,Italian,non-veg,198,7055,0
+932,108,Veg Burger,main,Italian,veg,265,3733,0
+933,108,Paneer Butter Masala,main,Italian,non-veg,245,4688,0
+934,108,Veg Burger,main,Italian,veg,188,7694,0
+935,108,Masala Dosa,main,Italian,veg,318,5484,0
+936,108,Gulab Jamun,dessert,Dessert,veg,146,7079,1
+937,108,Brownie,dessert,Dessert,veg,83,4394,1
+938,109,Veg Burger,main,South Indian,veg,224,10507,0
+939,109,Chicken Biryani,main,South Indian,non-veg,337,4280,0
+940,109,Fried Rice,main,South Indian,veg,241,11858,0
+941,109,Paneer Butter Masala,main,South Indian,veg,312,5868,0
+942,109,Paneer Butter Masala,main,South Indian,non-veg,245,3992,0
+943,109,Veg Thali,main,South Indian,veg,243,9967,0
+944,109,French Fries,side,South Indian,veg,67,3518,1
+945,109,Salan,side,South Indian,veg,94,2203,1
+946,109,Veg Pakora,side,South Indian,veg,66,7392,1
+947,109,Veg Pakora,side,South Indian,veg,95,4472,1
+948,110,Butter Chicken,main,Bengali,veg,272,10440,0
+949,110,Veg Thali,main,Bengali,veg,314,5801,0
+950,110,Butter Chicken,main,Bengali,non-veg,340,11385,0
+951,110,Butter Chicken,main,Bengali,veg,205,5719,0
+952,110,Veg Burger,main,Bengali,veg,334,6068,0
+953,110,Chicken Roll,main,Bengali,non-veg,320,4343,0
+954,110,French Fries,side,Bengali,veg,83,2006,1
+955,110,Veg Pakora,side,Bengali,veg,43,5048,1
+956,110,French Fries,side,Bengali,veg,73,4714,1
+957,111,Veg Thali,main,Fast Food,veg,236,5943,0
+958,111,Paneer Butter Masala,main,Fast Food,veg,336,9552,0
+959,111,Fried Rice,main,Fast Food,non-veg,209,10039,0
+960,111,Butter Chicken,main,Fast Food,non-veg,189,3361,0
+961,111,Masala Dosa,main,Fast Food,veg,250,4132,0
+962,111,Fried Rice,main,Fast Food,non-veg,214,8914,0
+963,111,Raita,side,Fast Food,veg,112,6190,1
+964,111,Paneer Tikka,side,Fast Food,veg,43,7401,1
+965,111,Rasgulla,dessert,Dessert,veg,74,7435,1
+966,111,Ice Cream,dessert,Dessert,veg,130,4600,1
+967,111,Lassi,drink,Beverage,veg,108,8291,1
+968,111,Cold Coffee,drink,Beverage,veg,117,8067,1
+969,112,Butter Chicken,main,Punjabi,veg,253,11719,0
+970,112,Butter Chicken,main,Punjabi,veg,180,9755,0
+971,112,Fried Rice,main,Punjabi,veg,204,4780,0
+972,112,Chicken Biryani,main,Punjabi,veg,342,5607,0
+973,112,Fried Rice,main,Punjabi,non-veg,272,7000,0
+974,112,Masala Dosa,main,Punjabi,non-veg,182,6359,0
+975,112,Salan,side,Punjabi,veg,112,8904,1
+976,112,Veg Pakora,side,Punjabi,veg,56,4443,1
+977,112,Brownie,dessert,Dessert,veg,125,4100,1
+978,112,Brownie,dessert,Dessert,veg,150,7989,1
+979,112,Pepsi,drink,Beverage,veg,58,10472,1
+980,112,Lemonade,drink,Beverage,veg,90,6479,1
+981,112,Cold Coffee,drink,Beverage,veg,85,5319,1
+982,113,Paneer Butter Masala,main,Street Food,veg,311,8247,0
+983,113,Fried Rice,main,Street Food,non-veg,289,10870,0
+984,113,Masala Dosa,main,Street Food,veg,326,11391,0
+985,113,Chicken Roll,main,Street Food,non-veg,305,11003,0
+986,113,Chicken Biryani,main,Street Food,non-veg,323,9409,0
+987,113,Salan,side,Street Food,veg,74,3019,1
+988,113,French Fries,side,Street Food,veg,88,3022,1
+989,113,Veg Pakora,side,Street Food,veg,120,2062,1
+990,113,Raita,side,Street Food,veg,50,8448,1
+991,113,Ice Cream,dessert,Dessert,veg,104,7916,1
+992,113,Ice Cream,dessert,Dessert,veg,143,2159,1
+993,113,Ice Cream,dessert,Dessert,veg,127,7651,1
+994,113,Cold Coffee,drink,Beverage,veg,113,11752,1
+995,114,Masala Dosa,main,Cafe,non-veg,213,6266,0
+996,114,Chicken Roll,main,Cafe,non-veg,272,10633,0
+997,114,Veg Burger,main,Cafe,veg,247,8661,0
+998,114,Masala Dosa,main,Cafe,non-veg,228,3795,0
+999,114,Rasgulla,dessert,Dessert,veg,71,5469,1
+1000,114,Brownie,dessert,Dessert,veg,69,6993,1
+1001,115,Veg Burger,main,North Indian,veg,301,8751,0
+1002,115,Chicken Biryani,main,North Indian,veg,268,9050,0
+1003,115,Paneer Butter Masala,main,North Indian,non-veg,257,4505,0
+1004,115,Chicken Biryani,main,North Indian,veg,213,4620,0
+1005,115,Chicken Biryani,main,North Indian,non-veg,309,3974,0
+1006,115,Fried Rice,main,North Indian,non-veg,181,6364,0
+1007,115,French Fries,side,North Indian,veg,80,3462,1
+1008,115,Salan,side,North Indian,veg,117,4053,1
+1009,115,Salan,side,North Indian,veg,40,3377,1
+1010,116,Butter Chicken,main,South Indian,non-veg,280,8913,0
+1011,116,Fried Rice,main,South Indian,non-veg,331,3144,0
+1012,116,Fried Rice,main,South Indian,veg,204,10414,0
+1013,116,Chicken Roll,main,South Indian,non-veg,209,8496,0
+1014,116,Veg Burger,main,South Indian,veg,246,9592,0
+1015,116,Chicken Biryani,main,South Indian,non-veg,257,5372,0
+1016,116,Veg Pakora,side,South Indian,veg,68,6691,1
+1017,116,French Fries,side,South Indian,veg,77,5581,1
+1018,116,Rasgulla,dessert,Dessert,veg,100,3508,1
+1019,116,Ice Cream,dessert,Dessert,veg,88,2060,1
+1020,116,Cold Coffee,drink,Beverage,veg,116,8561,1
+1021,116,Lassi,drink,Beverage,veg,71,5659,1
+1022,116,Pepsi,drink,Beverage,veg,59,10134,1
+1023,117,Fried Rice,main,Fast Food,veg,276,4976,0
+1024,117,Veg Thali,main,Fast Food,veg,319,9843,0
+1025,117,Chicken Biryani,main,Fast Food,veg,325,3473,0
+1026,117,Veg Thali,main,Fast Food,veg,262,3567,0
+1027,117,Chicken Biryani,main,Fast Food,non-veg,184,4282,0
+1028,117,Chicken Roll,main,Fast Food,veg,271,4819,0
+1029,118,Chicken Roll,main,Punjabi,non-veg,208,11968,0
+1030,118,Fried Rice,main,Punjabi,non-veg,283,10664,0
+1031,118,Paneer Butter Masala,main,Punjabi,veg,182,3494,0
+1032,118,Chicken Biryani,main,Punjabi,veg,230,8508,0
+1033,118,Ice Cream,dessert,Dessert,veg,118,7708,1
+1034,118,Gulab Jamun,dessert,Dessert,veg,110,5530,1
+1035,118,Gulab Jamun,dessert,Dessert,veg,128,3118,1
+1036,118,Coke,drink,Beverage,veg,79,8458,1
+1037,118,Cold Coffee,drink,Beverage,veg,110,5210,1
+1038,119,Paneer Butter Masala,main,Mughlai,veg,302,10402,0
+1039,119,Masala Dosa,main,Mughlai,non-veg,180,3581,0
+1040,119,Fried Rice,main,Mughlai,veg,210,11338,0
+1041,119,Fried Rice,main,Mughlai,non-veg,212,10732,0
+1042,119,Paneer Butter Masala,main,Mughlai,veg,276,9307,0
+1043,119,Salan,side,Mughlai,veg,43,5789,1
+1044,119,Paneer Tikka,side,Mughlai,veg,43,2168,1
+1045,120,Masala Dosa,main,Punjabi,veg,338,8031,0
+1046,120,Veg Thali,main,Punjabi,non-veg,261,4012,0
+1047,120,Butter Chicken,main,Punjabi,veg,336,6937,0
+1048,120,Masala Dosa,main,Punjabi,veg,271,10782,0
+1049,120,Chicken Roll,main,Punjabi,non-veg,279,8388,0
+1050,120,Ice Cream,dessert,Dessert,veg,100,4513,1
+1051,120,Lassi,drink,Beverage,veg,83,5143,1
+1052,120,Lemonade,drink,Beverage,veg,93,6084,1
+1053,121,Fried Rice,main,Punjabi,veg,213,3574,0
+1054,121,Chicken Roll,main,Punjabi,non-veg,253,3453,0
+1055,121,Paneer Butter Masala,main,Punjabi,non-veg,233,4817,0
+1056,121,Veg Burger,main,Punjabi,non-veg,270,7903,0
+1057,121,Veg Pakora,side,Punjabi,veg,79,7019,1
+1058,121,Raita,side,Punjabi,veg,68,5867,1
+1059,121,Raita,side,Punjabi,veg,60,8096,1
+1060,121,French Fries,side,Punjabi,veg,98,5354,1
+1061,122,Masala Dosa,main,South Indian,veg,339,11499,0
+1062,122,Masala Dosa,main,South Indian,non-veg,235,6040,0
+1063,122,Veg Thali,main,South Indian,non-veg,257,9767,0
+1064,122,Fried Rice,main,South Indian,veg,267,8058,0
+1065,122,Veg Thali,main,South Indian,veg,276,9664,0
+1066,123,Paneer Butter Masala,main,Fast Food,veg,219,3813,0
+1067,123,Paneer Butter Masala,main,Fast Food,non-veg,302,9145,0
+1068,123,Butter Chicken,main,Fast Food,non-veg,274,6691,0
+1069,123,Paneer Butter Masala,main,Fast Food,veg,245,10491,0
+1070,123,Brownie,dessert,Dessert,veg,143,5587,1
+1071,123,Gulab Jamun,dessert,Dessert,veg,113,6958,1
+1072,123,Lemonade,drink,Beverage,veg,89,11137,1
+1073,123,Lassi,drink,Beverage,veg,59,12725,1
+1074,124,Butter Chicken,main,Chinese,non-veg,205,4800,0
+1075,124,Paneer Butter Masala,main,Chinese,veg,244,7477,0
+1076,124,Fried Rice,main,Chinese,non-veg,347,3553,0
+1077,124,Paneer Butter Masala,main,Chinese,non-veg,200,3372,0
+1078,124,Veg Burger,main,Chinese,veg,216,5424,0
+1079,124,Veg Pakora,side,Chinese,veg,105,5129,1
+1080,124,Raita,side,Chinese,veg,106,7610,1
+1081,124,Raita,side,Chinese,veg,101,2288,1
+1082,124,Veg Pakora,side,Chinese,veg,64,7417,1
+1083,125,Chicken Biryani,main,North Indian,non-veg,231,11696,0
+1084,125,Butter Chicken,main,North Indian,non-veg,211,10917,0
+1085,125,Fried Rice,main,North Indian,non-veg,237,7082,0
+1086,125,Paneer Butter Masala,main,North Indian,non-veg,264,7055,0
+1087,125,Chicken Biryani,main,North Indian,veg,181,10384,0
+1088,125,Chicken Roll,main,North Indian,non-veg,313,8012,0
+1089,125,Raita,side,North Indian,veg,63,6232,1
+1090,125,Raita,side,North Indian,veg,77,2744,1
+1091,125,Paneer Tikka,side,North Indian,veg,88,5375,1
+1092,125,Rasgulla,dessert,Dessert,veg,117,7100,1
+1093,125,Gulab Jamun,dessert,Dessert,veg,121,4985,1
+1094,125,Cold Coffee,drink,Beverage,veg,79,3201,1
+1095,126,Chicken Biryani,main,Bengali,veg,189,5768,0
+1096,126,Butter Chicken,main,Bengali,veg,317,7003,0
+1097,126,Paneer Butter Masala,main,Bengali,veg,197,10322,0
+1098,126,Veg Thali,main,Bengali,non-veg,326,7677,0
+1099,126,French Fries,side,Bengali,veg,81,5552,1
+1100,126,Paneer Tikka,side,Bengali,veg,58,4226,1
+1101,126,Paneer Tikka,side,Bengali,veg,55,2228,1
+1102,126,Raita,side,Bengali,veg,46,2263,1
+1103,127,Butter Chicken,main,Bakery,veg,208,7222,0
+1104,127,Veg Burger,main,Bakery,non-veg,221,11113,0
+1105,127,Paneer Butter Masala,main,Bakery,non-veg,319,5261,0
+1106,127,Veg Burger,main,Bakery,non-veg,248,6122,0
+1107,127,Brownie,dessert,Dessert,veg,81,5364,1
+1108,127,Rasgulla,dessert,Dessert,veg,94,2091,1
+1109,127,Gulab Jamun,dessert,Dessert,veg,60,3937,1
+1110,128,Fried Rice,main,Cafe,veg,253,4922,0
+1111,128,Paneer Butter Masala,main,Cafe,non-veg,330,9850,0
+1112,128,Veg Burger,main,Cafe,non-veg,344,7324,0
+1113,128,Masala Dosa,main,Cafe,veg,283,11890,0
+1114,128,Chicken Roll,main,Cafe,veg,321,6471,0
+1115,128,Butter Chicken,main,Cafe,veg,248,6050,0
+1116,128,Brownie,dessert,Dessert,veg,98,1897,1
+1117,128,Gulab Jamun,dessert,Dessert,veg,142,7586,1
+1118,128,Rasgulla,dessert,Dessert,veg,150,3957,1
+1119,129,Masala Dosa,main,Mughlai,veg,263,4897,0
+1120,129,Veg Thali,main,Mughlai,veg,263,11475,0
+1121,129,Fried Rice,main,Mughlai,veg,315,9474,0
+1122,129,Paneer Butter Masala,main,Mughlai,non-veg,331,3204,0
+1123,129,Chicken Biryani,main,Mughlai,non-veg,230,7104,0
+1124,129,Raita,side,Mughlai,veg,76,3505,1
+1125,129,Salan,side,Mughlai,veg,81,8342,1
+1126,129,Raita,side,Mughlai,veg,89,4524,1
+1127,130,Veg Burger,main,Bakery,veg,224,7405,0
+1128,130,Chicken Biryani,main,Bakery,veg,254,4415,0
+1129,130,Chicken Biryani,main,Bakery,non-veg,314,5357,0
+1130,130,Masala Dosa,main,Bakery,veg,272,11310,0
+1131,130,Chicken Roll,main,Bakery,veg,299,9026,0
+1132,130,Gulab Jamun,dessert,Dessert,veg,118,4922,1
+1133,130,Brownie,dessert,Dessert,veg,93,7413,1
+1134,131,Chicken Roll,main,Street Food,non-veg,208,11979,0
+1135,131,Masala Dosa,main,Street Food,veg,348,9522,0
+1136,131,Fried Rice,main,Street Food,non-veg,255,5041,0
+1137,131,Chicken Roll,main,Street Food,veg,245,7719,0
+1138,131,Butter Chicken,main,Street Food,veg,193,5334,0
+1139,131,Salan,side,Street Food,veg,110,4571,1
+1140,131,Raita,side,Street Food,veg,60,7835,1
+1141,131,Salan,side,Street Food,veg,81,3756,1
+1142,132,Chicken Biryani,main,Mughlai,non-veg,289,10788,0
+1143,132,Veg Thali,main,Mughlai,veg,240,5410,0
+1144,132,Fried Rice,main,Mughlai,non-veg,211,6072,0
+1145,132,Veg Thali,main,Mughlai,non-veg,320,11243,0
+1146,132,Paneer Butter Masala,main,Mughlai,non-veg,217,11263,0
+1147,132,Rasgulla,dessert,Dessert,veg,96,4218,1
+1148,132,Cold Coffee,drink,Beverage,veg,91,10455,1
+1149,132,Pepsi,drink,Beverage,veg,68,13900,1
+1150,133,Masala Dosa,main,Fast Food,non-veg,251,8036,0
+1151,133,Veg Burger,main,Fast Food,non-veg,263,3701,0
+1152,133,Chicken Biryani,main,Fast Food,non-veg,231,7493,0
+1153,133,Veg Burger,main,Fast Food,non-veg,277,5250,0
+1154,133,Fried Rice,main,Fast Food,veg,292,4275,0
+1155,133,Paneer Butter Masala,main,Fast Food,veg,307,5320,0
+1156,133,Brownie,dessert,Dessert,veg,99,4359,1
+1157,133,Gulab Jamun,dessert,Dessert,veg,99,4433,1
+1158,133,Gulab Jamun,dessert,Dessert,veg,126,2904,1
+1159,133,Cold Coffee,drink,Beverage,veg,51,8895,1
+1160,133,Lemonade,drink,Beverage,veg,102,6409,1
+1161,133,Cold Coffee,drink,Beverage,veg,119,13382,1
+1162,134,Fried Rice,main,North Indian,non-veg,307,8123,0
+1163,134,Fried Rice,main,North Indian,veg,228,11508,0
+1164,134,Butter Chicken,main,North Indian,non-veg,218,6867,0
+1165,134,Fried Rice,main,North Indian,non-veg,235,11190,0
+1166,134,Fried Rice,main,North Indian,non-veg,326,9046,0
+1167,134,Raita,side,North Indian,veg,105,3619,1
+1168,134,Veg Pakora,side,North Indian,veg,101,8372,1
+1169,135,Veg Burger,main,Bakery,non-veg,223,9688,0
+1170,135,Masala Dosa,main,Bakery,non-veg,200,10088,0
+1171,135,Chicken Biryani,main,Bakery,non-veg,332,9805,0
+1172,135,Paneer Butter Masala,main,Bakery,non-veg,337,10878,0
+1173,135,Veg Pakora,side,Bakery,veg,109,4239,1
+1174,135,Veg Pakora,side,Bakery,veg,52,2980,1
+1175,135,Salan,side,Bakery,veg,116,2001,1
+1176,135,Paneer Tikka,side,Bakery,veg,83,6083,1
+1177,136,Veg Burger,main,Bakery,veg,202,7848,0
+1178,136,Masala Dosa,main,Bakery,non-veg,340,5613,0
+1179,136,Paneer Butter Masala,main,Bakery,veg,269,4940,0
+1180,136,Butter Chicken,main,Bakery,veg,194,8674,0
+1181,136,Butter Chicken,main,Bakery,veg,243,10552,0
+1182,137,Fried Rice,main,Bengali,veg,304,3506,0
+1183,137,Veg Burger,main,Bengali,non-veg,266,9469,0
+1184,137,Veg Burger,main,Bengali,veg,217,5371,0
+1185,137,Paneer Butter Masala,main,Bengali,non-veg,206,11600,0
+1186,137,Masala Dosa,main,Bengali,veg,209,9012,0
+1187,137,Masala Dosa,main,Bengali,non-veg,243,8350,0
+1188,138,Chicken Biryani,main,Street Food,non-veg,231,4856,0
+1189,138,Masala Dosa,main,Street Food,veg,272,11246,0
+1190,138,Veg Burger,main,Street Food,non-veg,190,4566,0
+1191,138,Chicken Biryani,main,Street Food,non-veg,319,9059,0
+1192,138,French Fries,side,Street Food,veg,41,2693,1
+1193,138,Veg Pakora,side,Street Food,veg,105,6009,1
+1194,139,Veg Burger,main,South Indian,veg,318,4827,0
+1195,139,Veg Thali,main,South Indian,non-veg,231,8021,0
+1196,139,Veg Thali,main,South Indian,veg,235,10818,0
+1197,139,Veg Burger,main,South Indian,veg,298,5336,0
+1198,139,Veg Burger,main,South Indian,veg,291,8132,0
+1199,139,Raita,side,South Indian,veg,120,7492,1
+1200,139,Salan,side,South Indian,veg,102,2672,1
+1201,139,Ice Cream,dessert,Dessert,veg,127,6341,1
+1202,139,Lassi,drink,Beverage,veg,67,4450,1
+1203,140,Paneer Butter Masala,main,Bengali,veg,262,11018,0
+1204,140,Fried Rice,main,Bengali,non-veg,207,6935,0
+1205,140,Chicken Biryani,main,Bengali,veg,342,11917,0
+1206,140,Chicken Roll,main,Bengali,veg,202,3164,0
+1207,140,Fried Rice,main,Bengali,veg,181,9714,0
+1208,140,Masala Dosa,main,Bengali,non-veg,265,10982,0
+1209,140,Brownie,dessert,Dessert,veg,130,4187,1
+1210,140,Gulab Jamun,dessert,Dessert,veg,134,6783,1
+1211,140,Brownie,dessert,Dessert,veg,115,5550,1
+1212,140,Lemonade,drink,Beverage,veg,90,12599,1
+1213,141,Chicken Roll,main,Bengali,non-veg,273,5608,0
+1214,141,Veg Burger,main,Bengali,veg,250,7626,0
+1215,141,Butter Chicken,main,Bengali,veg,302,11119,0
+1216,141,Veg Burger,main,Bengali,non-veg,311,5008,0
+1217,141,French Fries,side,Bengali,veg,87,7001,1
+1218,141,Raita,side,Bengali,veg,116,8828,1
+1219,141,Gulab Jamun,dessert,Dessert,veg,83,5240,1
+1220,141,Gulab Jamun,dessert,Dessert,veg,96,2772,1
+1221,141,Rasgulla,dessert,Dessert,veg,73,7016,1
+1222,141,Pepsi,drink,Beverage,veg,49,11315,1
+1223,141,Lemonade,drink,Beverage,veg,48,7487,1
+1224,142,Masala Dosa,main,Bengali,non-veg,207,9960,0
+1225,142,Chicken Roll,main,Bengali,non-veg,295,11046,0
+1226,142,Chicken Roll,main,Bengali,non-veg,213,8967,0
+1227,142,Veg Burger,main,Bengali,non-veg,200,11133,0
+1228,142,Paneer Butter Masala,main,Bengali,non-veg,220,6633,0
+1229,143,Chicken Roll,main,North Indian,veg,287,8089,0
+1230,143,Veg Thali,main,North Indian,veg,219,11734,0
+1231,143,Chicken Roll,main,North Indian,veg,186,8386,0
+1232,143,Veg Thali,main,North Indian,veg,344,5815,0
+1233,143,Brownie,dessert,Dessert,veg,129,6070,1
+1234,143,Brownie,dessert,Dessert,veg,95,5433,1
+1235,143,Rasgulla,dessert,Dessert,veg,147,2692,1
+1236,143,Lassi,drink,Beverage,veg,73,11121,1
+1237,143,Lemonade,drink,Beverage,veg,71,4010,1
+1238,143,Lemonade,drink,Beverage,veg,112,4277,1
+1239,144,Veg Thali,main,Street Food,non-veg,341,4589,0
+1240,144,Veg Thali,main,Street Food,non-veg,264,7594,0
+1241,144,Chicken Roll,main,Street Food,non-veg,217,4514,0
+1242,144,Chicken Biryani,main,Street Food,veg,332,11549,0
+1243,144,Paneer Butter Masala,main,Street Food,non-veg,306,11195,0
+1244,144,Chicken Biryani,main,Street Food,veg,228,11311,0
+1245,144,Salan,side,Street Food,veg,57,4640,1
+1246,144,Salan,side,Street Food,veg,78,5579,1
+1247,144,French Fries,side,Street Food,veg,41,2219,1
+1248,145,Paneer Butter Masala,main,Bengali,non-veg,315,3619,0
+1249,145,Masala Dosa,main,Bengali,non-veg,207,3363,0
+1250,145,Chicken Roll,main,Bengali,veg,268,10216,0
+1251,145,Veg Burger,main,Bengali,non-veg,337,3858,0
+1252,145,Chicken Biryani,main,Bengali,veg,212,8474,0
+1253,146,Butter Chicken,main,Italian,veg,326,10195,0
+1254,146,Masala Dosa,main,Italian,veg,210,4851,0
+1255,146,Chicken Roll,main,Italian,non-veg,242,11156,0
+1256,146,Fried Rice,main,Italian,non-veg,207,6722,0
+1257,146,French Fries,side,Italian,veg,98,5485,1
+1258,146,French Fries,side,Italian,veg,52,4083,1
+1259,146,Salan,side,Italian,veg,69,3367,1
+1260,147,Masala Dosa,main,North Indian,non-veg,256,4467,0
+1261,147,Chicken Roll,main,North Indian,non-veg,275,10944,0
+1262,147,Fried Rice,main,North Indian,non-veg,328,10306,0
+1263,147,Veg Thali,main,North Indian,veg,205,6780,0
+1264,147,Paneer Butter Masala,main,North Indian,non-veg,217,11750,0
+1265,147,Salan,side,North Indian,veg,100,8976,1
+1266,147,French Fries,side,North Indian,veg,101,8684,1
+1267,147,Raita,side,North Indian,veg,110,8751,1
+1268,147,Salan,side,North Indian,veg,111,6755,1
+1269,148,Masala Dosa,main,Indo-Chinese,non-veg,278,9066,0
+1270,148,Chicken Biryani,main,Indo-Chinese,non-veg,319,8204,0
+1271,148,Chicken Biryani,main,Indo-Chinese,veg,262,8857,0
+1272,148,Veg Burger,main,Indo-Chinese,non-veg,193,7332,0
+1273,148,Paneer Tikka,side,Indo-Chinese,veg,82,7270,1
+1274,148,Salan,side,Indo-Chinese,veg,63,8962,1
+1275,148,Brownie,dessert,Dessert,veg,80,4109,1
+1276,148,Ice Cream,dessert,Dessert,veg,115,3169,1
+1277,148,Gulab Jamun,dessert,Dessert,veg,80,5083,1
+1278,148,Lemonade,drink,Beverage,veg,61,5647,1
+1279,148,Pepsi,drink,Beverage,veg,52,5392,1
+1280,148,Cold Coffee,drink,Beverage,veg,88,6778,1
+1281,149,Fried Rice,main,Indo-Chinese,non-veg,197,8002,0
+1282,149,Chicken Roll,main,Indo-Chinese,non-veg,192,10859,0
+1283,149,Paneer Butter Masala,main,Indo-Chinese,non-veg,226,3727,0
+1284,149,Chicken Biryani,main,Indo-Chinese,non-veg,293,6256,0
+1285,149,Veg Pakora,side,Indo-Chinese,veg,41,8729,1
+1286,149,Paneer Tikka,side,Indo-Chinese,veg,105,8830,1
+1287,149,Raita,side,Indo-Chinese,veg,85,3633,1
+1288,149,Salan,side,Indo-Chinese,veg,77,3430,1
+1289,149,Gulab Jamun,dessert,Dessert,veg,130,2708,1
+1290,149,Lemonade,drink,Beverage,veg,75,3585,1
+1291,150,Chicken Roll,main,Bakery,veg,283,8196,0
+1292,150,Veg Burger,main,Bakery,veg,258,4830,0
+1293,150,Chicken Roll,main,Bakery,veg,288,3544,0
+1294,150,Fried Rice,main,Bakery,veg,280,5653,0
+1295,150,Brownie,dessert,Dessert,veg,91,4811,1
+1296,150,Lassi,drink,Beverage,veg,76,13138,1
+1297,151,Veg Burger,main,Fast Food,veg,229,7433,0
+1298,151,Veg Thali,main,Fast Food,veg,238,10607,0
+1299,151,Veg Thali,main,Fast Food,non-veg,347,10752,0
+1300,151,Butter Chicken,main,Fast Food,veg,336,4526,0
+1301,151,Paneer Butter Masala,main,Fast Food,non-veg,304,5792,0
+1302,151,Paneer Tikka,side,Fast Food,veg,70,8285,1
+1303,151,Salan,side,Fast Food,veg,66,5175,1
+1304,151,Paneer Tikka,side,Fast Food,veg,68,2127,1
+1305,151,Veg Pakora,side,Fast Food,veg,75,2375,1
+1306,152,Paneer Butter Masala,main,Punjabi,veg,341,6161,0
+1307,152,Butter Chicken,main,Punjabi,veg,193,6156,0
+1308,152,Chicken Roll,main,Punjabi,veg,214,10079,0
+1309,152,Paneer Butter Masala,main,Punjabi,non-veg,274,6957,0
+1310,152,Chicken Biryani,main,Punjabi,non-veg,214,8409,0
+1311,152,Fried Rice,main,Punjabi,veg,234,7876,0
+1312,152,French Fries,side,Punjabi,veg,60,3682,1
+1313,152,Raita,side,Punjabi,veg,97,6595,1
+1314,152,Paneer Tikka,side,Punjabi,veg,64,5081,1
+1315,152,Salan,side,Punjabi,veg,120,7213,1
+1316,152,Ice Cream,dessert,Dessert,veg,121,4228,1
+1317,152,Ice Cream,dessert,Dessert,veg,131,7606,1
+1318,152,Ice Cream,dessert,Dessert,veg,146,2975,1
+1319,152,Lemonade,drink,Beverage,veg,113,5760,1
+1320,152,Cold Coffee,drink,Beverage,veg,43,9173,1
+1321,152,Cold Coffee,drink,Beverage,veg,56,3251,1
+1322,153,Veg Burger,main,Fast Food,non-veg,205,7622,0
+1323,153,Veg Burger,main,Fast Food,veg,225,11417,0
+1324,153,Paneer Butter Masala,main,Fast Food,veg,334,6383,0
+1325,153,Masala Dosa,main,Fast Food,non-veg,234,5294,0
+1326,153,Masala Dosa,main,Fast Food,non-veg,215,5973,0
+1327,153,Brownie,dessert,Dessert,veg,91,2518,1
+1328,153,Brownie,dessert,Dessert,veg,102,5649,1
+1329,153,Gulab Jamun,dessert,Dessert,veg,122,2462,1
+1330,153,Pepsi,drink,Beverage,veg,46,12871,1
+1331,153,Lassi,drink,Beverage,veg,114,6237,1
+1332,154,Chicken Roll,main,Fast Food,veg,251,5794,0
+1333,154,Masala Dosa,main,Fast Food,veg,320,4183,0
+1334,154,Veg Burger,main,Fast Food,non-veg,314,4012,0
+1335,154,Masala Dosa,main,Fast Food,veg,191,10088,0
+1336,154,Chicken Biryani,main,Fast Food,veg,251,9998,0
+1337,154,Raita,side,Fast Food,veg,112,8400,1
+1338,154,Veg Pakora,side,Fast Food,veg,50,8419,1
+1339,154,Brownie,dessert,Dessert,veg,150,4764,1
+1340,154,Coke,drink,Beverage,veg,67,13572,1
+1341,155,Veg Burger,main,Indo-Chinese,veg,196,11016,0
+1342,155,Fried Rice,main,Indo-Chinese,veg,261,8942,0
+1343,155,Chicken Roll,main,Indo-Chinese,non-veg,313,10986,0
+1344,155,Chicken Biryani,main,Indo-Chinese,non-veg,213,3758,0
+1345,155,Fried Rice,main,Indo-Chinese,non-veg,192,11781,0
+1346,155,Masala Dosa,main,Indo-Chinese,non-veg,273,9636,0
+1347,155,Rasgulla,dessert,Dessert,veg,112,2924,1
+1348,155,Gulab Jamun,dessert,Dessert,veg,83,4938,1
+1349,156,Fried Rice,main,Punjabi,non-veg,266,5268,0
+1350,156,Veg Burger,main,Punjabi,non-veg,208,6206,0
+1351,156,Paneer Butter Masala,main,Punjabi,veg,228,5764,0
+1352,156,Butter Chicken,main,Punjabi,veg,202,5999,0
+1353,156,Paneer Tikka,side,Punjabi,veg,101,2845,1
+1354,156,Raita,side,Punjabi,veg,65,7048,1
+1355,156,Salan,side,Punjabi,veg,77,2883,1
+1356,156,Brownie,dessert,Dessert,veg,69,4349,1
+1357,156,Rasgulla,dessert,Dessert,veg,102,4615,1
+1358,156,Lemonade,drink,Beverage,veg,120,7693,1
+1359,156,Lassi,drink,Beverage,veg,116,6277,1
+1360,156,Coke,drink,Beverage,veg,76,9049,1
+1361,157,Chicken Roll,main,Chinese,non-veg,201,9377,0
+1362,157,Masala Dosa,main,Chinese,veg,192,10281,0
+1363,157,Paneer Butter Masala,main,Chinese,veg,220,7006,0
+1364,157,Masala Dosa,main,Chinese,non-veg,322,3146,0
+1365,157,Chicken Roll,main,Chinese,veg,313,3895,0
+1366,157,Paneer Butter Masala,main,Chinese,veg,293,10681,0
+1367,157,Paneer Tikka,side,Chinese,veg,78,7572,1
+1368,157,Raita,side,Chinese,veg,86,2293,1
+1369,157,Salan,side,Chinese,veg,97,7144,1
+1370,157,Rasgulla,dessert,Dessert,veg,104,6721,1
+1371,157,Coke,drink,Beverage,veg,49,6098,1
+1372,157,Coke,drink,Beverage,veg,93,12589,1
+1373,157,Lemonade,drink,Beverage,veg,86,9637,1
+1374,158,Fried Rice,main,Bakery,non-veg,328,4057,0
+1375,158,Veg Thali,main,Bakery,veg,300,5843,0
+1376,158,Fried Rice,main,Bakery,non-veg,346,8382,0
+1377,158,Chicken Biryani,main,Bakery,veg,332,10101,0
+1378,158,Gulab Jamun,dessert,Dessert,veg,143,4851,1
+1379,158,Gulab Jamun,dessert,Dessert,veg,77,4375,1
+1380,158,Ice Cream,dessert,Dessert,veg,119,5017,1
+1381,158,Lemonade,drink,Beverage,veg,97,5480,1
+1382,158,Lassi,drink,Beverage,veg,101,9223,1
+1383,158,Cold Coffee,drink,Beverage,veg,83,3069,1
+1384,159,Chicken Roll,main,South Indian,non-veg,279,4081,0
+1385,159,Veg Burger,main,South Indian,non-veg,191,9453,0
+1386,159,Veg Burger,main,South Indian,veg,257,10631,0
+1387,159,Veg Thali,main,South Indian,veg,287,9703,0
+1388,159,Veg Thali,main,South Indian,veg,229,7131,0
+1389,159,Chicken Biryani,main,South Indian,non-veg,345,11450,0
+1390,159,Rasgulla,dessert,Dessert,veg,68,2778,1
+1391,159,Ice Cream,dessert,Dessert,veg,62,3518,1
+1392,159,Brownie,dessert,Dessert,veg,94,3410,1
+1393,159,Cold Coffee,drink,Beverage,veg,96,12538,1
+1394,160,Chicken Biryani,main,Cafe,non-veg,230,6482,0
+1395,160,Butter Chicken,main,Cafe,veg,331,7988,0
+1396,160,Fried Rice,main,Cafe,non-veg,242,9532,0
+1397,160,Chicken Biryani,main,Cafe,veg,255,4984,0
+1398,160,Ice Cream,dessert,Dessert,veg,117,3857,1
+1399,160,Ice Cream,dessert,Dessert,veg,144,2838,1
+1400,161,Fried Rice,main,South Indian,non-veg,211,7776,0
+1401,161,Chicken Roll,main,South Indian,non-veg,264,4267,0
+1402,161,Paneer Butter Masala,main,South Indian,veg,183,9875,0
+1403,161,Fried Rice,main,South Indian,non-veg,224,5568,0
+1404,161,Masala Dosa,main,South Indian,non-veg,254,6276,0
+1405,161,Butter Chicken,main,South Indian,veg,209,5119,0
+1406,161,Rasgulla,dessert,Dessert,veg,132,7582,1
+1407,161,Gulab Jamun,dessert,Dessert,veg,110,5102,1
+1408,161,Gulab Jamun,dessert,Dessert,veg,70,3820,1
+1409,162,Chicken Roll,main,Cafe,veg,197,9587,0
+1410,162,Chicken Biryani,main,Cafe,non-veg,233,3079,0
+1411,162,Veg Burger,main,Cafe,veg,278,11517,0
+1412,162,Paneer Butter Masala,main,Cafe,veg,252,8079,0
+1413,162,Paneer Butter Masala,main,Cafe,veg,307,8560,0
+1414,162,Masala Dosa,main,Cafe,non-veg,197,4284,0
+1415,162,Rasgulla,dessert,Dessert,veg,88,2664,1
+1416,162,Gulab Jamun,dessert,Dessert,veg,102,7555,1
+1417,162,Rasgulla,dessert,Dessert,veg,121,6535,1
+1418,162,Coke,drink,Beverage,veg,81,4916,1
+1419,163,Paneer Butter Masala,main,Cafe,non-veg,281,4158,0
+1420,163,Butter Chicken,main,Cafe,non-veg,336,4949,0
+1421,163,Chicken Biryani,main,Cafe,veg,311,10154,0
+1422,163,Chicken Biryani,main,Cafe,non-veg,241,9559,0
+1423,163,Paneer Butter Masala,main,Cafe,non-veg,334,10334,0
+1424,163,Masala Dosa,main,Cafe,veg,289,5340,0
+1425,163,Gulab Jamun,dessert,Dessert,veg,66,4017,1
+1426,164,Paneer Butter Masala,main,Indo-Chinese,non-veg,314,5834,0
+1427,164,Chicken Biryani,main,Indo-Chinese,non-veg,293,4535,0
+1428,164,Fried Rice,main,Indo-Chinese,veg,328,3973,0
+1429,164,Veg Burger,main,Indo-Chinese,veg,297,6512,0
+1430,164,Ice Cream,dessert,Dessert,veg,77,2060,1
+1431,165,Chicken Biryani,main,Mughlai,veg,334,5131,0
+1432,165,Paneer Butter Masala,main,Mughlai,non-veg,343,10117,0
+1433,165,Masala Dosa,main,Mughlai,veg,306,9059,0
+1434,165,Veg Thali,main,Mughlai,non-veg,272,6573,0
+1435,165,Butter Chicken,main,Mughlai,veg,315,11558,0
+1436,165,Veg Thali,main,Mughlai,veg,190,7794,0
+1437,165,Raita,side,Mughlai,veg,44,2289,1
+1438,165,Paneer Tikka,side,Mughlai,veg,84,7897,1
+1439,165,Raita,side,Mughlai,veg,62,8747,1
+1440,166,Butter Chicken,main,Punjabi,non-veg,267,10877,0
+1441,166,Butter Chicken,main,Punjabi,non-veg,307,8272,0
+1442,166,Chicken Roll,main,Punjabi,veg,191,4975,0
+1443,166,Veg Thali,main,Punjabi,veg,342,9629,0
+1444,166,Paneer Butter Masala,main,Punjabi,non-veg,198,3116,0
+1445,166,Chicken Biryani,main,Punjabi,veg,243,3894,0
+1446,166,Rasgulla,dessert,Dessert,veg,70,7851,1
+1447,166,Gulab Jamun,dessert,Dessert,veg,80,6326,1
+1448,166,Ice Cream,dessert,Dessert,veg,141,1522,1
+1449,166,Cold Coffee,drink,Beverage,veg,95,8763,1
+1450,166,Coke,drink,Beverage,veg,52,10296,1
+1451,166,Coke,drink,Beverage,veg,65,11403,1
+1452,167,Masala Dosa,main,Chinese,veg,257,4129,0
+1453,167,Paneer Butter Masala,main,Chinese,veg,265,7985,0
+1454,167,Paneer Butter Masala,main,Chinese,veg,327,6357,0
+1455,167,Fried Rice,main,Chinese,veg,258,8226,0
+1456,167,Chicken Roll,main,Chinese,non-veg,273,9110,0
+1457,167,Chicken Biryani,main,Chinese,non-veg,281,7366,0
+1458,168,Butter Chicken,main,Indo-Chinese,non-veg,266,6179,0
+1459,168,Paneer Butter Masala,main,Indo-Chinese,veg,286,3799,0
+1460,168,Masala Dosa,main,Indo-Chinese,veg,297,11111,0
+1461,168,Chicken Roll,main,Indo-Chinese,non-veg,193,3108,0
+1462,168,Veg Burger,main,Indo-Chinese,veg,288,11238,0
+1463,168,Salan,side,Indo-Chinese,veg,86,3975,1
+1464,168,Veg Pakora,side,Indo-Chinese,veg,51,5060,1
+1465,168,Raita,side,Indo-Chinese,veg,108,3172,1
+1466,168,Raita,side,Indo-Chinese,veg,47,7806,1
+1467,169,Paneer Butter Masala,main,Italian,veg,265,7631,0
+1468,169,Veg Thali,main,Italian,non-veg,243,5464,0
+1469,169,Masala Dosa,main,Italian,veg,320,8146,0
+1470,169,Butter Chicken,main,Italian,veg,321,6947,0
+1471,169,Butter Chicken,main,Italian,non-veg,221,4999,0
+1472,169,Masala Dosa,main,Italian,non-veg,222,11824,0
+1473,170,Veg Burger,main,Chinese,veg,302,5522,0
+1474,170,Veg Burger,main,Chinese,veg,199,11517,0
+1475,170,Fried Rice,main,Chinese,veg,190,7613,0
+1476,170,Veg Thali,main,Chinese,veg,323,11580,0
+1477,170,Fried Rice,main,Chinese,non-veg,270,6733,0
+1478,170,Paneer Butter Masala,main,Chinese,non-veg,191,6029,0
+1479,171,Veg Thali,main,Mughlai,veg,343,5591,0
+1480,171,Fried Rice,main,Mughlai,non-veg,194,5064,0
+1481,171,Chicken Biryani,main,Mughlai,non-veg,313,9138,0
+1482,171,Chicken Biryani,main,Mughlai,veg,182,9976,0
+1483,171,Paneer Butter Masala,main,Mughlai,non-veg,266,5938,0
+1484,172,Veg Burger,main,Italian,non-veg,325,4767,0
+1485,172,Chicken Roll,main,Italian,non-veg,331,6193,0
+1486,172,Veg Burger,main,Italian,veg,269,6508,0
+1487,172,Veg Burger,main,Italian,veg,271,10741,0
+1488,172,Chicken Roll,main,Italian,veg,212,9509,0
+1489,172,Paneer Butter Masala,main,Italian,non-veg,314,6945,0
+1490,172,Raita,side,Italian,veg,82,6903,1
+1491,172,Salan,side,Italian,veg,96,2641,1
+1492,172,Paneer Tikka,side,Italian,veg,70,5322,1
+1493,172,French Fries,side,Italian,veg,101,5608,1
+1494,172,Gulab Jamun,dessert,Dessert,veg,113,6063,1
+1495,172,Coke,drink,Beverage,veg,53,6806,1
+1496,172,Pepsi,drink,Beverage,veg,91,11546,1
+1497,173,Veg Thali,main,Chinese,non-veg,199,11557,0
+1498,173,Paneer Butter Masala,main,Chinese,veg,232,10800,0
+1499,173,Chicken Biryani,main,Chinese,veg,295,8443,0
+1500,173,Chicken Roll,main,Chinese,non-veg,269,6328,0
+1501,173,Masala Dosa,main,Chinese,non-veg,203,3864,0
+1502,173,Chicken Biryani,main,Chinese,veg,216,8419,0
+1503,173,Salan,side,Chinese,veg,78,7527,1
+1504,173,French Fries,side,Chinese,veg,64,8105,1
+1505,173,Raita,side,Chinese,veg,110,4821,1
+1506,173,Salan,side,Chinese,veg,46,8328,1
+1507,174,Masala Dosa,main,Fast Food,non-veg,328,10571,0
+1508,174,Chicken Roll,main,Fast Food,veg,221,10573,0
+1509,174,Butter Chicken,main,Fast Food,veg,307,10339,0
+1510,174,Butter Chicken,main,Fast Food,non-veg,266,6811,0
+1511,174,Butter Chicken,main,Fast Food,non-veg,199,7506,0
+1512,174,Ice Cream,dessert,Dessert,veg,82,5669,1
+1513,174,Brownie,dessert,Dessert,veg,93,3122,1
+1514,174,Ice Cream,dessert,Dessert,veg,77,7237,1
+1515,175,Butter Chicken,main,Fast Food,non-veg,253,9690,0
+1516,175,Fried Rice,main,Fast Food,veg,289,11237,0
+1517,175,Masala Dosa,main,Fast Food,veg,332,4878,0
+1518,175,Veg Thali,main,Fast Food,non-veg,328,9758,0
+1519,175,Veg Thali,main,Fast Food,non-veg,263,3988,0
+1520,175,Chicken Roll,main,Fast Food,veg,255,7472,0
+1521,176,Chicken Roll,main,Indo-Chinese,non-veg,265,4430,0
+1522,176,Veg Burger,main,Indo-Chinese,non-veg,246,10338,0
+1523,176,Fried Rice,main,Indo-Chinese,non-veg,278,5964,0
+1524,176,Paneer Butter Masala,main,Indo-Chinese,veg,185,4899,0
+1525,176,Gulab Jamun,dessert,Dessert,veg,130,4379,1
+1526,176,Brownie,dessert,Dessert,veg,72,4239,1
+1527,176,Brownie,dessert,Dessert,veg,150,6328,1
+1528,177,Veg Thali,main,Cafe,veg,227,4932,0
+1529,177,Butter Chicken,main,Cafe,non-veg,337,5897,0
+1530,177,Chicken Roll,main,Cafe,non-veg,316,5637,0
+1531,177,Veg Thali,main,Cafe,non-veg,340,3258,0
+1532,177,Chicken Biryani,main,Cafe,non-veg,268,4612,0
+1533,178,Veg Burger,main,Punjabi,non-veg,206,11587,0
+1534,178,Chicken Biryani,main,Punjabi,non-veg,180,11667,0
+1535,178,Fried Rice,main,Punjabi,veg,259,4742,0
+1536,178,Veg Thali,main,Punjabi,non-veg,323,7563,0
+1537,178,Fried Rice,main,Punjabi,veg,272,10731,0
+1538,178,French Fries,side,Punjabi,veg,108,4046,1
+1539,178,Veg Pakora,side,Punjabi,veg,76,4460,1
+1540,178,Paneer Tikka,side,Punjabi,veg,44,6384,1
+1541,178,Gulab Jamun,dessert,Dessert,veg,71,2741,1
+1542,178,Brownie,dessert,Dessert,veg,79,1974,1
+1543,178,Cold Coffee,drink,Beverage,veg,100,4585,1
+1544,178,Lassi,drink,Beverage,veg,111,10744,1
+1545,179,Paneer Butter Masala,main,Chinese,veg,349,5910,0
+1546,179,Veg Thali,main,Chinese,non-veg,340,6400,0
+1547,179,Butter Chicken,main,Chinese,veg,200,7175,0
+1548,179,Paneer Butter Masala,main,Chinese,veg,299,5435,0
+1549,179,Chicken Biryani,main,Chinese,veg,261,11843,0
+1550,179,Ice Cream,dessert,Dessert,veg,145,6211,1
+1551,179,Rasgulla,dessert,Dessert,veg,148,7888,1
+1552,179,Rasgulla,dessert,Dessert,veg,148,2002,1
+1553,180,Butter Chicken,main,Bakery,non-veg,191,8487,0
+1554,180,Paneer Butter Masala,main,Bakery,non-veg,299,10414,0
+1555,180,Veg Thali,main,Bakery,non-veg,257,4581,0
+1556,180,Veg Thali,main,Bakery,veg,249,3336,0
+1557,180,Veg Thali,main,Bakery,non-veg,346,8187,0
+1558,181,Fried Rice,main,Indo-Chinese,non-veg,281,10431,0
+1559,181,Chicken Biryani,main,Indo-Chinese,veg,196,3769,0
+1560,181,Masala Dosa,main,Indo-Chinese,veg,299,11661,0
+1561,181,Chicken Biryani,main,Indo-Chinese,veg,184,7546,0
+1562,181,Butter Chicken,main,Indo-Chinese,veg,307,3893,0
+1563,181,Butter Chicken,main,Indo-Chinese,non-veg,298,10234,0
+1564,181,Rasgulla,dessert,Dessert,veg,94,5350,1
+1565,182,Chicken Biryani,main,Punjabi,veg,188,9779,0
+1566,182,Veg Thali,main,Punjabi,veg,332,6268,0
+1567,182,Butter Chicken,main,Punjabi,non-veg,289,10777,0
+1568,182,Veg Burger,main,Punjabi,veg,340,6765,0
+1569,182,Masala Dosa,main,Punjabi,non-veg,327,8181,0
+1570,182,Butter Chicken,main,Punjabi,non-veg,291,8700,0
+1571,182,Ice Cream,dessert,Dessert,veg,150,1824,1
+1572,182,Lemonade,drink,Beverage,veg,60,13244,1
+1573,182,Coke,drink,Beverage,veg,100,13982,1
+1574,182,Lassi,drink,Beverage,veg,58,11475,1
+1575,183,Fried Rice,main,Mughlai,non-veg,205,9513,0
+1576,183,Masala Dosa,main,Mughlai,veg,197,5878,0
+1577,183,Paneer Butter Masala,main,Mughlai,non-veg,286,11532,0
+1578,183,Veg Thali,main,Mughlai,non-veg,212,4825,0
+1579,183,Chicken Roll,main,Mughlai,veg,326,11462,0
+1580,183,Masala Dosa,main,Mughlai,non-veg,188,4683,0
+1581,183,Salan,side,Mughlai,veg,98,6344,1
+1582,183,Paneer Tikka,side,Mughlai,veg,78,3506,1
+1583,184,Paneer Butter Masala,main,South Indian,non-veg,261,11348,0
+1584,184,Masala Dosa,main,South Indian,non-veg,257,11108,0
+1585,184,Butter Chicken,main,South Indian,non-veg,215,9894,0
+1586,184,Butter Chicken,main,South Indian,non-veg,291,8962,0
+1587,184,Paneer Butter Masala,main,South Indian,non-veg,325,8874,0
+1588,185,Chicken Roll,main,Italian,veg,267,7817,0
+1589,185,Fried Rice,main,Italian,non-veg,257,7939,0
+1590,185,Butter Chicken,main,Italian,non-veg,259,11201,0
+1591,185,Chicken Biryani,main,Italian,non-veg,237,5844,0
+1592,185,Chicken Roll,main,Italian,veg,261,5596,0
+1593,185,Ice Cream,dessert,Dessert,veg,150,6440,1
+1594,186,Chicken Roll,main,Cafe,veg,279,6612,0
+1595,186,Chicken Roll,main,Cafe,non-veg,196,10613,0
+1596,186,Chicken Biryani,main,Cafe,non-veg,344,7473,0
+1597,186,Paneer Butter Masala,main,Cafe,non-veg,291,3688,0
+1598,186,Chicken Biryani,main,Cafe,non-veg,251,9484,0
+1599,186,Veg Pakora,side,Cafe,veg,120,5690,1
+1600,186,Paneer Tikka,side,Cafe,veg,96,6920,1
+1601,187,Chicken Roll,main,Bengali,veg,336,11240,0
+1602,187,Fried Rice,main,Bengali,non-veg,309,11351,0
+1603,187,Fried Rice,main,Bengali,non-veg,202,11490,0
+1604,187,Fried Rice,main,Bengali,non-veg,274,7912,0
+1605,187,Chicken Roll,main,Bengali,non-veg,294,4406,0
+1606,187,Butter Chicken,main,Bengali,non-veg,346,11040,0
+1607,187,French Fries,side,Bengali,veg,83,5689,1
+1608,187,Veg Pakora,side,Bengali,veg,103,4146,1
+1609,187,Salan,side,Bengali,veg,87,8172,1
+1610,187,French Fries,side,Bengali,veg,70,8013,1
+1611,187,Rasgulla,dessert,Dessert,veg,72,5490,1
+1612,187,Brownie,dessert,Dessert,veg,106,4583,1
+1613,187,Lassi,drink,Beverage,veg,108,8725,1
+1614,187,Lassi,drink,Beverage,veg,64,13183,1
+1615,188,Fried Rice,main,North Indian,veg,286,5063,0
+1616,188,Masala Dosa,main,North Indian,non-veg,277,7905,0
+1617,188,Chicken Roll,main,North Indian,veg,327,11979,0
+1618,188,Chicken Roll,main,North Indian,veg,233,6871,0
+1619,188,Chicken Roll,main,North Indian,veg,334,3260,0
+1620,188,Masala Dosa,main,North Indian,veg,276,11760,0
+1621,188,French Fries,side,North Indian,veg,47,7578,1
+1622,188,Raita,side,North Indian,veg,111,3805,1
+1623,188,Ice Cream,dessert,Dessert,veg,98,5287,1
+1624,188,Pepsi,drink,Beverage,veg,81,11823,1
+1625,188,Coke,drink,Beverage,veg,93,12080,1
+1626,189,Butter Chicken,main,Bakery,veg,332,5330,0
+1627,189,Butter Chicken,main,Bakery,veg,295,4057,0
+1628,189,Fried Rice,main,Bakery,non-veg,194,7644,0
+1629,189,Veg Thali,main,Bakery,veg,249,10031,0
+1630,189,Butter Chicken,main,Bakery,non-veg,300,9307,0
+1631,189,Fried Rice,main,Bakery,non-veg,248,11255,0
+1632,189,Brownie,dessert,Dessert,veg,64,7741,1
+1633,189,Rasgulla,dessert,Dessert,veg,65,5739,1
+1634,189,Gulab Jamun,dessert,Dessert,veg,110,5754,1
+1635,190,Fried Rice,main,Street Food,veg,295,8231,0
+1636,190,Fried Rice,main,Street Food,non-veg,188,6562,0
+1637,190,Masala Dosa,main,Street Food,non-veg,315,5161,0
+1638,190,Veg Burger,main,Street Food,non-veg,249,11534,0
+1639,190,Rasgulla,dessert,Dessert,veg,112,6165,1
+1640,191,Paneer Butter Masala,main,Mughlai,non-veg,190,10285,0
+1641,191,Chicken Biryani,main,Mughlai,veg,263,9252,0
+1642,191,Masala Dosa,main,Mughlai,veg,224,11530,0
+1643,191,Chicken Biryani,main,Mughlai,non-veg,292,6564,0
+1644,191,Chicken Roll,main,Mughlai,veg,220,7992,0
+1645,192,Masala Dosa,main,Mughlai,non-veg,331,9991,0
+1646,192,Fried Rice,main,Mughlai,non-veg,204,11788,0
+1647,192,Fried Rice,main,Mughlai,non-veg,317,3815,0
+1648,192,Masala Dosa,main,Mughlai,veg,315,10070,0
+1649,192,Rasgulla,dessert,Dessert,veg,122,2767,1
+1650,192,Brownie,dessert,Dessert,veg,95,6821,1
+1651,193,Masala Dosa,main,Chinese,non-veg,250,9070,0
+1652,193,Paneer Butter Masala,main,Chinese,veg,200,3743,0
+1653,193,Veg Thali,main,Chinese,veg,184,9979,0
+1654,193,Veg Thali,main,Chinese,veg,331,7124,0
+1655,193,Chicken Roll,main,Chinese,non-veg,342,11700,0
+1656,193,Chicken Biryani,main,Chinese,non-veg,337,8449,0
+1657,193,Gulab Jamun,dessert,Dessert,veg,104,4477,1
+1658,194,Fried Rice,main,Bengali,non-veg,291,11942,0
+1659,194,Veg Thali,main,Bengali,non-veg,328,5984,0
+1660,194,Butter Chicken,main,Bengali,non-veg,250,11430,0
+1661,194,Butter Chicken,main,Bengali,non-veg,238,8576,0
+1662,194,Fried Rice,main,Bengali,non-veg,212,7358,0
+1663,195,Chicken Biryani,main,South Indian,non-veg,271,4110,0
+1664,195,Butter Chicken,main,South Indian,veg,325,8929,0
+1665,195,Chicken Biryani,main,South Indian,veg,319,6704,0
+1666,195,Fried Rice,main,South Indian,veg,289,11498,0
+1667,195,Chicken Roll,main,South Indian,veg,180,7301,0
+1668,195,Ice Cream,dessert,Dessert,veg,131,4755,1
+1669,195,Ice Cream,dessert,Dessert,veg,143,4687,1
+1670,195,Ice Cream,dessert,Dessert,veg,115,1552,1
+1671,195,Lassi,drink,Beverage,veg,45,8336,1
+1672,196,Chicken Roll,main,Fast Food,non-veg,221,11007,0
+1673,196,Chicken Biryani,main,Fast Food,non-veg,255,6053,0
+1674,196,Chicken Roll,main,Fast Food,non-veg,239,9164,0
+1675,196,Veg Burger,main,Fast Food,non-veg,270,7381,0
+1676,196,Raita,side,Fast Food,veg,66,3171,1
+1677,196,Paneer Tikka,side,Fast Food,veg,90,7915,1
+1678,196,French Fries,side,Fast Food,veg,76,8721,1
+1679,197,Masala Dosa,main,Bakery,veg,313,3780,0
+1680,197,Chicken Biryani,main,Bakery,non-veg,236,6069,0
+1681,197,Paneer Butter Masala,main,Bakery,veg,249,9624,0
+1682,197,Chicken Biryani,main,Bakery,veg,249,5367,0
+1683,197,Fried Rice,main,Bakery,veg,204,4595,0
+1684,197,Salan,side,Bakery,veg,96,6408,1
+1685,197,French Fries,side,Bakery,veg,82,8004,1
+1686,198,Chicken Biryani,main,Bakery,non-veg,292,3707,0
+1687,198,Paneer Butter Masala,main,Bakery,veg,229,9730,0
+1688,198,Chicken Roll,main,Bakery,non-veg,200,6415,0
+1689,198,Chicken Biryani,main,Bakery,non-veg,242,7461,0
+1690,198,Veg Burger,main,Bakery,non-veg,294,6019,0
+1691,198,Brownie,dessert,Dessert,veg,82,7531,1
+1692,198,Gulab Jamun,dessert,Dessert,veg,78,3151,1
+1693,198,Coke,drink,Beverage,veg,119,9841,1
+1694,198,Pepsi,drink,Beverage,veg,82,12646,1
+1695,199,Masala Dosa,main,Punjabi,veg,233,4126,0
+1696,199,Chicken Biryani,main,Punjabi,non-veg,245,4806,0
+1697,199,Paneer Butter Masala,main,Punjabi,non-veg,348,8397,0
+1698,199,Veg Burger,main,Punjabi,veg,283,8182,0
+1699,199,Chicken Biryani,main,Punjabi,non-veg,350,4552,0
+1700,199,Rasgulla,dessert,Dessert,veg,109,5750,1
+1701,199,Ice Cream,dessert,Dessert,veg,126,3074,1
+1702,199,Rasgulla,dessert,Dessert,veg,66,6587,1
+1703,199,Coke,drink,Beverage,veg,44,3433,1
+1704,200,Chicken Roll,main,North Indian,veg,338,9210,0
+1705,200,Masala Dosa,main,North Indian,veg,276,4296,0
+1706,200,Chicken Roll,main,North Indian,non-veg,236,7335,0
+1707,200,Veg Thali,main,North Indian,non-veg,217,10563,0
+1708,200,Paneer Tikka,side,North Indian,veg,45,7233,1
+1709,200,Salan,side,North Indian,veg,74,5535,1
+1710,200,Raita,side,North Indian,veg,62,5607,1

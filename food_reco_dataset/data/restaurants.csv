@@ -1,0 +1,201 @@
+restaurant_id,restaurant_name,city,delivery_zone,primary_cuisine,price_range,veg_only_flag,is_chain,avg_rating,total_orders,has_side,has_dessert,has_drink
+1,Classic Dhaba,Mumbai,Powai,Street Food,medium,0,1,4.4,1026,0,0,0
+2,House of Bistro,Kolkata,Salt Lake,Punjabi,high,1,1,4.3,22719,0,1,1
+3,Spice House,Bangalore,Whitefield,Cafe,low,1,0,3.8,3813,1,1,1
+4,Royal Kitchen,Mumbai,Andheri,Indo-Chinese,medium,0,1,4.0,1595,1,1,1
+5,Royal Junction,Bangalore,Indiranagar,Street Food,low,0,0,4.3,5329,0,1,1
+6,Taste of Corner,Mumbai,Thane,South Indian,high,0,1,4.3,22133,0,0,0
+7,House of Corner,Delhi,Dwarka,Cafe,medium,1,1,4.2,9687,1,1,1
+8,House of House,Mumbai,Andheri,Mughlai,low,0,1,4.1,3301,0,0,0
+9,Royal Express,Hyderabad,Gachibowli,Punjabi,low,0,0,3.6,22717,0,1,1
+10,Flavours of Bistro,Kolkata,Behala,Street Food,high,0,0,4.2,8408,1,1,1
+11,Flavours of Express,Bangalore,Yelahanka,Bengali,low,1,0,3.6,14961,0,1,0
+12,Flavours of Express,Bangalore,Indiranagar,South Indian,medium,0,1,3.9,19816,1,1,1
+13,Annapurna Kitchen,Bangalore,Indiranagar,Bakery,medium,0,0,3.9,16441,1,1,1
+14,House of Dhaba,Hyderabad,Madhapur,Chinese,medium,1,0,3.9,22099,0,0,0
+15,Urban Corner,Mumbai,Andheri,Italian,low,1,1,3.8,17684,0,0,0
+16,Kitchen Express,Delhi,Saket,North Indian,low,0,0,3.5,17428,1,0,0
+17,Taste of Kitchen,Hyderabad,Kukatpally,Mughlai,low,1,0,3.8,21792,0,0,0
+18,Spice Kitchen,Bangalore,Koramangala,North Indian,medium,1,0,3.8,24146,1,1,1
+19,Urban Junction,Delhi,Saket,North Indian,high,1,0,4.0,1955,1,1,1
+20,Annapurna House,Kolkata,New Town,Indo-Chinese,high,0,0,4.6,8209,0,1,1
+21,Spice Junction,Hyderabad,Kukatpally,Cafe,low,1,1,3.9,8455,0,0,0
+22,Kitchen Cafe,Hyderabad,Gachibowli,Bengali,medium,0,0,4.6,24097,0,0,0
+23,Urban Corner,Hyderabad,Madhapur,Italian,low,0,1,4.3,7925,1,0,0
+24,Flavours of House,Delhi,Rohini,Fast Food,low,0,0,4.0,24272,1,1,1
+25,Royal Express,Bangalore,Koramangala,Bakery,high,0,1,3.9,8467,1,1,1
+26,Classic House,Hyderabad,Gachibowli,Bengali,medium,1,1,3.9,24044,1,0,0
+27,Urban House,Mumbai,Andheri,Bengali,low,0,0,3.5,15199,1,1,1
+28,Taste of Junction,Bangalore,Koramangala,North Indian,high,0,1,3.5,24299,0,1,1
+29,Annapurna Corner,Bangalore,Yelahanka,Bengali,low,0,1,4.4,20757,0,0,0
+30,Urban Dhaba,Mumbai,Andheri,Chinese,medium,0,0,4.2,16403,0,1,1
+31,Royal House,Bangalore,Yelahanka,Indo-Chinese,medium,1,1,3.5,1713,0,1,0
+32,Taste of Cafe,Bangalore,Indiranagar,Mughlai,medium,1,0,4.1,20203,1,1,1
+33,Spice Corner,Hyderabad,Kukatpally,Bakery,medium,0,0,3.7,1414,0,1,0
+34,Spice Junction,Delhi,Rohini,Italian,high,1,0,4.3,23600,1,0,0
+35,Spice Corner,Mumbai,Andheri,Indo-Chinese,high,1,1,4.4,22164,0,1,1
+36,Classic Dhaba,Delhi,Dwarka,Chinese,high,1,1,3.9,24997,0,1,0
+37,Classic Express,Delhi,Dwarka,Cafe,high,0,0,3.6,19154,1,0,0
+38,Taste of Express,Delhi,Saket,South Indian,medium,0,1,4.4,12875,0,1,0
+39,Kitchen Kitchen,Hyderabad,Kukatpally,Bengali,medium,1,1,4.2,7526,0,1,1
+40,Urban Cafe,Delhi,Rohini,Street Food,high,1,0,4.1,2815,1,0,0
+41,Flavours of Express,Bangalore,Koramangala,Bakery,low,1,0,4.0,9339,0,1,0
+42,Royal Junction,Delhi,Laxmi Nagar,Street Food,low,0,1,4.1,2849,1,1,1
+43,Royal Express,Bangalore,Koramangala,Cafe,low,0,0,4.2,24606,1,0,0
+44,Flavours of Express,Mumbai,Bandra,Bakery,low,1,1,4.0,16030,1,1,1
+45,Flavours of Junction,Kolkata,Garia,Mughlai,medium,0,1,4.5,18331,1,1,1
+46,Kitchen Cafe,Delhi,Laxmi Nagar,Italian,high,1,1,4.4,24432,0,1,0
+47,Spice Cafe,Delhi,Dwarka,Italian,low,0,1,4.5,15673,0,0,0
+48,Classic Express,Hyderabad,Madhapur,North Indian,medium,1,0,4.1,9456,0,1,1
+49,Royal House,Delhi,Saket,Cafe,medium,0,1,3.7,23384,0,0,0
+50,House of Corner,Mumbai,Andheri,Cafe,medium,1,0,3.8,22176,1,1,1
+51,Taste of Junction,Delhi,Laxmi Nagar,Street Food,high,0,1,3.7,12561,1,0,0
+52,Spice Corner,Mumbai,Bandra,Chinese,high,0,1,4.5,22487,0,1,1
+53,Annapurna Dhaba,Kolkata,Salt Lake,Italian,medium,0,1,3.6,9306,0,1,1
+54,Flavours of Dhaba,Mumbai,Powai,Bakery,low,1,0,4.2,12229,0,1,1
+55,Royal Corner,Kolkata,Garia,Chinese,medium,1,1,4.6,3682,0,1,0
+56,Royal Dhaba,Kolkata,Behala,Bakery,medium,0,1,4.4,23017,1,0,0
+57,Kitchen Dhaba,Delhi,Dwarka,Bengali,high,1,1,4.5,13293,1,0,0
+58,Flavours of Corner,Mumbai,Powai,Chinese,high,1,1,3.6,19374,0,1,1
+59,House of Corner,Mumbai,Thane,Italian,high,1,1,3.7,10859,0,0,0
+60,Kitchen Dhaba,Delhi,Saket,Bakery,high,1,0,4.4,19638,1,1,1
+61,Kitchen Express,Mumbai,Powai,Punjabi,low,0,1,3.7,24855,0,1,0
+62,Classic Corner,Hyderabad,Gachibowli,Mughlai,medium,1,1,4.4,2703,0,1,1
+63,Classic Junction,Mumbai,Powai,Indo-Chinese,high,1,1,4.6,17252,0,1,1
+64,House of House,Mumbai,Thane,Fast Food,low,0,1,4.4,7609,1,1,1
+65,Kitchen Junction,Delhi,Dwarka,North Indian,high,1,0,4.1,22766,0,1,1
+66,House of Junction,Bangalore,Whitefield,Chinese,high,0,0,4.2,11740,0,0,0
+67,Kitchen Cafe,Kolkata,Behala,Street Food,medium,0,1,3.9,4897,0,1,0
+68,Classic Kitchen,Hyderabad,Kukatpally,Street Food,high,1,0,4.0,8380,0,1,0
+69,Spice Corner,Kolkata,Garia,Fast Food,low,0,1,4.0,566,0,1,0
+70,Flavours of Dhaba,Hyderabad,Madhapur,North Indian,high,1,0,4.5,20069,0,1,1
+71,Royal Corner,Mumbai,Andheri,North Indian,high,1,1,3.6,6839,1,0,0
+72,Urban House,Bangalore,Whitefield,South Indian,low,0,1,4.5,8868,1,1,1
+73,Spice Junction,Kolkata,Salt Lake,Cafe,low,1,0,4.0,5247,0,1,0
+74,Kitchen Bistro,Hyderabad,Gachibowli,Punjabi,high,0,1,3.6,21385,0,1,0
+75,Flavours of Kitchen,Hyderabad,Madhapur,Indo-Chinese,high,1,0,4.4,17805,1,1,1
+76,Classic Bistro,Kolkata,Behala,Mughlai,low,0,0,4.0,19155,1,1,1
+77,Urban Kitchen,Kolkata,Garia,Indo-Chinese,high,1,0,3.9,10355,0,1,0
+78,Annapurna Junction,Delhi,Rohini,Fast Food,high,0,0,3.6,14680,0,1,0
+79,Flavours of Bistro,Hyderabad,Madhapur,North Indian,low,1,0,4.0,1977,0,1,1
+80,Royal Dhaba,Bangalore,Whitefield,Punjabi,medium,0,0,3.5,3383,1,1,1
+81,Taste of Cafe,Kolkata,Salt Lake,Bengali,low,1,0,4.5,2610,0,1,0
+82,Taste of Express,Delhi,Rohini,Fast Food,high,0,1,4.4,12550,1,1,1
+83,Taste of Express,Bangalore,Koramangala,Bakery,medium,1,0,3.9,13373,0,1,0
+84,Flavours of House,Delhi,Laxmi Nagar,South Indian,low,0,0,4.3,12894,1,1,1
+85,Taste of Cafe,Kolkata,Salt Lake,North Indian,low,0,1,3.6,13831,0,1,1
+86,Flavours of Bistro,Kolkata,Salt Lake,Fast Food,low,0,0,3.8,13585,1,1,1
+87,Annapurna House,Bangalore,Whitefield,Punjabi,medium,0,1,3.7,17551,1,0,0
+88,Spice Bistro,Delhi,Saket,Bengali,high,0,0,4.2,13005,0,1,1
+89,Classic Junction,Delhi,Saket,Street Food,high,1,1,4.4,9486,0,1,1
+90,Flavours of Cafe,Hyderabad,Madhapur,Bengali,high,0,1,3.9,4178,1,0,0
+91,House of Dhaba,Delhi,Rohini,Street Food,low,1,0,4.1,8157,1,1,1
+92,Flavours of Express,Kolkata,New Town,Bakery,high,0,0,3.6,7365,0,1,1
+93,Taste of Dhaba,Bangalore,Whitefield,Italian,low,0,1,3.5,23281,0,0,0
+94,Royal Bistro,Hyderabad,Madhapur,Cafe,medium,1,1,4.6,22830,0,0,0
+95,Urban Kitchen,Bangalore,Indiranagar,North Indian,high,1,0,4.5,24674,0,0,0
+96,Kitchen Corner,Delhi,Dwarka,Italian,medium,0,0,3.7,12226,0,1,1
+97,Kitchen Dhaba,Delhi,Rohini,Punjabi,high,1,0,3.7,15770,1,0,0
+98,Kitchen Cafe,Bangalore,Indiranagar,Street Food,low,1,1,3.6,14989,0,1,1
+99,Spice Express,Kolkata,New Town,Bengali,low,0,0,4.1,5032,0,1,0
+100,Urban Junction,Hyderabad,Madhapur,Chinese,low,1,0,3.6,15936,1,0,0
+101,Taste of Junction,Hyderabad,Gachibowli,Italian,medium,1,1,4.5,15335,1,1,1
+102,House of House,Kolkata,New Town,Fast Food,high,0,1,3.6,22489,0,0,0
+103,Kitchen Junction,Mumbai,Thane,North Indian,medium,1,0,3.9,11577,0,1,1
+104,Flavours of Cafe,Bangalore,Whitefield,Bengali,high,1,1,3.7,16637,0,0,0
+105,Urban Junction,Kolkata,Behala,Bakery,medium,0,0,4.4,15455,1,0,0
+106,Kitchen Junction,Kolkata,Garia,North Indian,low,1,0,3.6,9466,1,0,0
+107,Classic Bistro,Kolkata,Garia,Indo-Chinese,high,1,0,4.4,4058,1,1,1
+108,Taste of Corner,Mumbai,Bandra,Italian,low,1,0,4.3,23801,0,1,0
+109,Annapurna House,Hyderabad,Gachibowli,South Indian,low,0,0,4.5,13608,1,0,0
+110,Kitchen Junction,Delhi,Laxmi Nagar,Bengali,medium,1,1,3.6,4444,1,0,0
+111,House of Kitchen,Bangalore,Indiranagar,Fast Food,high,0,1,4.0,20119,1,1,1
+112,Classic Junction,Mumbai,Thane,Punjabi,low,0,0,3.8,1919,1,1,1
+113,Spice Corner,Bangalore,Whitefield,Street Food,medium,0,0,4.5,3175,1,1,1
+114,Spice Bistro,Delhi,Dwarka,Cafe,high,1,0,4.4,23907,0,1,0
+115,Annapurna Kitchen,Bangalore,Whitefield,North Indian,medium,1,0,3.7,1547,1,0,0
+116,Flavours of House,Mumbai,Andheri,South Indian,high,1,1,4.5,14723,1,1,1
+117,Flavours of Bistro,Mumbai,Powai,Fast Food,high,0,0,4.5,5895,0,0,0
+118,Classic Kitchen,Kolkata,Salt Lake,Punjabi,medium,0,1,3.8,5324,0,1,1
+119,Flavours of Junction,Delhi,Dwarka,Mughlai,low,0,1,4.1,7331,1,0,0
+120,Annapurna Express,Bangalore,Koramangala,Punjabi,high,0,0,4.0,3773,0,1,1
+121,Classic Corner,Hyderabad,Gachibowli,Punjabi,medium,0,0,4.0,16792,1,0,0
+122,Flavours of Express,Mumbai,Andheri,South Indian,medium,1,0,4.3,4927,0,0,0
+123,House of Dhaba,Bangalore,Koramangala,Fast Food,medium,1,1,4.3,12654,0,1,1
+124,Taste of Junction,Kolkata,Salt Lake,Chinese,medium,0,0,4.1,5498,1,0,0
+125,House of Cafe,Hyderabad,Gachibowli,North Indian,high,0,1,4.6,22317,1,1,1
+126,Spice Cafe,Mumbai,Thane,Bengali,low,0,0,3.9,2141,1,0,0
+127,Classic House,Hyderabad,Gachibowli,Bakery,low,1,1,4.5,11241,0,1,0
+128,House of House,Kolkata,New Town,Cafe,high,0,0,4.0,5766,0,1,0
+129,Spice Kitchen,Kolkata,Garia,Mughlai,low,0,0,4.6,21249,1,0,0
+130,House of Junction,Mumbai,Bandra,Bakery,low,0,1,4.3,10686,0,1,0
+131,Flavours of Kitchen,Hyderabad,Madhapur,Street Food,high,0,0,4.1,3921,1,0,0
+132,Annapurna Cafe,Hyderabad,Kukatpally,Mughlai,low,1,0,3.8,9584,0,1,1
+133,Kitchen House,Hyderabad,Kukatpally,Fast Food,medium,1,1,3.9,23613,0,1,1
+134,Classic Corner,Bangalore,Koramangala,North Indian,high,1,1,3.7,23639,1,0,0
+135,Flavours of Dhaba,Kolkata,Salt Lake,Bakery,high,1,0,4.1,18456,1,0,0
+136,Classic Express,Delhi,Dwarka,Bakery,low,1,0,4.0,24165,0,0,0
+137,Classic Cafe,Bangalore,Indiranagar,Bengali,low,0,0,4.0,14318,0,0,0
+138,Urban Express,Mumbai,Powai,Street Food,medium,1,1,4.0,16021,1,0,0
+139,Classic Express,Mumbai,Andheri,South Indian,high,1,0,4.3,16118,1,1,1
+140,Spice Junction,Kolkata,Behala,Bengali,low,1,0,4.2,14800,0,1,1
+141,Kitchen Dhaba,Delhi,Laxmi Nagar,Bengali,low,1,0,3.5,14434,1,1,1
+142,Annapurna Kitchen,Delhi,Laxmi Nagar,Bengali,low,0,1,3.7,17324,0,0,0
+143,Annapurna Cafe,Bangalore,Indiranagar,North Indian,high,0,1,4.3,23921,0,1,1
+144,Spice Express,Delhi,Rohini,Street Food,high,1,0,4.0,11394,1,0,0
+145,Taste of Cafe,Hyderabad,Madhapur,Bengali,high,0,0,4.1,18317,0,0,0
+146,Annapurna Dhaba,Hyderabad,Gachibowli,Italian,high,1,0,4.2,20152,1,0,0
+147,Classic Cafe,Bangalore,Koramangala,North Indian,medium,0,0,4.4,13451,1,0,0
+148,Classic Junction,Mumbai,Powai,Indo-Chinese,low,1,0,3.7,8212,1,1,1
+149,House of House,Hyderabad,Gachibowli,Indo-Chinese,medium,0,0,3.9,7073,1,1,1
+150,House of House,Bangalore,Whitefield,Bakery,medium,0,0,3.7,8939,0,1,1
+151,Taste of House,Bangalore,Yelahanka,Fast Food,high,1,1,4.2,1712,1,0,0
+152,Kitchen Dhaba,Hyderabad,Madhapur,Punjabi,high,0,0,3.9,11974,1,1,1
+153,Taste of Corner,Kolkata,Salt Lake,Fast Food,high,1,0,3.8,10205,0,1,1
+154,Classic Kitchen,Bangalore,Koramangala,Fast Food,medium,0,1,4.6,24404,1,1,1
+155,Urban Dhaba,Bangalore,Koramangala,Indo-Chinese,high,0,0,4.0,17896,0,1,0
+156,Royal Bistro,Hyderabad,Gachibowli,Punjabi,high,0,0,3.9,11666,1,1,1
+157,Urban Kitchen,Delhi,Rohini,Chinese,low,0,0,4.0,15686,1,1,1
+158,House of House,Delhi,Dwarka,Bakery,high,0,1,4.4,14564,0,1,1
+159,Flavours of Cafe,Kolkata,Garia,South Indian,high,0,1,3.7,7173,0,1,1
+160,Classic Cafe,Kolkata,New Town,Cafe,high,1,1,3.6,11237,0,1,0
+161,Spice Cafe,Delhi,Rohini,South Indian,high,0,1,4.2,2111,0,1,0
+162,Royal Corner,Mumbai,Powai,Cafe,high,0,0,3.6,2972,0,1,1
+163,Annapurna Junction,Delhi,Laxmi Nagar,Cafe,medium,0,1,3.5,24745,0,1,0
+164,Urban Junction,Bangalore,Indiranagar,Indo-Chinese,medium,1,0,3.9,7958,0,1,0
+165,Kitchen Kitchen,Mumbai,Powai,Mughlai,high,1,0,3.8,20998,1,0,0
+166,Flavours of House,Bangalore,Yelahanka,Punjabi,medium,0,1,4.4,21345,0,1,1
+167,Classic Junction,Hyderabad,Madhapur,Chinese,low,0,0,3.7,15119,0,0,0
+168,Royal Dhaba,Mumbai,Thane,Indo-Chinese,high,0,1,4.0,2083,1,0,0
+169,Urban Cafe,Mumbai,Bandra,Italian,low,0,1,3.7,14431,0,0,0
+170,Flavours of Bistro,Bangalore,Yelahanka,Chinese,low,1,1,4.5,14883,0,0,0
+171,House of Kitchen,Mumbai,Bandra,Mughlai,low,0,0,4.4,15938,0,0,0
+172,House of Bistro,Mumbai,Bandra,Italian,low,0,0,3.5,20559,1,1,1
+173,House of Corner,Kolkata,Garia,Chinese,high,1,1,3.6,14423,1,0,0
+174,Kitchen Kitchen,Delhi,Saket,Fast Food,medium,0,0,3.8,12269,0,1,0
+175,House of Bistro,Mumbai,Bandra,Fast Food,high,0,0,3.7,18714,0,0,0
+176,Classic Corner,Bangalore,Yelahanka,Indo-Chinese,high,0,1,4.4,7143,0,1,0
+177,Classic Corner,Hyderabad,Madhapur,Cafe,high,1,1,3.9,22219,0,0,0
+178,House of Cafe,Kolkata,Behala,Punjabi,low,1,1,3.8,10143,1,1,1
+179,Annapurna Bistro,Kolkata,New Town,Chinese,low,1,1,3.7,11081,0,1,0
+180,Urban Bistro,Mumbai,Thane,Bakery,medium,0,1,4.1,2141,0,0,0
+181,Kitchen Cafe,Bangalore,Indiranagar,Indo-Chinese,low,0,1,4.1,18503,0,1,0
+182,Spice Kitchen,Hyderabad,Kukatpally,Punjabi,high,1,1,3.8,22834,0,1,1
+183,Flavours of House,Hyderabad,Madhapur,Mughlai,low,0,0,4.0,8602,1,0,0
+184,Urban House,Bangalore,Indiranagar,South Indian,low,1,0,3.6,12246,0,0,0
+185,Spice Express,Kolkata,Salt Lake,Italian,medium,1,0,4.3,10094,0,1,0
+186,Urban Dhaba,Hyderabad,Madhapur,Cafe,medium,1,0,4.0,16579,1,0,0
+187,House of House,Mumbai,Andheri,Bengali,high,1,0,4.4,4292,1,1,1
+188,Flavours of Dhaba,Bangalore,Whitefield,North Indian,low,1,0,4.4,4609,1,1,1
+189,House of Bistro,Delhi,Rohini,Bakery,medium,1,1,4.4,19685,0,1,0
+190,Royal Dhaba,Bangalore,Whitefield,Street Food,high,0,1,4.0,2489,0,1,0
+191,Royal Cafe,Bangalore,Yelahanka,Mughlai,high,0,1,4.2,15820,0,0,0
+192,Urban House,Mumbai,Thane,Mughlai,high,0,1,4.5,3896,0,1,0
+193,Urban Corner,Bangalore,Indiranagar,Chinese,medium,1,0,4.1,16922,0,1,0
+194,Taste of Kitchen,Bangalore,Whitefield,Bengali,medium,1,1,4.2,24987,0,0,0
+195,House of Corner,Bangalore,Yelahanka,South Indian,high,0,0,4.3,5412,0,1,1
+196,Kitchen Express,Bangalore,Indiranagar,Fast Food,low,0,1,4.4,2434,1,0,0
+197,Spice Kitchen,Bangalore,Indiranagar,Bakery,medium,1,0,3.6,10035,1,0,0
+198,Spice House,Bangalore,Whitefield,Bakery,medium,0,0,3.9,16587,0,1,1
+199,Annapurna Bistro,Mumbai,Bandra,Punjabi,low,0,0,4.2,19127,0,1,1
+200,Classic Express,Kolkata,New Town,North Indian,low,0,1,4.3,3489,1,0,0
